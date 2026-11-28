@@ -40,6 +40,6 @@ Re-verify facts before using an idea. Move used ideas to "## Done" with date + s
 
 ## Done
 - 2026-11-28 slot6 (extra, made in chat) | The Bear Who Became a Corporal
-- 2026-11-28 slot7 (extra, in production in chat) | The Smell That Built London's Sewers
-- 2026-11-28 slot8 (extra, in production in chat) | The Messy Desk That Saved Millions
+- 2026-11-28 slot7 (extra, made in chat) | The Smell That Built London's Sewers
+- 2026-11-28 slot8 (extra, made in chat) | The Messy Desk That Saved Millions
 - 2026-11-28 (made in chat, not uploaded) | The Man Who Sold the Eiffel Tower | examples3d/eiffel
