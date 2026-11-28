@@ -1,0 +1,135 @@
+[
+ {
+  "text": "London's sewers exist because politicians couldn't stand the smell.",
+  "t0": 0.0,
+  "t1": 5.259,
+  "f0": 0,
+  "f1": 158
+ },
+ {
+  "text": "London,",
+  "t0": 6.38,
+  "t1": 7.121,
+  "f0": 191,
+  "f1": 214
+ },
+ {
+  "text": "eighteen fifty-eight.",
+  "t0": 7.121,
+  "t1": 8.602,
+  "f0": 214,
+  "f1": 258
+ },
+ {
+  "text": "A blazing hot summer.",
+  "t0": 8.778,
+  "t1": 10.364,
+  "f0": 263,
+  "f1": 311
+ },
+ {
+  "text": "Most of the city's sewage flows straight into the river Thames.",
+  "t0": 10.992,
+  "t1": 15.096,
+  "f0": 330,
+  "f1": 453
+ },
+ {
+  "text": "And the river starts to cook.",
+  "t0": 15.511,
+  "t1": 17.467,
+  "f0": 465,
+  "f1": 524
+ },
+ {
+  "text": "The smell is so bad,",
+  "t0": 18.244,
+  "t1": 19.976,
+  "f0": 547,
+  "f1": 599
+ },
+ {
+  "text": "people call it the Great Stink.",
+  "t0": 19.976,
+  "t1": 22.401,
+  "f0": 599,
+  "f1": 672
+ },
+ {
+  "text": "Scientists had warned for years.",
+  "t0": 22.504,
+  "t1": 24.92,
+  "f0": 675,
+  "f1": 748
+ },
+ {
+  "text": "Nobody listened.",
+  "t0": 24.92,
+  "t1": 26.992,
+  "f0": 748,
+  "f1": 810
+ },
+ {
+  "text": "But Parliament sits right on the riverbank.",
+  "t0": 27.623,
+  "t1": 30.383,
+  "f0": 829,
+  "f1": 911
+ },
+ {
+  "text": "The lawmakers soak their curtains in chemicals.",
+  "t0": 30.494,
+  "t1": 34.716,
+  "f0": 915,
+  "f1": 1041
+ },
+ {
+  "text": "It doesn't work.",
+  "t0": 34.716,
+  "t1": 35.772,
+  "f0": 1041,
+  "f1": 1073
+ },
+ {
+  "text": "In just eighteen days,",
+  "t0": 35.872,
+  "t1": 37.411,
+  "f0": 1076,
+  "f1": 1122
+ },
+ {
+  "text": "they approve a giant new sewer system.",
+  "t0": 37.411,
+  "t1": 40.488,
+  "f0": 1122,
+  "f1": 1215
+ },
+ {
+  "text": "The fastest way to change a law?",
+  "t0": 41.363,
+  "t1": 43.191,
+  "f0": 1241,
+  "f1": 1296
+ },
+ {
+  "text": "Put a bad smell under the lawmakers' windows.",
+  "t0": 43.602,
+  "t1": 47.071,
+  "f0": 1308,
+  "f1": 1412
+ },
+ {
+  "text": "Could you have lasted one day?",
+  "t0": 47.976,
+  "t1": 49.468,
+  "f0": 1439,
+  "f1": 1484
+ },
+ {
+  "text": "Yes or no?",
+  "t0": 50.067,
+  "t1": 51.331,
+  "f0": 1502,
+  "f1": 1540
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "text": "One soldier in the Polish army had a rank,",
+  "t0": 0.0,
+  "t1": 3.121,
+  "f0": 0,
+  "f1": 94
+ },
+ {
+  "text": "a service number,",
+  "t0": 3.121,
+  "t1": 4.422,
+  "f0": 94,
+  "f1": 133
+ },
+ {
+  "text": "and fur.",
+  "t0": 4.937,
+  "t1": 5.559,
+  "f0": 148,
+  "f1": 167
+ },
+ {
+  "text": "In nineteen forty-two,",
+  "t0": 6.482,
+  "t1": 8.255,
+  "f0": 194,
+  "f1": 248
+ },
+ {
+  "text": "Polish soldiers in Iran adopted an orphaned bear cub.",
+  "t0": 8.255,
+  "t1": 12.307,
+  "f0": 248,
+  "f1": 369
+ },
+ {
+  "text": "They named him Wojtek and fed him milk from a bottle.",
+  "t0": 12.94,
+  "t1": 16.256,
+  "f0": 388,
+  "f1": 488
+ },
+ {
+  "text": "He grew.",
+  "t0": 17.074,
+  "t1": 17.566,
+  "f0": 512,
+  "f1": 527
+ },
+ {
+  "text": "And grew.",
+  "t0": 18.612,
+  "t1": 19.283,
+  "f0": 558,
+  "f1": 578
+ },
+ {
+  "text": "Then came a problem:",
+  "t0": 20.603,
+  "t1": 22.024,
+  "f0": 618,
+  "f1": 661
+ },
+ {
+  "text": "no animals allowed on the ship to Italy.",
+  "t0": 22.793,
+  "t1": 27.457,
+  "f0": 684,
+  "f1": 824
+ },
+ {
+  "text": "So the soldiers made him a soldier,",
+  "t0": 27.642,
+  "t1": 29.738,
+  "f0": 829,
+  "f1": 892
+ },
+ {
+  "text": "with his own service number and pay book.",
+  "t0": 29.738,
+  "t1": 32.066,
+  "f0": 892,
+  "f1": 962
+ },
+ {
+  "text": "At Monte Cassino,",
+  "t0": 32.948,
+  "t1": 34.106,
+  "f0": 988,
+  "f1": 1023
+ },
+ {
+  "text": "soldiers said he carried heavy crates of artillery shells.",
+  "t0": 34.472,
+  "t1": 38.021,
+  "f0": 1034,
+  "f1": 1141
+ },
+ {
+  "text": "He was promoted to corporal.",
+  "t0": 38.602,
+  "t1": 41.465,
+  "f0": 1158,
+  "f1": 1244
+ },
+ {
+  "text": "But his friends knew the truth.",
+  "t0": 41.616,
+  "t1": 43.353,
+  "f0": 1248,
+  "f1": 1301
+ },
+ {
+  "text": "On quiet days,",
+  "t0": 44.04,
+  "t1": 44.882,
+  "f0": 1321,
+  "f1": 1346
+ },
+ {
+  "text": "he always went looking for the empty boxes.",
+  "t0": 44.882,
+  "t1": 48.251,
+  "f0": 1346,
+  "f1": 1448
+ },
+ {
+  "text": "Would you salute him?",
+  "t0": 49.41,
+  "t1": 50.428,
+  "f0": 1482,
+  "f1": 1513
+ },
+ {
+  "text": "Yes or no?",
+  "t0": 51.032,
+  "t1": 52.428,
+  "f0": 1531,
+  "f1": 1573
+ }
+]
