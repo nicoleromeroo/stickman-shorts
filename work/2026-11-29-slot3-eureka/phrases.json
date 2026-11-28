@@ -1,0 +1,128 @@
+[
+ {
+  "text": "Legend says a king's crown was solved in a bathtub.",
+  "t0": 0.0,
+  "t1": 3.73,
+  "f0": 0,
+  "f1": 112
+ },
+ {
+  "text": "Syracuse,",
+  "t0": 4.566,
+  "t1": 5.384,
+  "f0": 137,
+  "f1": 162
+ },
+ {
+  "text": "long ago.",
+  "t0": 5.654,
+  "t1": 6.392,
+  "f0": 170,
+  "f1": 192
+ },
+ {
+  "text": "King Hiero gives a goldsmith gold for a crown.",
+  "t0": 7.27,
+  "t1": 10.746,
+  "f0": 218,
+  "f1": 322
+ },
+ {
+  "text": "But a rumour spreads:",
+  "t0": 11.459,
+  "t1": 12.727,
+  "f0": 344,
+  "f1": 382
+ },
+ {
+  "text": "the goldsmith swapped some gold for cheaper silver.",
+  "t0": 13.253,
+  "t1": 16.887,
+  "f0": 398,
+  "f1": 507
+ },
+ {
+  "text": "The king asks Archimedes to find out.",
+  "t0": 17.74,
+  "t1": 20.378,
+  "f0": 532,
+  "f1": 611
+ },
+ {
+  "text": "Guess:",
+  "t0": 21.354,
+  "t1": 21.93,
+  "f0": 641,
+  "f1": 658
+ },
+ {
+  "text": "was the crown pure gold?",
+  "t0": 22.415,
+  "t1": 24.122,
+  "f0": 672,
+  "f1": 724
+ },
+ {
+  "text": "Archimedes climbs into a full bath,",
+  "t0": 25.385,
+  "t1": 27.934,
+  "f0": 762,
+  "f1": 838
+ },
+ {
+  "text": "and the water spills over.",
+  "t0": 27.934,
+  "t1": 29.718,
+  "f0": 838,
+  "f1": 892
+ },
+ {
+  "text": "You see,",
+  "t0": 30.309,
+  "t1": 30.945,
+  "f0": 909,
+  "f1": 928
+ },
+ {
+  "text": "silver takes up more space than the same weight of gold.",
+  "t0": 31.13,
+  "t1": 35.033,
+  "f0": 934,
+  "f1": 1051
+ },
+ {
+  "text": "A crown with silver would spill more water.",
+  "t0": 35.628,
+  "t1": 38.645,
+  "f0": 1069,
+  "f1": 1159
+ },
+ {
+  "text": "It did.",
+  "t0": 39.45,
+  "t1": 40.085,
+  "f0": 1184,
+  "f1": 1203
+ },
+ {
+  "text": "And Archimedes?",
+  "t0": 40.987,
+  "t1": 43.418,
+  "f0": 1230,
+  "f1": 1303
+ },
+ {
+  "text": "Legend says he ran home shouting Eureka,",
+  "t0": 43.578,
+  "t1": 46.617,
+  "f0": 1307,
+  "f1": 1399
+ },
+ {
+  "text": "and forgot his clothes.",
+  "t0": 46.617,
+  "t1": 48.274,
+  "f0": 1399,
+  "f1": 1448
+ }
+]
