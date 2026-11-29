@@ -1,5 +1,5 @@
 {
- "uploaded_count": 79,
+ "uploaded_count": 82,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -633,6 +633,30 @@
    "mode": "scheduled 2026-11-29T10:30:00Z",
    "publish_at": "2026-11-29T11:30:00+01:00",
    "uploaded_at": "2026-11-28T21:37:41+00:00"
+  },
+  {
+   "tag": "video-20261130-slot2",
+   "video_id": "luWTCuoYhHo",
+   "title": "The Day It Rained Meat in Kentucky \ud83e\udd69 #shorts",
+   "mode": "scheduled 2026-11-30T15:00:00Z",
+   "publish_at": "2026-11-30T16:00:00+01:00",
+   "uploaded_at": "2026-11-29T16:10:12+00:00"
+  },
+  {
+   "tag": "video-20261130-slot3",
+   "video_id": "dPu_slD9uBw",
+   "title": "The Chocolate Bar That Invented the Microwave \ud83c\udf6b #shorts",
+   "mode": "scheduled 2026-11-30T19:00:00Z",
+   "publish_at": "2026-11-30T20:00:00+01:00",
+   "uploaded_at": "2026-11-29T16:10:12+00:00"
+  },
+  {
+   "tag": "video-20261130-slot4",
+   "video_id": "p8UeJyBt6BU",
+   "title": "The War That Saved the Leaning Tower \ud83c\udff0 #shorts",
+   "mode": "scheduled 2026-11-30T10:30:00Z",
+   "publish_at": "2026-11-30T11:30:00+01:00",
+   "uploaded_at": "2026-11-29T16:10:12+00:00"
   }
  ]
 }
