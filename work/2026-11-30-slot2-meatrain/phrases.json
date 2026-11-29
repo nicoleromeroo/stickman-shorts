@@ -1,0 +1,163 @@
+[
+ {
+  "text": "On a clear,",
+  "t0": 0.0,
+  "t1": 0.811,
+  "f0": 0,
+  "f1": 24
+ },
+ {
+  "text": "sunny day in eighteen seventy-six,",
+  "t0": 0.811,
+  "t1": 3.513,
+  "f0": 24,
+  "f1": 105
+ },
+ {
+  "text": "it rained meat.",
+  "t0": 3.513,
+  "t1": 4.594,
+  "f0": 105,
+  "f1": 138
+ },
+ {
+  "text": "In Kentucky,",
+  "t0": 4.709,
+  "t1": 6.095,
+  "f0": 141,
+  "f1": 183
+ },
+ {
+  "text": "Mrs.",
+  "t0": 6.095,
+  "t1": 6.442,
+  "f0": 183,
+  "f1": 193
+ },
+ {
+  "text": "Crouch is outside making soap.",
+  "t0": 6.655,
+  "t1": 9.052,
+  "f0": 200,
+  "f1": 272
+ },
+ {
+  "text": "Out of a clear sky,",
+  "t0": 9.641,
+  "t1": 11.04,
+  "f0": 289,
+  "f1": 331
+ },
+ {
+  "text": "chunks of meat start falling,",
+  "t0": 11.229,
+  "t1": 13.317,
+  "f0": 337,
+  "f1": 400
+ },
+ {
+  "text": "like snowflakes.",
+  "t0": 13.453,
+  "t1": 14.542,
+  "f0": 404,
+  "f1": 436
+ },
+ {
+  "text": "They cover a whole field.",
+  "t0": 15.078,
+  "t1": 17.522,
+  "f0": 452,
+  "f1": 526
+ },
+ {
+  "text": "Two brave men taste it.",
+  "t0": 17.673,
+  "t1": 19.249,
+  "f0": 530,
+  "f1": 577
+ },
+ {
+  "text": "Their verdict:",
+  "t0": 19.524,
+  "t1": 20.23,
+  "f0": 586,
+  "f1": 607
+ },
+ {
+  "text": "mutton,",
+  "t0": 20.811,
+  "t1": 21.328,
+  "f0": 624,
+  "f1": 640
+ },
+ {
+  "text": "or maybe venison.",
+  "t0": 21.682,
+  "t1": 23.021,
+  "f0": 650,
+  "f1": 691
+ },
+ {
+  "text": "Guess where it came from.",
+  "t0": 23.827,
+  "t1": 24.96,
+  "f0": 715,
+  "f1": 749
+ },
+ {
+  "text": "Scientists find lung tissue,",
+  "t0": 25.54,
+  "t1": 27.369,
+  "f0": 766,
+  "f1": 821
+ },
+ {
+  "text": "muscle and cartilage.",
+  "t0": 27.369,
+  "t1": 29.563,
+  "f0": 821,
+  "f1": 887
+ },
+ {
+  "text": "The best explanation came from a local doctor:",
+  "t0": 29.948,
+  "t1": 33.325,
+  "f0": 898,
+  "f1": 1000
+ },
+ {
+  "text": "vultures.",
+  "t0": 33.325,
+  "t1": 34.105,
+  "f0": 1000,
+  "f1": 1023
+ },
+ {
+  "text": "When one vulture throws up,",
+  "t0": 34.434,
+  "t1": 36.134,
+  "f0": 1033,
+  "f1": 1084
+ },
+ {
+  "text": "the rest of the flock often joins in.",
+  "t0": 36.134,
+  "t1": 38.684,
+  "f0": 1084,
+  "f1": 1161
+ },
+ {
+  "text": "So it was probably vulture vomit.",
+  "t0": 39.217,
+  "t1": 41.575,
+  "f0": 1177,
+  "f1": 1247
+ },
+ {
+  "text": "And two men had already tasted it.",
+  "t0": 41.873,
+  "t1": 44.434,
+  "f0": 1256,
+  "f1": 1333
+ }
+]

@@ -13,3 +13,18 @@ Visual idea per sentence (shot plan with frames is added at build time).
 10. "So it was probably vulture vomit. And two men had already tasted it."
 
 Visual ideas: Frame 0: farm yard, meat chunks falling from blue sky, woman with soap pot shocked; HUD 'IT RAINED MEAT' | Farmhouse, woman stirring soap pot | Flakes falling, sky clear | Close-up: chunk lands, 'snowflake' | Wide: fences covered | Two men tasting, chewing | HUD guess | Scientist with microscope | Puzzled scientist | Tilt up: vultures in sky | Vultures looking queasy, one goes 'bleh' | Two men's faces turn green, push-in
+
+
+## Shot plan (built 29 Nov, 15:40 run)
+| shot | frames | light |
+|---|---|---|
+| A | 0-140 | day |
+| B | 141-288 | day |
+| C | 289-451 | day |
+| D | 452-529 | day |
+| E | 530-714 | day |
+| F | 715-765 | day |
+| G | 766-897 | interior |
+| H | 898-999 | day |
+| I | 1000-1176 | day |
+| J | 1177-1332 | day |

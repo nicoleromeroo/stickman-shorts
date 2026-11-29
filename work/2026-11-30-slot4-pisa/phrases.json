@@ -1,0 +1,114 @@
+[
+ {
+  "text": "The Leaning Tower of Pisa is still standing because its builders went to war.",
+  "t0": 0.0,
+  "t1": 5.434,
+  "f0": 0,
+  "f1": 163
+ },
+ {
+  "text": "Italy,",
+  "t0": 6.166,
+  "t1": 6.781,
+  "f0": 185,
+  "f1": 203
+ },
+ {
+  "text": "eleven seventy-three.",
+  "t0": 6.781,
+  "t1": 8.011,
+  "f0": 203,
+  "f1": 240
+ },
+ {
+  "text": "Pisa starts a grand bell tower.",
+  "t0": 8.986,
+  "t1": 11.211,
+  "f0": 270,
+  "f1": 336
+ },
+ {
+  "text": "But the ground is soft clay and sand.",
+  "t0": 11.801,
+  "t1": 14.245,
+  "f0": 354,
+  "f1": 427
+ },
+ {
+  "text": "By the third floor,",
+  "t0": 14.806,
+  "t1": 15.795,
+  "f0": 444,
+  "f1": 474
+ },
+ {
+  "text": "it's already leaning.",
+  "t0": 15.795,
+  "t1": 17.277,
+  "f0": 474,
+  "f1": 518
+ },
+ {
+  "text": "Then Pisa goes to war,",
+  "t0": 18.09,
+  "t1": 19.675,
+  "f0": 543,
+  "f1": 590
+ },
+ {
+  "text": "and the builders leave.",
+  "t0": 19.675,
+  "t1": 20.996,
+  "f0": 590,
+  "f1": 630
+ },
+ {
+  "text": "Guess how long they're gone.",
+  "t0": 21.8,
+  "t1": 23.087,
+  "f0": 654,
+  "f1": 693
+ },
+ {
+  "text": "Almost a hundred years.",
+  "t0": 23.909,
+  "t1": 25.723,
+  "f0": 717,
+  "f1": 772
+ },
+ {
+  "text": "And all that time,",
+  "t0": 26.326,
+  "t1": 27.385,
+  "f0": 790,
+  "f1": 822
+ },
+ {
+  "text": "the soil underneath settles and gets firmer.",
+  "t0": 27.385,
+  "t1": 30.298,
+  "f0": 822,
+  "f1": 909
+ },
+ {
+  "text": "Experts say without that pause,",
+  "t0": 31.109,
+  "t1": 32.7,
+  "f0": 933,
+  "f1": 981
+ },
+ {
+  "text": "the tower would almost certainly have toppled.",
+  "t0": 32.7,
+  "t1": 35.428,
+  "f0": 981,
+  "f1": 1063
+ },
+ {
+  "text": "So a war is the reason it's still standing.",
+  "t0": 36.135,
+  "t1": 39.079,
+  "f0": 1084,
+  "f1": 1172
+ }
+]
