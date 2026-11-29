@@ -1,24 +1,27 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
-Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
+Re-verify facts before using an idea. Move used ideas to "## 19. The Dog Who Rode the Mail Trains
+- **Hook:** "A stray dog travelled further than most people of his time, without a ticket."
+- **Twist:** Postal clerks hung so many tags on his collar that they had to make him a special harness to carry them.
+- **Why it animates well:** A scruffy dog on mail sacks in a rattling train car, stations flashing past, a jacket jingling with medals.
+- **True:** Owney, US Railway Mail Service mascot, 1888–1897 (Smithsonian National Postal Museum postalmuseum.si.edu/owney; Smithsonian Magazine). Check the mileage and tag counts before use.
 
-## 9. The War Where the Only Victim Was a Pig
-- **Hook:** "America and Britain almost went to war over one pig."
-- **Twist:** Hundreds of soldiers and warships faced off for years. The only casualty of the whole war was the pig.
-- **Why it animates well:** A pig in a potato patch, a farmer's angry face, warships lining up, two camps on a quiet island.
-- **True:** San Juan Island, 1859 (NPS: nps.gov/sajh/learn/historyculture/the-pig-war.htm; historylink.org/File/5037).
+## 20. The Chef Who Invented Crisps Out of Spite
+- **Hook:** "Legend says potato chips were invented to annoy a customer."
+- **Twist:** The customer loved them — and historians found chip recipes printed decades earlier.
+- **Why it animates well:** A grumpy diner sending fries back again and again, a chef slicing potatoes paper-thin, a crunch that echoes.
+- **Legend:** George Crum, Saratoga Springs 1853 story (Smithsonian / History.com; 1817 cookbook recipe by William Kitchiner) — open with "Legend says…".
 
-## 10. The Boy Who Invented the Popsicle by Accident
-- **Hook:** "One of the world's favourite summer treats was invented by an eleven-year-old who forgot his drink outside."
-- **Twist:** He called it the "Epsicle". His own kids renamed it after their dad: "Pop's sicle".
-- **Why it animates well:** A cup with a stirring stick left on a porch, frost creeping over it, a kid licking a frozen block, then a factory of ice pops.
-- **Mostly true:** Frank Epperson, 1905, patent 1924 (NPR The Salt 2015; lemelson.mit.edu/resources/frank-epperson). The overnight freeze is his own account — hedge "the story goes".
+## 21. The Newspaper That Found Life on the Moon
+- **Hook:** "A newspaper once told New York there were bat-people living on the Moon."
+- **Twist:** It was a hoax — and it made the paper one of the best-selling in the world.
+- **Why it animates well:** A giant telescope, a moon forest with winged figures, crowds fighting over newspapers.
+- **True:** The Great Moon Hoax, The Sun, August 1835 (Smithsonian Magazine; History.com; Museum of Hoaxes). Check the sales claim before use.
 
-## 11. The Cat Who Saved a Railway
-- **Hook:** "A tiny train line in Japan was about to close. A cat saved it."
-- **Twist:** She kept getting promoted, and after she died she was honoured as a goddess at her station.
-- **Why it animates well:** An empty little station, a cat in a stationmaster's cap, crowds of tourists flooding off trains.
-- **True:** Tama, Kishi Station, Wakayama Electric Railway, 2007–2015 (NPR The Two-Way 2015; Japan Times 2017).
+## Done" with date + slot. Keep ≥10 unused ideas here.
+
+
+
 
 ## 12. The King Who Taxed Beards
 - **Hook:** "In Russia, you once needed a coin to keep your beard."
@@ -63,6 +66,9 @@ Re-verify facts before using an idea. Move used ideas to "## Done" with date + s
 - **Mostly true:** Stukeley's 1752 memoir; the tree at Woolsthorpe Manor (University of York / Keesing PDF; History.com). The head bonk is the myth.
 
 ## Done
+- 2026-12-01 slot4 | The War Where the Only Victim Was a Pig
+- 2026-12-01 slot2 | The Boy Who Invented the Popsicle by Accident
+- 2026-12-01 slot3 | The Cat Who Saved a Railway
 - 2026-11-29 slot4 | The War Australia Lost to Birds
 - 2026-11-29 slot2 | The Warship That Sank Before Leaving Harbour
 - 2026-11-29 slot3 | The Bath That Caught a Thief

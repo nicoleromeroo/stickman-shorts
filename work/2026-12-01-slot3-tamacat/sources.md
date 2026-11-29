@@ -1,0 +1,4 @@
+# Sources — The Cat Who Saved a Railway (True)
+- https://en.wikipedia.org/wiki/Tama_(cat) — Kishi Station, Kishigawa Line, Wakayama Electric Railway; station "near closure in 2004" over finances; made stationmaster 5 Jan 2007; "a year's worth of cat food" instead of salary; fitted stationmaster hat; passengers +17 % Jan 2007 vs Jan 2006; study: publicity contributed 1.1 billion yen to the local economy; super station master 2008, Operating Officer 2010 (first cat executive of a railway company), Managing Executive Officer 2011; station rebuilt Aug 2010 "resembling a cat's face"; died 22 Jun 2015 aged 16; enshrined as the goddess Tama Daimyōjin.
+- NPR, Japan Times and Guardian pages could not be fetched this run (robots/blocked); only one source opened — facts kept to the well-documented core. Re-check one more source before building if possible.
+- Facts True (documented).
