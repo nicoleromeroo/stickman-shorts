@@ -1,6 +1,8 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
-Re-verify facts before using an idea. Move used ideas to "## 19. The Dog Who Rode the Mail Trains
+Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
+
+## 19. The Dog Who Rode the Mail Trains
 - **Hook:** "A stray dog travelled further than most people of his time, without a ticket."
 - **Twist:** Postal clerks hung so many tags on his collar that they had to make him a special harness to carry them.
 - **Why it animates well:** A scruffy dog on mail sacks in a rattling train car, stations flashing past, a jacket jingling with medals.
@@ -17,11 +19,6 @@ Re-verify facts before using an idea. Move used ideas to "## 19. The Dog Who Rod
 - **Twist:** It was a hoax — and it made the paper one of the best-selling in the world.
 - **Why it animates well:** A giant telescope, a moon forest with winged figures, crowds fighting over newspapers.
 - **True:** The Great Moon Hoax, The Sun, August 1835 (Smithsonian Magazine; History.com; Museum of Hoaxes). Check the sales claim before use.
-
-## Done" with date + slot. Keep ≥10 unused ideas here.
-
-
-
 
 ## 12. The King Who Taxed Beards
 - **Hook:** "In Russia, you once needed a coin to keep your beard."

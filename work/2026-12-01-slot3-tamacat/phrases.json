@@ -1,0 +1,128 @@
+[
+ {
+  "text": "A tiny railway in Japan was about to close.",
+  "t0": 0.0,
+  "t1": 3.43,
+  "f0": 0,
+  "f1": 103
+ },
+ {
+  "text": "A cat saved it.",
+  "t0": 4.238,
+  "t1": 5.523,
+  "f0": 127,
+  "f1": 166
+ },
+ {
+  "text": "Kishi Station.",
+  "t0": 6.616,
+  "t1": 7.619,
+  "f0": 198,
+  "f1": 229
+ },
+ {
+  "text": "Too few passengers,",
+  "t0": 8.224,
+  "t1": 9.487,
+  "f0": 247,
+  "f1": 285
+ },
+ {
+  "text": "too little money.",
+  "t0": 9.487,
+  "t1": 10.749,
+  "f0": 285,
+  "f1": 322
+ },
+ {
+  "text": "So in two thousand seven,",
+  "t0": 11.399,
+  "t1": 13.093,
+  "f0": 342,
+  "f1": 393
+ },
+ {
+  "text": "the railway makes the station cat its stationmaster.",
+  "t0": 13.093,
+  "t1": 16.481,
+  "f0": 393,
+  "f1": 494
+ },
+ {
+  "text": "Tama gets a tiny cap,",
+  "t0": 17.446,
+  "t1": 19.869,
+  "f0": 523,
+  "f1": 596
+ },
+ {
+  "text": "and her salary is cat food.",
+  "t0": 19.869,
+  "t1": 22.639,
+  "f0": 596,
+  "f1": 679
+ },
+ {
+  "text": "Then the tourists come.",
+  "t0": 22.839,
+  "t1": 23.944,
+  "f0": 685,
+  "f1": 718
+ },
+ {
+  "text": "Guess how much passengers rose in her first month.",
+  "t0": 24.849,
+  "t1": 27.701,
+  "f0": 745,
+  "f1": 831
+ },
+ {
+  "text": "Seventeen percent.",
+  "t0": 28.456,
+  "t1": 29.945,
+  "f0": 854,
+  "f1": 898
+ },
+ {
+  "text": "One study:",
+  "t0": 30.788,
+  "t1": 31.444,
+  "f0": 924,
+  "f1": 943
+ },
+ {
+  "text": "over a billion yen for the local economy.",
+  "t0": 31.444,
+  "t1": 34.502,
+  "f0": 943,
+  "f1": 1035
+ },
+ {
+  "text": "She gets promoted all the way to company executive.",
+  "t0": 35.253,
+  "t1": 38.028,
+  "f0": 1058,
+  "f1": 1141
+ },
+ {
+  "text": "Her station is rebuilt to look like a cat's face.",
+  "t0": 38.706,
+  "t1": 41.594,
+  "f0": 1161,
+  "f1": 1248
+ },
+ {
+  "text": "And after she died,",
+  "t0": 42.257,
+  "t1": 43.491,
+  "f0": 1268,
+  "f1": 1305
+ },
+ {
+  "text": "she was honoured as a goddess.",
+  "t0": 43.491,
+  "t1": 45.714,
+  "f0": 1305,
+  "f1": 1371
+ }
+]
