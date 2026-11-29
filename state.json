@@ -1,5 +1,5 @@
 {
- "uploaded_count": 82,
+ "uploaded_count": 85,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -657,6 +657,30 @@
    "mode": "scheduled 2026-11-30T10:30:00Z",
    "publish_at": "2026-11-30T11:30:00+01:00",
    "uploaded_at": "2026-11-29T16:10:12+00:00"
+  },
+  {
+   "tag": "video-20261201-slot2",
+   "video_id": "Gr-ngArPBQo",
+   "title": "The Boy Who Invented the Ice Pop by Accident \ud83c\udf61 #shorts",
+   "mode": "scheduled 2026-12-01T15:00:00Z",
+   "publish_at": "2026-12-01T16:00:00+01:00",
+   "uploaded_at": "2026-11-29T21:10:19+00:00"
+  },
+  {
+   "tag": "video-20261201-slot3",
+   "video_id": "0JeH5Fw2uyk",
+   "title": "The Cat Who Saved a Railway \ud83d\udc31 #shorts",
+   "mode": "scheduled 2026-12-01T19:00:00Z",
+   "publish_at": "2026-12-01T20:00:00+01:00",
+   "uploaded_at": "2026-11-29T21:10:19+00:00"
+  },
+  {
+   "tag": "video-20261201-slot4",
+   "video_id": "Le1A5IAH2fs",
+   "title": "The War Where the Only Victim Was a Pig \ud83d\udc37 #shorts",
+   "mode": "scheduled 2026-12-01T10:30:00Z",
+   "publish_at": "2026-12-01T11:30:00+01:00",
+   "uploaded_at": "2026-11-29T21:10:19+00:00"
   }
  ]
 }
