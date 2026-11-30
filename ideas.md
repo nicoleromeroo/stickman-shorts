@@ -2,12 +2,6 @@
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
 
-## 19. The Dog Who Rode the Mail Trains
-- **Hook:** "A stray dog travelled further than most people of his time, without a ticket."
-- **Twist:** Postal clerks hung so many tags on his collar that they had to make him a special harness to carry them.
-- **Why it animates well:** A scruffy dog on mail sacks in a rattling train car, stations flashing past, a jacket jingling with medals.
-- **True:** Owney, US Railway Mail Service mascot, 1888–1897 (Smithsonian National Postal Museum postalmuseum.si.edu/owney; Smithsonian Magazine). Check the mileage and tag counts before use.
-
 ## 20. The Chef Who Invented Crisps Out of Spite
 - **Hook:** "Legend says potato chips were invented to annoy a customer."
 - **Twist:** The customer loved them — and historians found chip recipes printed decades earlier.
@@ -19,18 +13,6 @@ Re-verify facts before using an idea. Move used ideas to "## Done" with date + s
 - **Twist:** It was a hoax — and it made the paper one of the best-selling in the world.
 - **Why it animates well:** A giant telescope, a moon forest with winged figures, crowds fighting over newspapers.
 - **True:** The Great Moon Hoax, The Sun, August 1835 (Smithsonian Magazine; History.com; Museum of Hoaxes). Check the sales claim before use.
-
-## 12. The King Who Taxed Beards
-- **Hook:** "In Russia, you once needed a coin to keep your beard."
-- **Twist:** Men carried a token that said the beard was a useless burden — just to prove they had paid for it.
-- **Why it animates well:** A tsar with giant scissors chasing bearded nobles, a beard token flipping in the air, guards checking chins.
-- **True:** Peter the Great's beard tax, 1698/1705 (British Museum beard tokens C_C-3701; Smithsonian). Check the year and the token wording before use.
-
-## 13. The Burr That Became Velcro
-- **Hook:** "Your shoes close because a dog got dirty on a walk."
-- **Twist:** It took him years to copy the burr, and people first laughed at it — until it went to space.
-- **Why it animates well:** A dog covered in burrs, a microscope zoom on tiny hooks, sticky-strip prototypes failing again and again.
-- **True:** George de Mestral, Swiss Alps, 1941; patent 1955 (History.com velcro-invention; invent.org). Re-check the space claim before use.
 
 ## 14. The Volcano That Invented the Bicycle
 - **Hook:** "A volcano helped invent the bicycle."
@@ -62,7 +44,28 @@ Re-verify facts before using an idea. Move used ideas to "## Done" with date + s
 - **Why it animates well:** A thinker under a tree, an apple dropping in slow motion past his head, then the moon "falling" around Earth.
 - **Mostly true:** Stukeley's 1752 memoir; the tree at Woolsthorpe Manor (University of York / Keesing PDF; History.com). The head bonk is the myth.
 
+## 22. The Kite That Built a Bridge
+- **Hook:** "A giant bridge over Niagara started with a teenager flying a kite."
+- **Twist:** The first line across the gorge was his kite string — and the boy won a few dollars for it.
+- **Why it animates well:** A boy on a windy cliff, a kite drifting over roaring falls, ropes getting thicker and thicker until a bridge appears.
+- **True:** Homan Walsh, 1848, Niagara Falls Suspension Bridge (niagarafallsinfo.com history; Wikipedia "Niagara Falls Suspension Bridge"). Check the prize amount and his age before use.
+
+## 23. The Dog Who Became Mayor
+- **Hook:** "A small town in California once elected a dog as its mayor."
+- **Twist:** He kept the job for over a decade, longer than many human mayors.
+- **Why it animates well:** A shaggy dog on a podium with a sash, campaign posters, voters cheering, the dog napping in the town hall.
+- **True:** Bosco, honorary mayor of Sunol, California, 1981 (Wikipedia "Bosco (dog)"; Los Angeles Times archive). Check the years and that it was an honorary title before use.
+
+## 24. The Glue That Failed Into a Hit
+- **Hook:** "One of the most famous office supplies came from a glue that didn't stick."
+- **Twist:** The idea sat unused for years until a colleague needed a bookmark that wouldn't fall out of his songbook.
+- **Why it animates well:** A lab with sticky papers sliding off walls, a choir singer losing his bookmarks, yellow notes covering an entire office.
+- **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
+
 ## Done
+- 2026-12-02 slot4 | The King Who Taxed Beards
+- 2026-12-02 slot2 | The Dog Who Rode the Mail Trains
+- 2026-12-02 slot3 | The Burr That Became Velcro
 - 2026-12-01 slot4 | The War Where the Only Victim Was a Pig
 - 2026-12-01 slot2 | The Boy Who Invented the Popsicle by Accident
 - 2026-12-01 slot3 | The Cat Who Saved a Railway

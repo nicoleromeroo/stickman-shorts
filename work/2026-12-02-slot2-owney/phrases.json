@@ -1,0 +1,135 @@
+[
+ {
+  "text": "A dog travelled around the world with the mail,",
+  "t0": 0.0,
+  "t1": 2.732,
+  "f0": 0,
+  "f1": 82
+ },
+ {
+  "text": "and never bought a ticket.",
+  "t0": 2.732,
+  "t1": 4.326,
+  "f0": 82,
+  "f1": 130
+ },
+ {
+  "text": "New York,",
+  "t0": 5.295,
+  "t1": 5.827,
+  "f0": 159,
+  "f1": 175
+ },
+ {
+  "text": "eighteen eighty-eight.",
+  "t0": 6.062,
+  "t1": 7.043,
+  "f0": 182,
+  "f1": 211
+ },
+ {
+  "text": "A scruffy dog named Owney naps on the post office mail bags.",
+  "t0": 8.139,
+  "t1": 12.046,
+  "f0": 244,
+  "f1": 361
+ },
+ {
+  "text": "When the bags leave,",
+  "t0": 12.563,
+  "t1": 13.566,
+  "f0": 377,
+  "f1": 407
+ },
+ {
+  "text": "he follows them.",
+  "t0": 13.763,
+  "t1": 14.613,
+  "f0": 413,
+  "f1": 438
+ },
+ {
+  "text": "Onto a train.",
+  "t0": 15.204,
+  "t1": 16.095,
+  "f0": 456,
+  "f1": 483
+ },
+ {
+  "text": "Soon he's riding mail cars all over America.",
+  "t0": 16.449,
+  "t1": 19.849,
+  "f0": 493,
+  "f1": 595
+ },
+ {
+  "text": "At every stop,",
+  "t0": 20.481,
+  "t1": 21.567,
+  "f0": 614,
+  "f1": 647
+ },
+ {
+  "text": "clerks add a tag to his collar.",
+  "t0": 21.567,
+  "t1": 23.305,
+  "f0": 647,
+  "f1": 699
+ },
+ {
+  "text": "It gets so heavy,",
+  "t0": 23.831,
+  "t1": 25.166,
+  "f0": 715,
+  "f1": 755
+ },
+ {
+  "text": "the Postmaster General gives him a jacket for them.",
+  "t0": 25.166,
+  "t1": 29.173,
+  "f0": 755,
+  "f1": 875
+ },
+ {
+  "text": "Then Owney sails around the world.",
+  "t0": 29.637,
+  "t1": 31.789,
+  "f0": 889,
+  "f1": 954
+ },
+ {
+  "text": "Guess how many days it took.",
+  "t0": 32.455,
+  "t1": 33.781,
+  "f0": 974,
+  "f1": 1013
+ },
+ {
+  "text": "One hundred twenty-nine.",
+  "t0": 34.42,
+  "t1": 36.197,
+  "f0": 1033,
+  "f1": 1086
+ },
+ {
+  "text": "In twenty eleven,",
+  "t0": 36.836,
+  "t1": 38.163,
+  "f0": 1105,
+  "f1": 1145
+ },
+ {
+  "text": "he got his own stamp.",
+  "t0": 38.163,
+  "t1": 39.27,
+  "f0": 1145,
+  "f1": 1178
+ },
+ {
+  "text": "The dog who followed the mail became the mail.",
+  "t0": 39.952,
+  "t1": 43.233,
+  "f0": 1199,
+  "f1": 1297
+ }
+]
