@@ -1,0 +1,135 @@
+[
+ {
+  "text": "You talk to AI every day.",
+  "t0": 0.0,
+  "t1": 1.931,
+  "f0": 0,
+  "f1": 58
+ },
+ {
+  "text": "But the first chatbot understood nothing.",
+  "t0": 2.665,
+  "t1": 5.183,
+  "f0": 80,
+  "f1": 155
+ },
+ {
+  "text": "MIT,",
+  "t0": 5.948,
+  "t1": 6.579,
+  "f0": 178,
+  "f1": 197
+ },
+ {
+  "text": "the sixties.",
+  "t0": 6.82,
+  "t1": 7.566,
+  "f0": 205,
+  "f1": 227
+ },
+ {
+  "text": "Joseph Weizenbaum builds a program called Eliza.",
+  "t0": 8.08,
+  "t1": 11.386,
+  "f0": 242,
+  "f1": 342
+ },
+ {
+  "text": "You type on a typewriter.",
+  "t0": 11.386,
+  "t1": 13.275,
+  "f0": 342,
+  "f1": 398
+ },
+ {
+  "text": "A giant computer types back.",
+  "t0": 13.687,
+  "t1": 15.64,
+  "f0": 411,
+  "f1": 469
+ },
+ {
+  "text": "Its only trick?",
+  "t0": 16.309,
+  "t1": 16.967,
+  "f0": 489,
+  "f1": 509
+ },
+ {
+  "text": "It turns your words into questions.",
+  "t0": 17.701,
+  "t1": 20.107,
+  "f0": 531,
+  "f1": 603
+ },
+ {
+  "text": "Men are all alike.",
+  "t0": 20.778,
+  "t1": 22.128,
+  "f0": 623,
+  "f1": 664
+ },
+ {
+  "text": "In what way?",
+  "t0": 22.812,
+  "t1": 23.477,
+  "f0": 684,
+  "f1": 704
+ },
+ {
+  "text": "No brain.",
+  "t0": 24.417,
+  "t1": 25.21,
+  "f0": 733,
+  "f1": 756
+ },
+ {
+  "text": "Just a simple program.",
+  "t0": 25.91,
+  "t1": 27.15,
+  "f0": 777,
+  "f1": 814
+ },
+ {
+  "text": "Guess who fell for it first.",
+  "t0": 28.01,
+  "t1": 29.549,
+  "f0": 840,
+  "f1": 886
+ },
+ {
+  "text": "His own secretary.",
+  "t0": 30.161,
+  "t1": 31.61,
+  "f0": 905,
+  "f1": 948
+ },
+ {
+  "text": "She had watched him build it for months.",
+  "t0": 32.281,
+  "t1": 34.161,
+  "f0": 968,
+  "f1": 1025
+ },
+ {
+  "text": "After a few lines,",
+  "t0": 34.749,
+  "t1": 35.88,
+  "f0": 1042,
+  "f1": 1076
+ },
+ {
+  "text": "she asked him to leave the room.",
+  "t0": 35.88,
+  "t1": 37.389,
+  "f0": 1076,
+  "f1": 1122
+ },
+ {
+  "text": "So the man who built the first chatbot spent his life warning us about them.",
+  "t0": 38.173,
+  "t1": 42.935,
+  "f0": 1145,
+  "f1": 1288
+ }
+]
