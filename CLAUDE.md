@@ -22,6 +22,19 @@ speed: queue fewer videos rather than a bad one.
 - `publish_at` is ISO 8601 with the Berlin offset (`+01:00`, summer `+02:00`).
 - Before pushing anything, `git pull --rebase` (the other run may have pushed in between).
 
+## Gen Z first (Nicole, 1 Dec 2026 — views dropped after the switch to old history stories)
+- At least **one video per day** (normally slot2, 16:00) comes from the "GEN Z TREND CARDS" at the top of `ideas.md`:
+  a true story that rides something Gen Z is watching, playing or posting **right now** (a #1 Netflix show, a big
+  game launch, a movie or series premiere, a TikTok meme, AI, phones, school, money for things they buy).
+- The other slot may be a classic story card, but its hook must still start with **YOU** or something from the viewer's
+  life ("You've used Velcro today…"), never with a year or "In 1859…". Her stats: "you"/challenge hooks keep ~70 %, news
+  or abstract hooks lose half the viewers in the first second.
+- **Trend check every run (5 minutes, before Stage A):** WebSearch Netflix Global Top 10 (netflix.com/tudum/top10), the
+  newest TikTok trend roundup, and upcoming premieres/game launches in the next 14 days. If something big appeared that
+  has a true, safe story behind it, add a new T-card to `ideas.md` (same format) and log the trend in `topics_log.md`.
+- Still off-limits: politics (conscription, elections, protests), mental-health advice, anything about real living private
+  people. The show/game/meme is named in words only, never drawn.
+
 ## How a run works (in this order)
 1. **Scripts (Stage A):** make sure scripts exist for **tomorrow and the day after** (Berlin dates). For each missing slot of
    those days: pick the story (Step 1), research + fact-check (Step 2), write the script (Step 3), and create
