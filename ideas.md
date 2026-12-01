@@ -6,35 +6,11 @@ Re-verify facts before using an idea. Move used ideas to "## Done" with date + s
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 
-## T1. The School That Couldn't Stop Laughing
-- **Hook:** "If you binged The Body on Netflix: a real school once caught a feeling, like a cold."
-- **Twist:** No virus, no poison was ever found. The only thing spreading was the laughing itself.
-- **Why it animates well:** One giggle in a classroom, then a whole row, then the school; teachers shutting gates; villages next.
-- **True:** Tanganyika laughter epidemic, 1962, girls' boarding school in Kashasha (Wikipedia "1962 Tanganyika laughter epidemic"; History.com mass hysteria cases). Check numbers (students affected, schools closed) before use. The Body = #1 show on Netflix globally (Netflix Tudum Top 10, w/c late Nov 2026, 9.5M views) — fiction; don't claim it's based on this.
-
 ## T2. The Real Man Behind the Philosopher's Stone
 - **Hook:** "Harry Potter hits HBO on Christmas Day — but Nicolas Flamel was a real person."
 - **Twist:** He was probably just a rich book-copier. The magic stone story was invented about him after he died.
 - **Why it animates well:** A medieval Paris scribe at his desk, treasure hunters digging up his house, a glowing "stone" that turns out to be nothing.
 - **True / Legend:** Flamel was real (died 1418, Paris; his house at 51 rue de Montmorency still stands). The alchemy legend came later (Britannica; Wikipedia "Nicolas Flamel"). HBO series premiere 25 Dec 2026 (HBO / Rotten Tomatoes). Post between 18–28 Dec. No Harry Potter characters, logos, wands or scarves drawn.
-
-## T3. The Pokémon Stampede of 2016
-- **Hook:** "2026 is the new 2016? Then remember the night hundreds of people stampeded through Central Park for one rare creature."
-- **Twist:** Ten years later, people still meet up to walk and play it, the same game that got everyone outside.
-- **Why it animates well:** A city at night, everyone staring at phones, one ping, a crowd running across a park.
-- **True:** Pokémon GO launch summer 2016, Central Park rush (news coverage, Wikipedia "Pokémon Go"). "2026 is the new 2016" trend (Wikipedia). Check the exact place/date and the current player numbers. No Pokémon drawn — generic phones and a sparkle on the screen.
-
-## T4. The First Chatbot That Fooled Its Users
-- **Hook:** "You talk to AI every day. The first chatbot was so simple it just repeated your words back as questions."
-- **Twist:** People still poured their hearts out to it — even its creator's own secretary asked him to leave the room.
-- **Why it animates well:** A 1960s room-sized computer, a typewriter terminal, a secretary shooing her boss out of the room.
-- **True:** ELIZA, Joseph Weizenbaum, MIT, 1966; the secretary anecdote is from his own book "Computer Power and Human Reason" (1976). Check wording.
-
-## T5. The Song That Wakes Up Every December
-- **Hook:** "It's December first. You know which song just came back."
-- **Twist:** A song written in about 15 minutes still earns millions every single Christmas.
-- **Why it animates well:** A calendar flipping to 1 December, a frozen singer card thawing, coins pouring out of a jukebox.
-- **True / Disputed:** "All I Want for Christmas Is You" (1994), "It's time" meme every 1 Dec (Epidemic Sound TikTok trends, Nov 2026). Writing time and yearly royalties are reported estimates — hedge ("reportedly"). Celebrity rules: public career only, never draw the singer, only a generic "famous singer" card.
 
 ## T6. The Game That Made a Billion Before Anyone Played It
 - **Hook:** "GTA 6 made more money before launch day than most movies make ever."
@@ -103,6 +79,10 @@ video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-04 slot4 | T5 The Christmas Song That Took 25 Years to Hit No. 1
+- 2026-12-04 slot2 | T1 The School That Couldn't Stop Laughing
+- 2026-12-03 slot4 | T4 The First Chatbot Fooled Its Maker's Secretary (ELIZA)
+- 2026-12-03 slot2 | T3 The Night New York Ran for Something That Isn't Real (Pokémon GO)
 - 2026-12-02 slot4 | The King Who Taxed Beards
 - 2026-12-02 slot2 | The Dog Who Rode the Mail Trains
 - 2026-12-02 slot3 | The Burr That Became Velcro
