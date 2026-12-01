@@ -1,5 +1,5 @@
 {
- "uploaded_count": 89,
+ "uploaded_count": 90,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -713,6 +713,14 @@
    "mode": "scheduled 2026-12-03T10:30:00Z",
    "publish_at": "2026-12-03T11:30:00+01:00",
    "uploaded_at": "2026-12-01T15:28:29+00:00"
+  },
+  {
+   "tag": "video-20261203-slot2",
+   "video_id": "LAEK-NFIS2k",
+   "title": "The Night New York Ran for Something That Isn't Real \ud83d\udcf1 #shorts",
+   "mode": "scheduled 2026-12-03T15:00:00Z",
+   "publish_at": "2026-12-03T16:00:00+01:00",
+   "uploaded_at": "2026-12-01T20:26:33+00:00"
   }
  ]
 }
