@@ -1,6 +1,6 @@
 # Cartoon Shorts — daily production playbook (3D cartoon style, Nicole's voice)
 
-Since 28 Nov 2026 the channel makes **3 animated 3D-cartoon Shorts per day**: flat 2D bean-head characters on camera-facing
+Since 28 Nov 2026 the channel makes animated 3D-cartoon Shorts — **from 2 Dec 2026: 2 per day, 1 video per run**: flat 2D bean-head characters on camera-facing
 cards in a colourful 3D world with ink outlines, depth of field and gliding cameras (engine: `engine3d/`, worked example:
 `examples3d/eiffel/`). **The voice is ElevenLabs "Jarnathan – Confident and Versatile"**, made automatically: when a run pushes a `script.txt`, the GitHub
 Action "Make voiceovers (ElevenLabs)" (`.github/workflows/voice.yml`, `tools/elevenlabs_voice.py`) turns it into
@@ -9,12 +9,13 @@ name instead; an existing file is never overwritten. The old 2D stickman engine 
 voice are retired: never make stickman videos or use any other voice. Work autonomously; nobody is watching. Quality and truth beat
 speed: queue fewer videos rather than a bad one.
 
-## Schedule (Europe/Berlin) — 3 STORY slots per day
+## Schedule (Europe/Berlin) — 2 STORY slots per day (Nicole, 1 Dec 2026)
 | slot tag | time  | format | priority |
 |---|---|---|---|
 | slot4 | 11:30 | STORY — one surprising true story (history / science / animals / inventions), twist ending | 1 |
 | slot2 | 16:00 | STORY — same format, different era and theme than slot4 | 2 |
-| slot3 | 20:00 | STORY — same format, different era and theme than both | 3 |
+- slot3 (20:00) is retired from 2 Dec 2026 on: don't write scripts or build videos for slot3 any more. Scripts already
+  written for 2 Dec slot3 stay unused (their idea can go back into `ideas.md`).
 - **Nicole, 28 Nov:** every video is a "story short" like `ideas.md` and `examples3d/eiffel/` ("The Man Who Sold the Eiffel
   Tower"). The old formats (pop culture, finance, what-if, series, facts) are paused; their rules further down stay only
   as a reference for drawing/sourcing limits. The running series THE LAST BUS is on hold.
@@ -33,7 +34,7 @@ speed: queue fewer videos rather than a bad one.
    ("NOT ENOUGH CREDITS", "voice not found", 401) and report it to Nicole; never fall back to another voice.
 3. **Build (Stage B):** a slot is buildable when its `script.txt` and its mp3 in `voice_inbox/` exist (also accept .wav/.m4a
    and names like `20261129_slot3`) and `video-<YYYYMMDD>-slot<N>` is neither on the `queue` branch nor in `state.json`.
-   Build **tomorrow's slots first, then the day after's**, in priority order, **up to 3 per run**; don't start a new video
+   Build **tomorrow's slots first, then the day after's**, in priority order, **exactly 1 video per run** (the 15:40 run and the 20:40 run each build one → 2 per day); don't start a new video
    after the run has been going ~2.5 hours. Copy the mp3 to `work/<dir>/voice.mp3`. Never edit or re-time the voice.
 4. **Missing videos:** if a slot of tomorrow still has no video at the end of the 20:40 run, say so clearly in the summary
    ("29 Nov slot3 not made: …") with the reason.
