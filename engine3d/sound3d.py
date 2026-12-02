@@ -6,7 +6,8 @@ Usage in a video's audio.py:
     sfx = blank(D); cue(sfx, F(124), thunk(), 0.9) ...
     write("work/<dir>/music.wav", norm(music)); write("work/<dir>/sfx.wav", norm(sfx))
 Presets: sly (pizzicato tiptoe march), mystery (minor pads + ticking pluck), upbeat (bright pluck pop), chip (8-bit square lead),
-cozy (soft piano-ish pluck, slow), tense (low pulses + rising drone), hype (fast four-on-the-floor), dreamy (bell plucks + pads)."""
+cozy (soft piano-ish pluck, slow), tense (low pulses + rising drone), hype (fast four-on-the-floor), dreamy (bell plucks + pads),
+festive (sleigh bells + bells: Christmas/winter), epic (taiko drums + low brass: history/expeditions), quirky (woodblock + pizzicato: inventions/funny animals)."""
 import numpy as np, json, wave
 SR = 48000
 rng = np.random.default_rng(7)
@@ -87,7 +88,16 @@ PRESETS = {
   "tense":  dict(bpm=100, lead=None,    drums="pulse", minor=True,  bass=True, pad=True),
   "hype":   dict(bpm=140, lead="square", drums="four", minor=True,  bass=True, pad=False),
   "dreamy": dict(bpm=84,  lead="bell",  drums="soft",  minor=False, bass=False, pad=True),
+  # topic presets (Nicole, 2 Dec: the music must fit the video's topic)
+  "festive":dict(bpm=108, lead="bell",  drums="sleigh", minor=False, bass=True, pad=True),   # Christmas, winter, holidays
+  "epic":   dict(bpm=84,  lead="brass", drums="taiko",  minor=True,  bass=True, pad=True),   # history, empires, ships, expeditions
+  "quirky": dict(bpm=116, lead="pluck", drums="wood",   minor=False, bass=True, pad=False),  # inventions, funny animals, odd science
 }
+def jingle():  # sleigh-bell shake: bright inharmonic tinkles inside a short noise burst
+    t = tt(0.16); x = sum(np.sin(2 * np.pi * f * t + i) for i, f in enumerate((5200, 6650, 7900, 9300))) * 0.25
+    return (x * (0.6 + 0.4 * rng.random(len(t))) + hpf(noise(0.16), 6000) * 0.5) * env(len(t), 0.004, 0.05)
+def taiko(): t = tt(0.6); return lpf(np.sin(2 * np.pi * (62 + 40 * np.exp(-t * 18)) * t) * np.exp(-t * 5) + noise(0.6) * env(len(t), 0.001, 0.03) * 0.4, 900)
+def wood(f=1050): t = tt(0.09); return (np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * f * 2.7 * t)) * np.exp(-t * 60)
 def square(freq, s):
     t = tt(s); x = np.sign(np.sin(2 * np.pi * freq * t)) * 0.25
     return lpf(x * np.minimum(1, t / 0.005) * np.exp(-t / max(0.08, s * 0.6)), 5000)
@@ -146,13 +156,16 @@ def score(dur, preset="sly", seed=1, stop=None, drone_after_stop=True, warm=True
         elif d == "tick": place(out, t, hpf(noise(0.03), 5000) * env(int(0.03 * SR), 0.001, 0.01), 0.3); (b % 4 == 0) and place(out, t, kick(), 0.4)
         elif d == "pulse": place(out, t, lpf(kick(), 300), 0.5); place(out, t + beat / 2, lpf(kick(), 300), 0.25)
         elif d == "soft": (b % 4 == 0) and place(out, t, kick(), 0.3); (b % 4 == 2) and place(out, t, snare(), 0.15)
+        elif d == "sleigh": place(out, t, jingle(), 0.35); place(out, t + beat / 2, jingle(), 0.22); (b % 4 == 0) and place(out, t, kick(), 0.3)
+        elif d == "taiko": (b % 2 == 0) and place(out, t, taiko(), 0.7); (b % 4 == 3) and place(out, t + beat / 2, taiko(), 0.35)
+        elif d == "wood": place(out, t, wood(1050 if b % 2 == 0 else 800), 0.3); (b % 4 == 0) and place(out, t, kick(), 0.35)
         if P["bass"]: place(out, t, cp(root + ch, 0.45, 0.3), 0.6)
         if P["pad"] and b % 4 == 0:
             for iv in (0, 3 if minor else 4, 7): place(out, t, brass(nf(root + 12 + ch + iv), beat * 3.6), 0.2)
         L = P["lead"]
         if L and (b // 8) % 2 == 1:
             m = root + 24 + mel[b % 16]; ln = beat * 0.9
-            x = clar(nf(m), ln) if L == "clar" else square(nf(m), ln) if L == "square" else bell(nf(m), ln * 1.5) if L == "bell" else cp(m, ln, 0.8)
+            x = brass(nf(m - 12), ln * 1.8) * 1.6 if L == "brass" else clar(nf(m), ln) if L == "clar" else square(nf(m), ln) if L == "square" else bell(nf(m), ln * 1.5) if L == "bell" else cp(m, ln, 0.8)
             place(out, t, x, 0.45 if L != "bell" else 0.6)
         b += 1
     if warm: out = warmth(out, chords, beat * 4, minor, STOP)

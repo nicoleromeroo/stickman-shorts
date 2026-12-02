@@ -254,8 +254,20 @@ of a run. Copy the example's `index.html` unchanged; write `world.js`, `story.js
 - `work/<dir>/audio.py` (copy `examples3d/eiffel/audio.py`): `score(D, preset, seed, stop=F(twist_frame))` + SFX cues
   (whoosh, ting, thunk, creak, rustle, pop, shh, step, chuff, whistle, slide_down, scrape, ding_cash …) on the visual beats.
   Only synthesized audio. **Warm sound (Nicole, 2 Dec: the old music sounded too dry):** `score()` now adds a soft held-chord bed,
-  tames the highs and puts the music in a room reverb by default (`warm=True`); never turn it off. **Presets:** sly, mystery, upbeat, chip, cozy, tense, hype, dreamy — never the same preset twice in
-  one day (the series keeps its fixed preset); give every video its own seed.
+  tames the highs and puts the music in a room reverb by default (`warm=True`); never turn it off. **Pick the preset from the video's topic (Nicole, 2 Dec: "it should be fitting to the video topics"):**
+  | topic / mood | preset |
+  |---|---|
+  | Christmas, winter, snow, holidays | festive (sleigh bells) |
+  | history, empires, battles (absurd side), ships, expeditions, big engineering | epic (taiko + low brass) |
+  | inventions, lucky accidents, odd science, funny animals | quirky (woodblock + pizzicato), or upbeat |
+  | con artists, heists, sneaky plans, weird laws | sly |
+  | unexplained events, medical/science mysteries, eerie places | mystery |
+  | disasters, chases, countdowns, danger | tense |
+  | games, internet, tech, records, crowds | chip or hype |
+  | heart-warming animal or friendship stories | cozy |
+  | space, ocean, nature awe, dreams, sleep | dreamy |
+  Write the chosen preset and why in PLAN.md. If both videos of a day land on the same preset, give the second one its
+  topic's second choice or at least a different seed. The series keeps its fixed preset; every video gets its own seed.
 - Levels are fixed by `engine3d/mix.py` (Nicole, 2 Dec: music at **5 %** of the voice level, −26 dB gated RMS (was 10 %); SFX ~15 % with
   peaks capped at 0.35× the voice peak — the voice must be easy to follow). Never raise them. Never edit or re-time Nicole's voice.
 - `bash engine3d/build.sh work/<dir>` renders all frames (resumable), mixes, masters to ~−14 LUFS and writes

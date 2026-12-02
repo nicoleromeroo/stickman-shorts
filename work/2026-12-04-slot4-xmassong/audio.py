@@ -1,8 +1,8 @@
-# Christmas song: cozy score, music stops for the twist ("But here's the twist", f1089); SFX on the visual beats. Run from the repo root.
+# Christmas song: festive score (sleigh bells), music stops for the twist ("But here's the twist", f1089); SFX on the visual beats. Run from the repo root.
 import sys; sys.path.insert(0, "engine3d"); from sound3d import *
 W = sys.argv[1]
 D = Dur(f"{W}/timing.json")
-music = score(D, preset="cozy", seed=1204, stop=F(1089))
+music = score(D, preset="festive", seed=1204, stop=F(1089))
 sfx = blank(D)
 for fr, x, g in [(3, whoosh(0.6), 0.45), (6, pop(), 0.45), (76, pop(), 0.4), (114, whoosh(0.6), 0.4), (212, whoosh(0.9), 0.55), (220, pop(), 0.45),
                  (264, ting(1568, 0.6), 0.35), (267, pop(), 0.5), (304, whoosh(0.5), 0.4), (373, thunk(110, 0.3), 0.55), (384, slide_down(0.6), 0.4),

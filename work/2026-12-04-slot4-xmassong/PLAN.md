@@ -12,7 +12,7 @@
 11. Money pile grows; HUD '$60 MILLION+ (estimate)'
 12. Podium empty in the background behind the money, push-in
 
-## Shot table (built 2 Dec, 15:40 run) — 1371 frames, preset cozy, seed 1204, music stops at 1089
+## Shot table (built 2 Dec, 15:40 run) — 1371 frames, preset festive (Christmas topic; re-scored 2 Dec, was cozy), seed 1204, music stops at 1089
 Original note mascot (red music note with a scarf) stands in for "the song"; the singer is never drawn, no logos.
 | shot | frames | words | set / light | camera | action / fx |
 |---|---|---|---|---|---|
