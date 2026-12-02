@@ -35,6 +35,23 @@ speed: queue fewer videos rather than a bad one.
 - Still off-limits: politics (conscription, elections, protests, wars), mental-health advice, anything about real living
   private people. The show/game/meme is named in words only, never drawn.
 
+## Every video is a YOU video (Nicole, 2 Dec 2026 — "the logic of YOU videos, not fact videos")
+- **The viewer is the main character from the first line to the last.** Second person all the way ("you", "your"), present
+  tense, inside a situation from the viewer's life (phone, class, bed at 2 AM, a song stuck in your head, laughing in class).
+  Not a narrator reading out a fact story with "you" only in the hook.
+- Two patterns, both proven on this channel (`work/2026-11-15-slotA-scroll` "It's two AM. You said one more video… forty-seven
+  videos ago." and `work/2026-11-16-slot2-hatmyth` "Put on a hat! You lose half your body heat through your head. Except, you don't."):
+  1. **"Why do YOU…?"**: something the viewer does or feels → the surprising true reason → a twist about the viewer.
+  2. **"YOU are there"**: drop the viewer into the true story ("You're at a girls' school in 1962…", "You're the ticket
+     clerk…", "You just bought the Eiffel Tower") and let them live it: what you see, what your friends do, what happens to you.
+- The story/fact must still connect back to the viewer's own life, and the **last line lands on YOU** (the twist turns
+  back on the viewer: "Like that laugh almost jumped to you.", "It's the design.").
+- Avoid: "In 1859, a man named…", third-person biographies, lists of facts, "Did you know…". Historical people may appear,
+  but through your eyes ("your boss", "the man next to you").
+- In the video, the same "you" character card stays the hero in every shot (a teen in today's clothes, or the period version of you).
+- Truth rules are unchanged: put the viewer in a real event only in ways that don't change the facts.
+- Example rewrite (4 Dec slot2): `work/2026-12-04-slot2-laughter/script.txt`.
+
 ## How a run works (in this order)
 1. **Scripts (Stage A):** make sure scripts exist for **tomorrow and the day after** (Berlin dates). For each missing slot of
    those days: pick the story (Step 1), research + fact-check (Step 2), write the script (Step 3), and create
@@ -199,7 +216,7 @@ bash engine3d/setup.sh    # three.js + Playwright for the 3D engine
 - **Length 30–45 s** (up to 50 s). 9–14 short sentences. Open a loop early, pay it off at the end.
 - The ElevenLabs voice (eleven_v3) speaks only ~2.0 words/s incl. the pauses between lines (measured 28 Nov: 124 words = 62 s): 45 s ≈ 90 words, 50 s ≈ 100 words max.
   Plain text, one sentence per line, no stage directions, no emoji, no brackets.
-- **Story structure (every video):** 1) Hook: the absurd fact, sentence 1, no setup. 2) Setting in 1–2 lines: when, where,
+- **Story structure (every video, told to YOU in second person, see "Every video is a YOU video"):** 1) Hook: the absurd fact about you or your world, sentence 1, no setup. 2) Setting in 1–2 lines: when, where,
   who, one concrete detail. 3) Escalation, 2–4 beats, each bigger; others doubt or mock; one exaggeration joke.
   4) Pivot: "But…" / "You see," reveals the real mechanism, often with an everyday analogy. 5) Twist/payoff: short, ironic,
   the last words of the video. Never describe what the viewer already sees.
