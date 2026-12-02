@@ -92,7 +92,35 @@ def square(freq, s):
     t = tt(s); x = np.sign(np.sin(2 * np.pi * freq * t)) * 0.25
     return lpf(x * np.minimum(1, t / 0.005) * np.exp(-t / max(0.08, s * 0.6)), 5000)
 def bell(freq, s): return ting(freq, s) * 0.5
-def score(dur, preset="sly", seed=1, stop=None, drone_after_stop=True):
+# ---------------- warmth (Nicole, 2 Dec: the music sounded too dry) ----------------
+def soft_pad(freq, s):  # three detuned soft voices, slow swell, gentle fade: a warm string-like bed
+    t = tt(s); a = np.minimum(1, t / 0.6) * np.minimum(1, np.maximum(0, s - t) / 0.8)
+    x = sum(np.sin(2 * np.pi * freq * d * t + k) + 0.25 * np.sin(4 * np.pi * freq * d * t + k) for k, d in enumerate((0.9975, 1.0, 1.0025)))
+    return x * a * (1 + 0.08 * np.sin(2 * np.pi * 0.3 * t)) / 3
+_IR = {}
+def reverb_ir(s=2.4, decay=0.75):  # diffuse room tail, darker as it decays
+    if s in _IR: return _IR[s]
+    r = np.random.default_rng(99); t = tt(s); n = r.standard_normal(len(t)) * np.exp(-t / decay * 3)
+    ir = lpf(n, 3500) * 0.5 + lpf(n, 1200) * 0.5; ir[: int(0.025 * SR)] = 0; ir /= np.sqrt((ir ** 2).sum())
+    _IR[s] = ir; return ir
+def reverb(x, wet=0.35):
+    from scipy.signal import fftconvolve
+    y = fftconvolve(x, reverb_ir())[: len(x)]
+    y *= np.sqrt((x ** 2).mean() + 1e-12) / np.sqrt((y ** 2).mean() + 1e-12)
+    return (1 - wet) * x + wet * y
+def warmth(x, chords, bar, minor, stop):
+    """soften the dry synth: tame the highs, add a held chord bed under everything, put it all in a soft room."""
+    x = lpf(x, 4200)
+    pad = np.zeros_like(x)
+    for t, m in chords:
+        if t >= stop: break
+        for iv in (0, 3 if minor else 4, 7, 12):
+            place(pad, t, soft_pad(nf(m + 12 + iv), min(bar * 1.25, stop - t + 0.6)), 0.5 if iv else 0.7)
+    pad = lpf(pad, 2200)
+    rx, rp = np.sqrt((x ** 2).mean() + 1e-12), np.sqrt((pad ** 2).mean() + 1e-12)
+    y = x + pad * (0.55 * rx / rp)
+    return reverb(y, 0.4)
+def score(dur, preset="sly", seed=1, stop=None, drone_after_stop=True, warm=True):
     P = PRESETS[preset]; r = np.random.default_rng(seed); out = blank(dur); beat = 60 / P["bpm"]
     root = 45 + int(r.integers(0, 7))  # A2..E3
     minor = P["minor"]
@@ -106,11 +134,12 @@ def score(dur, preset="sly", seed=1, stop=None, drone_after_stop=True):
         k = (m, s, b)
         if k not in cache: cache[k] = pluck(nf(m), s, b)
         return cache[k]
-    b = 0; t0 = 0.1
+    b = 0; t0 = 0.1; chords = []
     while True:
         t = t0 + b * beat
         if t >= STOP: break
         ch = prog[(b // 4) % 4]; d = P["drums"]
+        if b % 4 == 0: chords.append((t, root + ch))
         if d == "march": place(out, t, kick() if b % 2 == 0 else snare(), 0.55 if b % 2 == 0 else 0.32)
         elif d == "four": place(out, t, kick(), 0.6); place(out, t + beat / 2, hpf(noise(0.05), 6000) * env(int(0.05 * SR), 0.001, 0.02), 0.25); (b % 2 == 1) and place(out, t, snare(), 0.35)
         elif d == "pop": (b % 2 == 0) and place(out, t, kick(), 0.5); (b % 2 == 1) and place(out, t, snare(), 0.3)
@@ -126,6 +155,7 @@ def score(dur, preset="sly", seed=1, stop=None, drone_after_stop=True):
             x = clar(nf(m), ln) if L == "clar" else square(nf(m), ln) if L == "square" else bell(nf(m), ln * 1.5) if L == "bell" else cp(m, ln, 0.8)
             place(out, t, x, 0.45 if L != "bell" else 0.6)
         b += 1
+    if warm: out = warmth(out, chords, beat * 4, minor, STOP)
     if stop is not None:
         i = int(STOP * SR); out[i:] = 0; out[max(0, i - 2880):i] *= np.linspace(1, 0, min(2880, i))
         if drone_after_stop and dur - stop > 0.8:

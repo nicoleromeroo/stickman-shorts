@@ -253,9 +253,10 @@ of a run. Copy the example's `index.html` unchanged; write `world.js`, `story.js
 ## Step 5 — sound + build
 - `work/<dir>/audio.py` (copy `examples3d/eiffel/audio.py`): `score(D, preset, seed, stop=F(twist_frame))` + SFX cues
   (whoosh, ting, thunk, creak, rustle, pop, shh, step, chuff, whistle, slide_down, scrape, ding_cash …) on the visual beats.
-  Only synthesized audio. **Presets:** sly, mystery, upbeat, chip, cozy, tense, hype, dreamy — never the same preset twice in
+  Only synthesized audio. **Warm sound (Nicole, 2 Dec: the old music sounded too dry):** `score()` now adds a soft held-chord bed,
+  tames the highs and puts the music in a room reverb by default (`warm=True`); never turn it off. **Presets:** sly, mystery, upbeat, chip, cozy, tense, hype, dreamy — never the same preset twice in
   one day (the series keeps its fixed preset); give every video its own seed.
-- Levels are fixed by `engine3d/mix.py` (Nicole, 28 Nov: music at 10 % of the voice level, −20 dB gated RMS; SFX ~15 % with
+- Levels are fixed by `engine3d/mix.py` (Nicole, 2 Dec: music at **5 %** of the voice level, −26 dB gated RMS (was 10 %); SFX ~15 % with
   peaks capped at 0.35× the voice peak — the voice must be easy to follow). Never raise them. Never edit or re-time Nicole's voice.
 - `bash engine3d/build.sh work/<dir>` renders all frames (resumable), mixes, masters to ~−14 LUFS and writes
   `work/<dir>/final.mp4` + `qa_sheet.jpg`. Look at the QA sheet; frozen spans ≥0.4 s or black frames need a fix.

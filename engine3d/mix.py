@@ -1,5 +1,5 @@
 """python3 mix.py voice.mp3 music.wav sfx.wav -> <out.wav> (4th arg, default mix.wav next to the music stem)
-Music gated RMS = 10 % of the voice gated RMS (-20 dB, Nicole 28 Nov). SFX gated RMS <= 15 %, SFX peaks <= 0.35 x voice peak. Voice untouched."""
+Music gated RMS = 5 % of the voice gated RMS (-26 dB, Nicole 2 Dec; was 10 % from 28 Nov). SFX gated RMS <= 15 %, SFX peaks <= 0.35 x voice peak. Voice untouched."""
 import sys, subprocess, numpy as np, wave
 SR = 48000
 def load(p):
@@ -12,7 +12,7 @@ db = lambda x: 20 * np.log10(max(x, 1e-12))
 v, m, s = load(sys.argv[1]), load(sys.argv[2]), load(sys.argv[3])
 L = len(v); m = np.pad(m, (0, max(0, L - len(m))))[:L]; s = np.pad(s, (0, max(0, L - len(s))))[:L]
 rv, pv = gated_rms(v), np.abs(v).max()
-MUSIC_REL, SFX_REL, SFX_PEAK = 0.10, 0.15, 0.35  # Nicole 28 Nov: background must not compete with the voice
+MUSIC_REL, SFX_REL, SFX_PEAK = 0.05, 0.15, 0.35  # Nicole 2 Dec: music 5 % (was 10 %); background must not compete with the voice
 gm = MUSIC_REL * rv / gated_rms(m)
 gs = SFX_REL * rv / gated_rms(s)
 gs = min(gs, SFX_PEAK * pv / np.abs(s).max())
