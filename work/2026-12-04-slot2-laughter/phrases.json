@@ -1,0 +1,177 @@
+[
+ {
+  "text": "Someone near you starts laughing.",
+  "t0": 0.0,
+  "t1": 1.553,
+  "f0": 0,
+  "f1": 47
+ },
+ {
+  "text": "Try not to join in.",
+  "t0": 2.269,
+  "t1": 3.274,
+  "f0": 68,
+  "f1": 98
+ },
+ {
+  "text": "You can't,",
+  "t0": 4.029,
+  "t1": 4.599,
+  "f0": 121,
+  "f1": 138
+ },
+ {
+  "text": "right?",
+  "t0": 4.599,
+  "t1": 4.884,
+  "f0": 138,
+  "f1": 147
+ },
+ {
+  "text": "Laughing is contagious.",
+  "t0": 5.509,
+  "t1": 7.133,
+  "f0": 165,
+  "f1": 214
+ },
+ {
+  "text": "Now imagine it lasts for weeks.",
+  "t0": 7.838,
+  "t1": 9.915,
+  "f0": 235,
+  "f1": 297
+ },
+ {
+  "text": "You're at a girls' school in today's Tanzania.",
+  "t0": 10.045,
+  "t1": 13.123,
+  "f0": 301,
+  "f1": 394
+ },
+ {
+  "text": "It's nineteen sixty-two.",
+  "t0": 13.638,
+  "t1": 15.002,
+  "f0": 409,
+  "f1": 450
+ },
+ {
+  "text": "A few girls start laughing.",
+  "t0": 15.765,
+  "t1": 17.159,
+  "f0": 473,
+  "f1": 515
+ },
+ {
+  "text": "Then your friends.",
+  "t0": 17.777,
+  "t1": 18.63,
+  "f0": 533,
+  "f1": 559
+ },
+ {
+  "text": "Then you.",
+  "t0": 19.195,
+  "t1": 19.836,
+  "f0": 576,
+  "f1": 595
+ },
+ {
+  "text": "Soon,",
+  "t0": 20.47,
+  "t1": 20.791,
+  "f0": 614,
+  "f1": 624
+ },
+ {
+  "text": "ninety-five girls have it.",
+  "t0": 20.791,
+  "t1": 23.039,
+  "f0": 624,
+  "f1": 691
+ },
+ {
+  "text": "Some cry.",
+  "t0": 23.739,
+  "t1": 24.621,
+  "f0": 712,
+  "f1": 739
+ },
+ {
+  "text": "Some faint.",
+  "t0": 25.101,
+  "t1": 25.923,
+  "f0": 753,
+  "f1": 778
+ },
+ {
+  "text": "Doctors find no cause.",
+  "t0": 26.615,
+  "t1": 28.605,
+  "f0": 798,
+  "f1": 858
+ },
+ {
+  "text": "Your school closes.",
+  "t0": 29.315,
+  "t1": 30.582,
+  "f0": 879,
+  "f1": 917
+ },
+ {
+  "text": "The laughing follows you home.",
+  "t0": 31.202,
+  "t1": 32.725,
+  "f0": 936,
+  "f1": 982
+ },
+ {
+  "text": "Guess how many schools had to close.",
+  "t0": 33.433,
+  "t1": 35.405,
+  "f0": 1003,
+  "f1": 1062
+ },
+ {
+  "text": "Fourteen.",
+  "t0": 36.193,
+  "t1": 37.076,
+  "f0": 1086,
+  "f1": 1112
+ },
+ {
+  "text": "No virus.",
+  "t0": 37.692,
+  "t1": 38.469,
+  "f0": 1131,
+  "f1": 1154
+ },
+ {
+  "text": "No poison.",
+  "t0": 38.821,
+  "t1": 39.483,
+  "f0": 1165,
+  "f1": 1184
+ },
+ {
+  "text": "Scientists think it was stress,",
+  "t0": 40.138,
+  "t1": 41.713,
+  "f0": 1204,
+  "f1": 1251
+ },
+ {
+  "text": "jumping from person to person.",
+  "t0": 41.713,
+  "t1": 43.812,
+  "f0": 1251,
+  "f1": 1314
+ },
+ {
+  "text": "Like that laugh almost jumped to you.",
+  "t0": 44.37,
+  "t1": 46.838,
+  "f0": 1331,
+  "f1": 1405
+ }
+]
