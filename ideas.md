@@ -6,18 +6,6 @@ Re-verify facts before using an idea. Move used ideas to "## Done" with date + s
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 
-## T10. The Song Made in the Last Ten Minutes
-- **Hook:** "You've seen the Kung Fu Fighting bottle stack — but that song was a throwaway, recorded in the last ten minutes of studio time."
-- **Twist:** For five weeks it sold almost nothing and no radio played it. Then it hit number one in Britain and America and sold eleven million records. The A-side it was meant to back up? Nobody remembers it.
-- **Why it animates well:** A studio clock ticking down, a singer rushing two takes, a record nobody buys, dance-club crowds, a sales counter spinning to 11,000,000.
-- **True:** Carl Douglas, 1974. Planned B-side to "I Want to Give You My Everything"; recorded in the last ~10 min of a 3-hour session, two takes; no airplay for the first five weeks; UK No. 1 (3 weeks), US Billboard Hot 100 No. 1; ~11 million sold worldwide "eventually" (Wikipedia "Kung Fu Fighting"; Far Out Magazine). Don't say "sold 11 million in 1974". No lyrics quoted or sung. Post between 4–13 Dec (meme fades fast).
-
-## T9. Real Zombies Exist. They're Ants.
-- **Hook:** "Zombie survival stories are all over your For You page — but in the rainforest, real zombies are climbing plants right now."
-- **Twist:** Scientists looked inside and found the ant's brain untouched. The fungus never takes the brain — it just grabs every muscle and drives.
-- **Why it animates well:** An ant leaving its colony, climbing a stalk, clamping a leaf vein ~25 cm up, a stalk sprouting from its head, spores drifting down on the ants below. Cartoony, not gross.
-- **True:** Ophiocordyceps fungus in carpenter ants: leave the nest, bite a leaf vein about 10 inches (~25 cm) above the ground, die; days later a stalk grows from the base of the head and drops spores; 2017 PNAS study (Hughes, Penn State) found no fungal cells in the brain, fungus surrounds and controls the muscles (psu.edu news; National Geographic; ASU Ask A Biologist). No "48-million-year-old fossil" claim (not verified). Don't name or draw any game/show. Post between 4–16 Dec.
-
 ## T11. The Piano Song Whose Writer Lost His Heart
 - **Hook:** "That sad piano song in every edit on your feed? The man who wrote it had his heart smuggled across borders in a jar."
 - **Twist:** In 2014 scientists finally checked it — secretly, near midnight — and weren't allowed to open the jar. They added hot wax, sealed it back up, and nobody may look again for fifty years.
@@ -115,6 +103,8 @@ video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-05 slot4 | T10. The Song Made in the Last Ten Minutes
+- 2026-12-05 slot2 | T9. Real Zombies Exist. They're Ants.
 - 2026-12-04 slot4 | T5 The Christmas Song That Took 25 Years to Hit No. 1
 - 2026-12-04 slot2 | T1 The School That Couldn't Stop Laughing
 - 2026-12-03 slot4 | T4 The First Chatbot Fooled Its Maker's Secretary (ELIZA)
