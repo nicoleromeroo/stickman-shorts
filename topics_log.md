@@ -123,6 +123,8 @@ Every video ever made. The daily run reads this to avoid repeats.
 - 2026-12-04 slot4 | 3D story (Gen Z trend T5, December) | The Christmas Song That Took 25 Years to Hit No. 1 | sources: NPR, Billboard, TheWrap, Newsweek (Economist estimate)
 - 2026-12-04 slot2 | 3D story (YOU video, T1) | The School That Couldn't Stop Laughing — 1962 Tanganyika laughter epidemic: 95 girls, 14 schools closed, no physical cause, stress the best explanation (True; cause hedged) | preset mystery seed 23 | sources: en.wikipedia.org (Tanganyika laughter epidemic, Bartholomew 2001), mentalfloss.com, psychologytoday.com (Provine)
 
+- 2026-12-05 slot4 | STORY (YOU, trend T10 Kung Fu Fighting bottle stack) | The Song You Know Was a 10-Minute Leftover | sources: en.wikipedia.org Kung_Fu_Fighting, faroutmagazine.co.uk, aol.com (Parade), stereogum.com
+
 ## Problems
 - 2026-11-16: the original slot2 for 16 Nov (head-heat myth-buster) was not a finance video and, like slot1 and the test, was uploaded as a private review copy. Added a finance video for 12:30 under tag video-20261116-slot2fin on Nicole's request.
 - 2026-11-16: GitHub's scheduled upload runs were skipped between 01:10 and 10:06 UTC (cron at :23 is not reliable). Triggered the upload workflow manually; the 12:30 finance video made it. Added a 14:00 facts video because the 08:00 one was private.
