@@ -1,5 +1,5 @@
 {
- "uploaded_count": 92,
+ "uploaded_count": 93,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -737,6 +737,14 @@
    "mode": "scheduled 2026-12-04T15:00:00Z",
    "publish_at": "2026-12-04T16:00:00+01:00",
    "uploaded_at": "2026-12-02T20:32:38+00:00"
+  },
+  {
+   "tag": "video-20261205-slot4",
+   "video_id": "aDhoeTzmCp8",
+   "title": "The Song You Know Was a 10-Minute Leftover \ud83c\udfb5 #shorts",
+   "mode": "scheduled 2026-12-05T10:30:00Z",
+   "publish_at": "2026-12-05T11:30:00+01:00",
+   "uploaded_at": "2026-12-03T15:26:29+00:00"
   }
  ]
 }
