@@ -1,0 +1,142 @@
+[
+ {
+  "text": "That singing cat trend all over your feed?",
+  "t0": 0.0,
+  "t1": 2.745,
+  "f0": 0,
+  "f1": 82
+ },
+ {
+  "text": "Your cat meows at you every morning.",
+  "t0": 2.745,
+  "t1": 5.489,
+  "f0": 82,
+  "f1": 165
+ },
+ {
+  "text": "But at other cats?",
+  "t0": 5.94,
+  "t1": 7.151,
+  "f0": 178,
+  "f1": 215
+ },
+ {
+  "text": "Silence.",
+  "t0": 7.825,
+  "t1": 8.606,
+  "f0": 235,
+  "f1": 258
+ },
+ {
+  "text": "Grown cats almost never meow at each other.",
+  "t0": 9.033,
+  "t1": 12.316,
+  "f0": 271,
+  "f1": 369
+ },
+ {
+  "text": "They talk with smells,",
+  "t0": 12.705,
+  "t1": 14.099,
+  "f0": 381,
+  "f1": 423
+ },
+ {
+  "text": "looks and touch.",
+  "t0": 14.099,
+  "t1": 15.145,
+  "f0": 423,
+  "f1": 454
+ },
+ {
+  "text": "So who is the meow for?",
+  "t0": 15.292,
+  "t1": 17.41,
+  "f0": 459,
+  "f1": 522
+ },
+ {
+  "text": "Cats or you?",
+  "t0": 17.41,
+  "t1": 18.468,
+  "f0": 522,
+  "f1": 554
+ },
+ {
+  "text": "Guess before the end.",
+  "t0": 18.925,
+  "t1": 20.57,
+  "f0": 568,
+  "f1": 617
+ },
+ {
+  "text": "Rewind.",
+  "t0": 21.413,
+  "t1": 22.638,
+  "f0": 642,
+  "f1": 679
+ },
+ {
+  "text": "Your cat is a tiny kitten.",
+  "t0": 23.358,
+  "t1": 26.248,
+  "f0": 701,
+  "f1": 787
+ },
+ {
+  "text": "It mews to call its mum.",
+  "t0": 26.613,
+  "t1": 28.2,
+  "f0": 798,
+  "f1": 846
+ },
+ {
+  "text": "Most cats grow out of it.",
+  "t0": 28.868,
+  "t1": 30.353,
+  "f0": 866,
+  "f1": 911
+ },
+ {
+  "text": "Feral cats almost never meow.",
+  "t0": 31.027,
+  "t1": 33.322,
+  "f0": 931,
+  "f1": 1000
+ },
+ {
+  "text": "But your cat learned something.",
+  "t0": 33.683,
+  "t1": 35.436,
+  "f0": 1010,
+  "f1": 1063
+ },
+ {
+  "text": "When it meows,",
+  "t0": 35.939,
+  "t1": 36.938,
+  "f0": 1078,
+  "f1": 1108
+ },
+ {
+  "text": "you answer.",
+  "t0": 37.165,
+  "t1": 38.115,
+  "f0": 1115,
+  "f1": 1143
+ },
+ {
+  "text": "Scientists think it kept its baby voice for humans.",
+  "t0": 38.775,
+  "t1": 42.371,
+  "f0": 1163,
+  "f1": 1271
+ },
+ {
+  "text": "For you.",
+  "t0": 42.928,
+  "t1": 43.651,
+  "f0": 1288,
+  "f1": 1310
+ }
+]

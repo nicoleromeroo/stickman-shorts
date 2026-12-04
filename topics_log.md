@@ -126,6 +126,9 @@ Every video ever made. The daily run reads this to avoid repeats.
 - 2026-12-05 slot4 | STORY (YOU, trend T10 Kung Fu Fighting bottle stack) | The Song You Know Was a 10-Minute Leftover | sources: en.wikipedia.org Kung_Fu_Fighting, faroutmagazine.co.uk, aol.com (Parade), stereogum.com
 - 2026-12-05 slot2 | STORY (YOU, trend T9 zombie stories) | Real Zombies Exist. They're Ants. | sources: loc.gov Everyday Mysteries, psu.edu (PNAS 2017), nationalgeographic.com
 
+- 2026-12-06 slot2 | 3D story (YOU, trend T14 singing-cat trend) | Your Cat Doesn't Meow at Other Cats | sources: Stanford Dish on Science, Discover Magazine, Catster/ASPCA, Wikipedia (Meow)
+- 2026-12-04 (20:40 run): 5 Dec both slots and 6 Dec slot4 were already queued; scripts for 5 + 6 Dec already existed, none written. Built + queued 6 Dec slot2 (cat meow, YOU video; preset cozy ≠ slot4's quirky, seed 1262). Facts were opened and checked in the 15:40 run today; "almost never" kept everywhere. Trend named in words only, nothing from it drawn. ElevenLabs credits still unreadable (HTTP 401 on user read); this voice used ~486 credits.
+
 ## Problems
 - 2026-11-16: the original slot2 for 16 Nov (head-heat myth-buster) was not a finance video and, like slot1 and the test, was uploaded as a private review copy. Added a finance video for 12:30 under tag video-20261116-slot2fin on Nicole's request.
 - 2026-11-16: GitHub's scheduled upload runs were skipped between 01:10 and 10:06 UTC (cron at :23 is not reliable). Triggered the upload workflow manually; the 12:30 finance video made it. Added a 14:00 facts video because the 08:00 one was private.
