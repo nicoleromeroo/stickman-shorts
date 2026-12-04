@@ -1,5 +1,5 @@
 {
- "uploaded_count": 95,
+ "uploaded_count": 96,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -761,6 +761,14 @@
    "mode": "scheduled 2026-12-06T10:30:00Z",
    "publish_at": "2026-12-06T11:30:00+01:00",
    "uploaded_at": "2026-12-04T15:28:05+00:00"
+  },
+  {
+   "tag": "video-20261206-slot2",
+   "video_id": "_kGbCPpFjdo",
+   "title": "Your Cat Doesn't Meow at Other Cats \ud83d\udc31 #shorts",
+   "mode": "scheduled 2026-12-06T15:00:00Z",
+   "publish_at": "2026-12-06T16:00:00+01:00",
+   "uploaded_at": "2026-12-04T20:13:33+00:00"
   }
  ]
 }
