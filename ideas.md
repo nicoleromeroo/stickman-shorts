@@ -7,18 +7,6 @@ Order = most urgent first (scan of Fri 4 Dec 2026). Check each card's "post betw
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 
-## T13. The First Song Ever Recorded Couldn't Be Played
-- **Hook:** "Your Spotify Wrapped counted every minute you listened this year — but the first voice ever recorded had to wait a hundred and forty-eight years for anyone to hear it."
-- **Twist:** When scientists finally played it in 2008, everyone heard a young girl singing. It was playing twice too fast: it was a grown man — probably the inventor himself — singing very, very slowly.
-- **Why it animates well:** 1860 Paris workshop, a horn and a needle scratching wavy lines onto sooty paper, the paper in a drawer for a century and a half, a modern lab scanning it, a "girl" card that slows down and turns into a bearded man.
-- **True:** Édouard-Léon Scott de Martinville patented the phonautograph 25 Mar 1857; it "was not designed to play back sounds"; phonautogram of 9 Apr 1860, "Au clair de la lune" (~20 s); in 2008 the First Sounds project, using Lawrence Berkeley National Lab's IRENE technology, played it back; it "was initially played at double the original recording speed and believed to be the voice of a woman or child"; at the correct speed "the voice of a man, almost certainly Scott de Martinville himself" singing slowly (Wikipedia "Phonautograph" + "Édouard-Léon Scott de Martinville"; NPR 27 Mar 2008 confirms the 1860 date and song; firstsounds.org). The year of the speed correction (2009) is not confirmed on an opened page → say "then someone noticed" without a year; say "almost certainly" for Scott. Wrapped: #spotifywrapped +213 % worldwide on 4 Dec (Tokchart); Bad Bunny top artist for the 5th time, 19.5B streams (Euronews 2 Dec). Never draw the app or its logo. Post between 4–12 Dec (Wrapped buzz fades fast).
-
-## T14. Your Cat Doesn't Meow at Other Cats
-- **Hook:** "That meowing cat cover of a love song all over your feed? Here's the weird part: your cat almost never meows at other cats."
-- **Twist:** Kittens call their mum, then grown cats mostly stop — except with humans. Your cat kept its baby voice just for you. Stray cats with no humans barely meow at all.
-- **Why it animates well:** A teen on the sofa and a cat card staring, two cats silently ignoring each other on a wall, a tiny kitten mewing at its mother, the grown cat turning to the human and meowing, a quiet street cat.
-- **True:** "Adult cats rarely meow to each other, and so adult meowing to human beings is generally considered a post-domestication extension of meowing by kittens: a call for attention" (Wikipedia "Meow", citing Bradshaw, J. Veterinary Behavior 2016); kitten "mew… apparently used to solicit attention from the kitten's mother"; "Feral cats meow much less often than cats with owners" (Wikipedia citing Live Science). Hedge: "scientists think". Re-verify on Live Science / a vet-school page before scripting (only one page opened). Trend: "My moon my meow" cat montage, 474 creators in 7 days, new this week (Virlo, 4 Dec). Name the trend in words only, no lyrics. Post between 4–14 Dec.
-
 ## T6. The Game That Made a Billion Before Anyone Played It
 - **Hook:** "GTA 6 made more money before launch day than most movies make ever."
 - **Twist:** About 17 million people paid for a game they couldn't play yet, then waited a week staring at a download bar.
@@ -140,6 +128,8 @@ video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-06 slot4 | T13. The First Song Ever Recorded Couldn't Be Played (Spotify Wrapped)
+- 2026-12-06 slot2 | T14. Your Cat Doesn't Meow at Other Cats (singing-cat trend)
 - 2026-12-05 slot4 | T10. The Song Made in the Last Ten Minutes
 - 2026-12-05 slot2 | T9. Real Zombies Exist. They're Ants.
 - 2026-12-04 slot4 | T5 The Christmas Song That Took 25 Years to Hit No. 1

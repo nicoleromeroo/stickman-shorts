@@ -1,0 +1,8 @@
+# Sources — Your Cat Doesn't Meow at Other Cats (True, hedged "scientists think")
+Trend card T14 (singing-cat montage trend, "My moon my meow", trends.md #5; 474 creators / 7 days, Virlo 4 Dec). Trend named only as "that singing cat trend"; no lyrics, nothing drawn from it.
+Checked 4 Dec 2026 (15:40 run), pages opened:
+- https://en.wikipedia.org/wiki/Meow — "Adult cats rarely meow to each other, and so adult meowing to human beings is generally considered a post-domestication extension of meowing by kittens: a call for attention" (Bradshaw 2016); "mew… apparently used to solicit attention from the kitten's mother"; "Feral cats meow much less often than cats with owners." True.
+- https://thedishonscience.stanford.edu/articles/feline-vocalization-its-the-cats-meow — "feral cats almost never meow, and cat-cat interactions usually rely on sight, smell, or touch"; "Is it possible that the meow is just a grown-up version of the mew? Scientists think so."; cats learn what sounds get a response. → lines 4–6, 11–14. True/hedged.
+- https://www.catster.com/cat-behavior/do-feral-cats-meow/ (vet-checked) — ASPCA: "adult cats don't meow at each other but only at people"; kittens meow at mothers when hungry or uncomfortable, "they outgrow it when they get older". → line 10. True.
+- https://www.discovermagazine.com/cats-rarely-meow-at-other-cats-do-they-save-their-voices-for-us-here-s-what-we-know-48602 (Jan 2026) — Carly Moody (UC Davis): "We tend to talk to them, so they learn that's an effective way to communicate with us" → line 13. True.
+"Almost never" (not "never") kept everywhere; cats do hiss/yowl at each other — the script only talks about meows.
