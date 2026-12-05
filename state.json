@@ -1,5 +1,5 @@
 {
- "uploaded_count": 96,
+ "uploaded_count": 97,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -769,6 +769,14 @@
    "mode": "scheduled 2026-12-06T15:00:00Z",
    "publish_at": "2026-12-06T16:00:00+01:00",
    "uploaded_at": "2026-12-04T20:13:33+00:00"
+  },
+  {
+   "tag": "video-20261207-slot4",
+   "video_id": "uLmUhTwupug",
+   "title": "Mario Was Named After a Total Stranger \ud83c\udfae #shorts",
+   "mode": "scheduled 2026-12-07T10:30:00Z",
+   "publish_at": "2026-12-07T11:30:00+01:00",
+   "uploaded_at": "2026-12-05T15:11:03+00:00"
   }
  ]
 }
