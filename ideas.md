@@ -13,23 +13,11 @@ video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme
 - **Why it animates well:** A countdown clock, a giant pre-order queue, a download bar crawling, a money pile growing.
 - **True (estimates):** Sensor Tower ~17.07M copies / $1.65B by 18 Nov 2026; PlayStation and Xbox store pre-order records (PlayStation Blog 10 Nov 2026). Say "estimated". Ride The Game Awards (10 Dec, GTA VI has 8 nominations, Gematsu). Post between 4–12 Dec. USK 18 game: only money/records/waiting, nothing from inside the game.
 
-## T15. The Hero Named After an Angry Landlord
-- **Hook:** "The Super Mario Galaxy Movie just landed on Netflix — but Mario was almost called Jumpman, and you can thank a landlord for his name."
-- **Twist:** The story goes that the landlord stormed in demanding late rent, and the team named their hero after him. He lived to eighty-four and almost never talked about it.
-- **Why it animates well:** A cold 1981 warehouse full of unsold arcade cabinets, a tiny team at a desk, a tall man in a doorway with a rent bill, a whiteboard where "JUMPMAN" gets crossed out, a timeline of game boxes stacking up.
-- **True / Disputed:** Nintendo of America rented a warehouse in Washington state from Mario Segale; the character "was simply called Jumpman" before; Segale "allegedly stormed into Nintendo's offices in Tukwila, Wash., demanding they catch up on late rent" (NPR obituary, Nov 2018); Miyamoto confirmed in 2015 the name came from Segale; the rent story comes from David Sheff's 1993 book "Game Over" and is contradicted by ex-warehouse manager Don James (Wikipedia "Mario Segale"). Segale died 27 Oct 2018, aged 84. → Name = True, rent confrontation = Disputed: say "the story goes". Netflix arrival 30 Nov 2026 US (What's on Netflix). Never draw Mario, his hat, Nintendo logos or game imagery — "a cartoon plumber hero" in words only. Post between 4–16 Dec.
-
 ## T16. Spider-Man Was Hidden in a Dying Comic
 - **Hook:** "You're watching Spider-Man: Brand New Day on Netflix like millions of others — but Spider-Man only exists because his comic was about to be cancelled."
 - **Twist:** His boss didn't like the idea, so the hero got squeezed into the last issue of a comic nobody expected to last. In 2021, one copy of that "throwaway" issue sold for three point six million dollars.
 - **Why it animates well:** A 1962 comic office, a stern boss shaking his head, a writer sneaking pages into a stack marked "LAST ISSUE", a newsstand, an auction hammer slamming down as the price ticks up to $3,600,000.
 - **True / Disputed:** Spider-Man debuted in Amazing Fantasy #15 (cover date Aug 1962), the final issue; Stan Lee recalled the title "had been slated for cancellation", the "only reason Goodman allowed him to present Spider-Man" — but a citation says the cancellation "had not been made when it went to print" (Wikipedia "Amazing Fantasy", "Spider-Man") → frame as "Stan Lee said…". Goodman objected (per Lee, 1986) — don't quote "people hate spiders" (not verified). Sept 2021 a CGC 9.6 copy sold at Heritage Auctions for $3,600,000, Guinness record. Trend: Brand New Day No. 4 on Netflix Global Top 10 films, 9.5M views, 23–29 Nov (Netflix Tudum); grossed $2.513B worldwide (Wikipedia). Never draw Spider-Man, his suit, logo, web or the comic cover — "a masked hero" in words only. Don't post on the same day as T7 (also Marvel). Post between 4–17 Dec.
-
-## T11. The Piano Song Whose Writer Lost His Heart
-- **Hook:** "That sad piano song in every edit on your feed? The man who wrote it had his heart smuggled across borders in a jar."
-- **Twist:** In 2014 scientists finally checked it — secretly, near midnight — and weren't allowed to open the jar. They added hot wax, sealed it back up, and nobody may look again for fifty years.
-- **Why it animates well:** A pianist in 1840s Paris, a sister hiding a jar under her cloak past border guards, a church pillar in Warsaw, a midnight team with cameras and a candle of wax.
-- **True:** Chopin's heart was taken to Warsaw by his eldest sister Ludwika, hidden under her cloak past Austrian and Russian authorities, kept in alcohol "possibly cognac", now in a pillar of Holy Cross Church; secret exam 14 Apr 2014 by a 13-person team, >1,000 photos, hot wax added, no samples; jar not opened; likely tuberculosis with pericarditis; no new look for ~50 years (NPR 17 Nov 2014; Smithsonian Magazine). Say "possibly cognac". His note asked for his BODY to be opened "so that I may not be buried alive" — don't claim he asked for the heart to be removed because of that. Trend sound: Nocturne Op. 9 No. 2, 102.8M views (TrendRole) — don't state the year he wrote it (unverified). Draw a sealed jar only, never a real heart. Post between 4–20 Dec.
 
 ## T17. The Book Written on a Fifty-Dollar Bet
 - **Hook:** "You watch The Grinch every December — but his author once wrote a whole book with only fifty different words, just to win a bet."
@@ -128,6 +116,8 @@ video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-07 slot4 | T15. The Hero Named After a Stranger (Mario movie on Netflix)
+- 2026-12-07 slot2 | T11. Chopin's Heart in a Jar (Chopin late-night piano sound)
 - 2026-12-06 slot4 | T13. The First Song Ever Recorded Couldn't Be Played (Spotify Wrapped)
 - 2026-12-06 slot2 | T14. Your Cat Doesn't Meow at Other Cats (singing-cat trend)
 - 2026-12-05 slot4 | T10. The Song Made in the Last Ten Minutes
