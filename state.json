@@ -1,5 +1,5 @@
 {
- "uploaded_count": 97,
+ "uploaded_count": 98,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -777,6 +777,14 @@
    "mode": "scheduled 2026-12-07T10:30:00Z",
    "publish_at": "2026-12-07T11:30:00+01:00",
    "uploaded_at": "2026-12-05T15:11:03+00:00"
+  },
+  {
+   "tag": "video-20261207-slot2",
+   "video_id": "BaOL2bsXitI",
+   "title": "That Sad Piano Song's Writer: His Heart Is in a Jar \ud83c\udfb9 #shorts",
+   "mode": "scheduled 2026-12-07T15:00:00Z",
+   "publish_at": "2026-12-07T16:00:00+01:00",
+   "uploaded_at": "2026-12-05T20:17:56+00:00"
   }
  ]
 }
