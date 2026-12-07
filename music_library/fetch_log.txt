@@ -1,0 +1,99 @@
+catalogue: 1443 pieces
+festive: 0 already
+  ok   festive: Jingle Bells
+  ok   festive: We Wish you a Merry Christmas
+  ok   festive: Deck the Halls B
+  MISS festive: Carol of the Bells (HTTP Error 404: Not Found)
+  ok   festive: Christmas Rap
+festive: 4 tracks
+epic: 0 already
+  ok   epic: Heroic Age
+  ok   epic: Five Armies
+  ok   epic: Rites
+  ok   epic: Clash Defiant
+epic: 4 tracks
+heroic: 0 already
+  ok   heroic: Impact Prelude
+  ok   heroic: Heroic Age
+  ok   heroic: Achilles
+  ok   heroic: Crusade - Heavy Industry
+heroic: 4 tracks
+quirky: 0 already
+  ok   quirky: Monkeys Spinning Monkeys
+  ok   quirky: Fluffing a Duck
+  ok   quirky: Pixel Peeker Polka - faster
+  ok   quirky: Carefree
+quirky: 4 tracks
+upbeat: 0 already
+  ok   upbeat: Carefree
+  ok   upbeat: Life of Riley
+  ok   upbeat: Wholesome
+  ok   upbeat: Happy Alley
+upbeat: 4 tracks
+sly: 0 already
+  ok   sly: Sneaky Snitch
+  ok   sly: Investigations
+  ok   sly: Scheming Weasel faster
+  ok   sly: Night on the Docks - Sax
+sly: 4 tracks
+funky: 0 already
+  ok   funky: Funkorama
+  ok   funky: Groove Grove
+  ok   funky: Cut and Run
+  ok   funky: Disco Lounge
+funky: 4 tracks
+mystery: 0 already
+  ok   mystery: Investigations
+  MISS mystery: Mysterious Ambience (HTTP Error 404: Not Found)
+  ok   mystery: Gathering Darkness
+  ok   mystery: Ossuary 6 - Air
+  ok   mystery: Secret of Tiki Island
+mystery: 4 tracks
+spooky: 0 already
+  ok   spooky: Darkest Child
+  ok   spooky: Ghost Story
+  ok   spooky: Ghostpocalypse - 7 Master
+  ok   spooky: Danse Macabre
+spooky: 4 tracks
+tense: 0 already
+  ok   tense: Volatile Reaction
+  ok   tense: Movement Proposition
+  ok   tense: Hitman
+  ok   tense: Unholy Knight
+tense: 4 tracks
+chip: 0 already
+  ok   chip: 8bit Dungeon Boss
+  ok   chip: Pixelland
+  ok   chip: 8bit Dungeon Level
+  ok   chip: Arcadia
+chip: 4 tracks
+hype: 0 already
+  ok   hype: Raving Energy
+  ok   hype: Hyperfun
+  ok   hype: Severe Tire Damage
+  ok   hype: Zap Beat
+hype: 4 tracks
+synthwave: 0 already
+  ok   synthwave: Voxel Revolution
+  ok   synthwave: Inspired
+  ok   synthwave: Cyborg Ninja
+  ok   synthwave: Spazzmatica Polka
+synthwave: 4 tracks
+cozy: 0 already
+  ok   cozy: Wallpaper
+  ok   cozy: Easy Lemon
+  ok   cozy: Daily Beetle
+  ok   cozy: Local Forecast - Elevator
+cozy: 4 tracks
+lofi: 0 already
+  ok   lofi: Lobby Time
+  ok   lofi: Local Forecast - Elevator
+  ok   lofi: Bossa Antigua
+  ok   lofi: Smooth Lovin
+lofi: 4 tracks
+dreamy: 0 already
+  ok   dreamy: Dreamer
+  ok   dreamy: Floating Cities
+  ok   dreamy: Meditation Impromptu 02
+  ok   dreamy: Healing
+dreamy: 4 tracks

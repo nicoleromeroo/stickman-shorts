@@ -1,0 +1,386 @@
+{
+ "music_library/festive/Jingle_Bells.mp3": {
+  "title": "Jingle Bells",
+  "mood": "festive",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jingle%20Bells.mp3",
+  "credit": "Music: \"Jingle Bells\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/festive/We_Wish_you_a_Merry_Christmas.mp3": {
+  "title": "We Wish you a Merry Christmas",
+  "mood": "festive",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/We%20Wish%20You.mp3",
+  "credit": "Music: \"We Wish you a Merry Christmas\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/festive/Deck_the_Halls_B.mp3": {
+  "title": "Deck the Halls B",
+  "mood": "festive",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deck%20the%20Halls%20B.mp3",
+  "credit": "Music: \"Deck the Halls B\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/festive/Christmas_Rap.mp3": {
+  "title": "Christmas Rap",
+  "mood": "festive",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Christmas%20Rap.mp3",
+  "credit": "Music: \"Christmas Rap\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/epic/Heroic_Age.mp3": {
+  "title": "Heroic Age",
+  "mood": "epic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+  "credit": "Music: \"Heroic Age\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/epic/Five_Armies.mp3": {
+  "title": "Five Armies",
+  "mood": "epic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
+  "credit": "Music: \"Five Armies\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/epic/Rites.mp3": {
+  "title": "Rites",
+  "mood": "epic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rites.mp3",
+  "credit": "Music: \"Rites\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/epic/Clash_Defiant.mp3": {
+  "title": "Clash Defiant",
+  "mood": "epic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clash%20Defiant.mp3",
+  "credit": "Music: \"Clash Defiant\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/heroic/Impact_Prelude.mp3": {
+  "title": "Impact Prelude",
+  "mood": "heroic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
+  "credit": "Music: \"Impact Prelude\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/heroic/Heroic_Age.mp3": {
+  "title": "Heroic Age",
+  "mood": "heroic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+  "credit": "Music: \"Heroic Age\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/heroic/Achilles.mp3": {
+  "title": "Achilles",
+  "mood": "heroic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achilles.mp3",
+  "credit": "Music: \"Achilles\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/heroic/Crusade_-_Heavy_Industry.mp3": {
+  "title": "Crusade - Heavy Industry",
+  "mood": "heroic",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade%20-%20Heavy%20Industry.mp3",
+  "credit": "Music: \"Crusade - Heavy Industry\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/quirky/Monkeys_Spinning_Monkeys.mp3": {
+  "title": "Monkeys Spinning Monkeys",
+  "mood": "quirky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+  "credit": "Music: \"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/quirky/Fluffing_a_Duck.mp3": {
+  "title": "Fluffing a Duck",
+  "mood": "quirky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluffing%20a%20Duck.mp3",
+  "credit": "Music: \"Fluffing a Duck\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/quirky/Pixel_Peeker_Polka_-_faster.mp3": {
+  "title": "Pixel Peeker Polka - faster",
+  "mood": "quirky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixel%20Peeker%20Polka%20-%20faster.mp3",
+  "credit": "Music: \"Pixel Peeker Polka - faster\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/quirky/Carefree.mp3": {
+  "title": "Carefree",
+  "mood": "quirky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+  "credit": "Music: \"Carefree\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/upbeat/Carefree.mp3": {
+  "title": "Carefree",
+  "mood": "upbeat",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
+  "credit": "Music: \"Carefree\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/upbeat/Life_of_Riley.mp3": {
+  "title": "Life of Riley",
+  "mood": "upbeat",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Life%20of%20Riley.mp3",
+  "credit": "Music: \"Life of Riley\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/upbeat/Wholesome.mp3": {
+  "title": "Wholesome",
+  "mood": "upbeat",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wholesome.mp3",
+  "credit": "Music: \"Wholesome\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/upbeat/Happy_Alley.mp3": {
+  "title": "Happy Alley",
+  "mood": "upbeat",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Happy%20Alley.mp3",
+  "credit": "Music: \"Happy Alley\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/sly/Sneaky_Snitch.mp3": {
+  "title": "Sneaky Snitch",
+  "mood": "sly",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3",
+  "credit": "Music: \"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/sly/Investigations.mp3": {
+  "title": "Investigations",
+  "mood": "sly",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+  "credit": "Music: \"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/sly/Scheming_Weasel_faster.mp3": {
+  "title": "Scheming Weasel faster",
+  "mood": "sly",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Scheming%20Weasel%20faster.mp3",
+  "credit": "Music: \"Scheming Weasel faster\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/sly/Night_on_the_Docks_-_Sax.mp3": {
+  "title": "Night on the Docks - Sax",
+  "mood": "sly",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Sax.mp3",
+  "credit": "Music: \"Night on the Docks - Sax\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/funky/Funkorama.mp3": {
+  "title": "Funkorama",
+  "mood": "funky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3",
+  "credit": "Music: \"Funkorama\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/funky/Groove_Grove.mp3": {
+  "title": "Groove Grove",
+  "mood": "funky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Groove%20Grove.mp3",
+  "credit": "Music: \"Groove Grove\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/funky/Cut_and_Run.mp3": {
+  "title": "Cut and Run",
+  "mood": "funky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cut%20and%20Run.mp3",
+  "credit": "Music: \"Cut and Run\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/funky/Disco_Lounge.mp3": {
+  "title": "Disco Lounge",
+  "mood": "funky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disco%20Lounge.mp3",
+  "credit": "Music: \"Disco Lounge\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/mystery/Investigations.mp3": {
+  "title": "Investigations",
+  "mood": "mystery",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+  "credit": "Music: \"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/mystery/Gathering_Darkness.mp3": {
+  "title": "Gathering Darkness",
+  "mood": "mystery",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
+  "credit": "Music: \"Gathering Darkness\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/mystery/Ossuary_6_-_Air.mp3": {
+  "title": "Ossuary 6 - Air",
+  "mood": "mystery",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
+  "credit": "Music: \"Ossuary 6 - Air\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/mystery/Secret_of_Tiki_Island.mp3": {
+  "title": "Secret of Tiki Island",
+  "mood": "mystery",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Secret%20of%20Tiki%20Island.mp3",
+  "credit": "Music: \"Secret of Tiki Island\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/spooky/Darkest_Child.mp3": {
+  "title": "Darkest Child",
+  "mood": "spooky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+  "credit": "Music: \"Darkest Child\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/spooky/Ghost_Story.mp3": {
+  "title": "Ghost Story",
+  "mood": "spooky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghost%20Story.mp3",
+  "credit": "Music: \"Ghost Story\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/spooky/Ghostpocalypse_-_7_Master.mp3": {
+  "title": "Ghostpocalypse - 7 Master",
+  "mood": "spooky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghostpocalypse%20-%207%20Master.mp3",
+  "credit": "Music: \"Ghostpocalypse - 7 Master\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/spooky/Danse_Macabre.mp3": {
+  "title": "Danse Macabre",
+  "mood": "spooky",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Danse%20Macabre.mp3",
+  "credit": "Music: \"Danse Macabre\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/tense/Volatile_Reaction.mp3": {
+  "title": "Volatile Reaction",
+  "mood": "tense",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+  "credit": "Music: \"Volatile Reaction\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/tense/Movement_Proposition.mp3": {
+  "title": "Movement Proposition",
+  "mood": "tense",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Movement%20Proposition.mp3",
+  "credit": "Music: \"Movement Proposition\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/tense/Hitman.mp3": {
+  "title": "Hitman",
+  "mood": "tense",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3",
+  "credit": "Music: \"Hitman\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/tense/Unholy_Knight.mp3": {
+  "title": "Unholy Knight",
+  "mood": "tense",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unholy%20Knight.mp3",
+  "credit": "Music: \"Unholy Knight\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/chip/8bit_Dungeon_Boss.mp3": {
+  "title": "8bit Dungeon Boss",
+  "mood": "chip",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Boss.mp3",
+  "credit": "Music: \"8bit Dungeon Boss\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/chip/Pixelland.mp3": {
+  "title": "Pixelland",
+  "mood": "chip",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixelland.mp3",
+  "credit": "Music: \"Pixelland\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/chip/8bit_Dungeon_Level.mp3": {
+  "title": "8bit Dungeon Level",
+  "mood": "chip",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Level.mp3",
+  "credit": "Music: \"8bit Dungeon Level\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/chip/Arcadia.mp3": {
+  "title": "Arcadia",
+  "mood": "chip",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Arcadia.mp3",
+  "credit": "Music: \"Arcadia\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/hype/Raving_Energy.mp3": {
+  "title": "Raving Energy",
+  "mood": "hype",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Raving%20Energy.mp3",
+  "credit": "Music: \"Raving Energy\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/hype/Hyperfun.mp3": {
+  "title": "Hyperfun",
+  "mood": "hype",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hyperfun.mp3",
+  "credit": "Music: \"Hyperfun\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/hype/Severe_Tire_Damage.mp3": {
+  "title": "Severe Tire Damage",
+  "mood": "hype",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Severe%20Tire%20Damage.mp3",
+  "credit": "Music: \"Severe Tire Damage\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/hype/Zap_Beat.mp3": {
+  "title": "Zap Beat",
+  "mood": "hype",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Zap%20Beat.mp3",
+  "credit": "Music: \"Zap Beat\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/synthwave/Voxel_Revolution.mp3": {
+  "title": "Voxel Revolution",
+  "mood": "synthwave",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3",
+  "credit": "Music: \"Voxel Revolution\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/synthwave/Inspired.mp3": {
+  "title": "Inspired",
+  "mood": "synthwave",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inspired.mp3",
+  "credit": "Music: \"Inspired\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/synthwave/Cyborg_Ninja.mp3": {
+  "title": "Cyborg Ninja",
+  "mood": "synthwave",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cyborg%20Ninja.mp3",
+  "credit": "Music: \"Cyborg Ninja\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/synthwave/Spazzmatica_Polka.mp3": {
+  "title": "Spazzmatica Polka",
+  "mood": "synthwave",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spazzmatica%20Polka.mp3",
+  "credit": "Music: \"Spazzmatica Polka\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/cozy/Wallpaper.mp3": {
+  "title": "Wallpaper",
+  "mood": "cozy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3",
+  "credit": "Music: \"Wallpaper\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/cozy/Easy_Lemon.mp3": {
+  "title": "Easy Lemon",
+  "mood": "cozy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3",
+  "credit": "Music: \"Easy Lemon\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/cozy/Daily_Beetle.mp3": {
+  "title": "Daily Beetle",
+  "mood": "cozy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Daily%20Beetle.mp3",
+  "credit": "Music: \"Daily Beetle\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/cozy/Local_Forecast_-_Elevator.mp3": {
+  "title": "Local Forecast - Elevator",
+  "mood": "cozy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Elevator.mp3",
+  "credit": "Music: \"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/lofi/Lobby_Time.mp3": {
+  "title": "Lobby Time",
+  "mood": "lofi",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lobby%20Time.mp3",
+  "credit": "Music: \"Lobby Time\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/lofi/Local_Forecast_-_Elevator.mp3": {
+  "title": "Local Forecast - Elevator",
+  "mood": "lofi",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Elevator.mp3",
+  "credit": "Music: \"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/lofi/Bossa_Antigua.mp3": {
+  "title": "Bossa Antigua",
+  "mood": "lofi",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bossa%20Antigua.mp3",
+  "credit": "Music: \"Bossa Antigua\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/lofi/Smooth_Lovin.mp3": {
+  "title": "Smooth Lovin",
+  "mood": "lofi",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Smooth%20Lovin.mp3",
+  "credit": "Music: \"Smooth Lovin\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/dreamy/Dreamer.mp3": {
+  "title": "Dreamer",
+  "mood": "dreamy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamer.mp3",
+  "credit": "Music: \"Dreamer\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/dreamy/Floating_Cities.mp3": {
+  "title": "Floating Cities",
+  "mood": "dreamy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3",
+  "credit": "Music: \"Floating Cities\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/dreamy/Meditation_Impromptu_02.mp3": {
+  "title": "Meditation Impromptu 02",
+  "mood": "dreamy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2002.mp3",
+  "credit": "Music: \"Meditation Impromptu 02\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ },
+ "music_library/dreamy/Healing.mp3": {
+  "title": "Healing",
+  "mood": "dreamy",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3",
+  "credit": "Music: \"Healing\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+ }
+}
