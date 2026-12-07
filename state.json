@@ -1,5 +1,5 @@
 {
- "uploaded_count": 99,
+ "uploaded_count": 100,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -793,6 +793,14 @@
    "mode": "scheduled 2026-12-08T10:30:00Z",
    "publish_at": "2026-12-08T11:30:00+01:00",
    "uploaded_at": "2026-12-07T15:32:27+00:00"
+  },
+  {
+   "tag": "video-20261208-slot2",
+   "video_id": "vGxdAV6D210",
+   "title": "Christmas Trees Used to Be Lit With Real Fire \ud83c\udf84 #shorts",
+   "mode": "scheduled 2026-12-08T15:00:00Z",
+   "publish_at": "2026-12-08T16:00:00+01:00",
+   "uploaded_at": "2026-12-07T20:12:20+00:00"
   }
  ]
 }
