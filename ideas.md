@@ -20,35 +20,17 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **Why it animates well:** A checkout line, a student in an apron packing bags, a phone on the shelf with an upload bar, the phone ringing mid-shift, then a counter spinning up to "19.5 BILLION".
 - **True (public career only):** Bad Bunny was Spotify's global top artist of 2026 with more than 19.5 billion streams, "the first artist to top Spotify's annual global rankings five times" (2020, 2021, 2022, 2025, 2026) (Axios, 2 Dec 2026). While a student at the University of Puerto Rico at Arecibo he worked in a supermarket in Vega Baja and shared his music on SoundCloud in his off time; his song "Diles" took off in 2016 and he "had to take their calls while working at the grocery store" (Fortune); ET (2018) says he was a bagger at the ECONO supermarket. Living celebrity: never draw him (a generic student with headphones), no song lyrics, nothing about politics, the Super Bowl show debate, relationships or his private life. Post between 8–11 Dec (Wrapped is fading).
 
-## T22. The Christmas Special Everyone Said Would Flop
-- **Hook:** "You think Christmas TV is boring — the people who made the most famous Christmas cartoon thought they'd ruined it."
-- **Twist:** The network only aired it because it was already in the schedule. Nearly half of America's TVs tuned in, it won an Emmy, and it ran on the same network for thirty-five years.
-- **Why it animates well:** A small team racing a six-month deadline, a screening room of grumpy executives with folded arms, a jazz piano, a "NO LAUGH TRACK" sign, then a map of America where living-room windows light up one by one, and a trophy.
-- **True:** "A Charlie Brown Christmas" first aired Thu 9 Dec 1965 on CBS, sponsored by Coca-Cola; made in only six months; executives disliked the real children's voices, the jazz, the Bible passage and the missing laugh track; animator Bill Melendez told producer Lee Mendelson "I think we've ruined Charlie Brown" (Mendelson's recollection); CBS aired it only because it was already scheduled for the following week; over 15 million households, "nearly half of American television sets"; won a Peabody and an Emmy (1966); ran annually on CBS for 35 years until ABC took the rights in 2001 (Smithsonian Magazine; History.com). Trend: The Peanuts Movie No. 6 Netflix US films 28 Nov–5 Dec (What's on Netflix) + the 61st anniversary on 9 Dec. Never draw Charlie Brown, Snoopy or any Peanuts character, the tree or the logo — "a cartoon kid" / "a sad little tree" in words, generic cards only. Seasonal. Post between 8–20 Dec (best on 9 Dec).
-
 ## T16. Spider-Man Was Hidden in a Dying Comic
 - **Hook:** "You're watching Spider-Man: Brand New Day on Netflix like millions of others — but Spider-Man only exists because his comic was about to be cancelled."
 - **Twist:** His boss didn't like the idea, so the hero got squeezed into the last issue of a comic nobody expected to last. In 2021, one copy of that "throwaway" issue sold for three point six million dollars.
 - **Why it animates well:** A 1962 comic office, a stern boss shaking his head, a writer sneaking pages into a stack marked "LAST ISSUE", a newsstand, an auction hammer slamming down as the price ticks up to $3,600,000.
 - **True / Disputed:** Spider-Man debuted in Amazing Fantasy #15 (cover date Aug 1962), the final issue; Stan Lee recalled the title "had been slated for cancellation", the "only reason Goodman allowed him to present Spider-Man" — but a citation says the cancellation "had not been made when it went to print" (Wikipedia "Amazing Fantasy", "Spider-Man") → frame as "Stan Lee said…". Goodman objected (per Lee, 1986) — don't quote "people hate spiders" (not verified). Sept 2021 a CGC 9.6 copy sold at Heritage Auctions for $3,600,000, Guinness record. Trend: Brand New Day No. 4 on Netflix Global Top 10 films, 9.5M views, 23–29 Nov (Netflix Tudum); grossed $2.513B worldwide (Wikipedia). Never draw Spider-Man, his suit, logo, web or the comic cover — "a masked hero" in words only. Don't post on the same day as T7 (also Marvel). Post between 4–17 Dec.
 
-## T7. The Company That Turned Down the Avengers
-- **Hook:** "Avengers: Doomsday is out on December eighteenth — but in 1998 you could have bought almost every Avenger for twenty-five million dollars."
-- **Twist:** Sony said "nobody cares about the other characters" and paid ten million for Spider-Man alone. Eleven years later Disney paid four billion for the heroes Sony turned down.
-- **Why it animates well:** A broke comic company with empty desks, a briefcase deal across a table, a stack of blank-cover comics pushed away, one comic kept, a price tag that grows from 25 million to 4 billion.
-- **True:** Marvel declared bankruptcy in 1996 and in 1998 offered almost its whole roster to Sony for $25M; Sony exec Yair Landau: "Nobody gives a sh— about any of the other Marvel characters"; Sony took Spider-Man for $10M + 5 % of gross + half of merchandise (Quartz, from WSJ reporter Ben Fritz's book "The Big Picture"; The Hollywood Reporter). Disney paid $4B (2009). Say the quote cleaned up ("nobody cares about the other characters"). Never draw heroes, costumes, logos or posters — names in words only. Doomsday: 16 Dec UK / 18 Dec US; Disney CFO said $50M presales by Sep (TheWrap). Post between 8–20 Dec.
-
 ## T8. The Sci-Fi Epic That Started With Grass
 - **Hook:** "Dune Part Three hits cinemas on December eighteenth — and the whole saga started with a guy writing about grass."
 - **Twist:** His article about stopping the sand was never published. The book about sand got rejected twenty-three times — then sold around twenty million copies.
 - **Why it animates well:** A small plane over giant Oregon dunes, sand swallowing a road and a house, workers planting beach grass, a typewriter, a pile of rejection letters, a mountain of books.
 - **True:** 1957, Frank Herbert visited Florence, Oregon to write about the USDA stabilising moving dunes with European beach grass (sand was burying cars and homes); article "They Stopped the Moving Sands" never published; Dune rejected 23 times, accepted by Chilton Book Company ($7,500 advance); ~20 million copies sold (History.com; OPB; Gizmodo quoting the LA Times). Don't claim Chilton printed car manuals (not on the opened pages). No sandworms, costumes or film imagery drawn. Post between 10–22 Dec.
-
-## T21. The Christmas Tree That Was a Fire Hazard
-- **Hook:** "You plug in your Christmas lights without thinking — for most of history, people lit their trees with real burning candles."
-- **Twist:** The man who fixed it was Edison's business partner, and he showed it off with a tree that spun around. A newspaper reporter wrote it up, and you've been untangling his invention ever since.
-- **Why it animates well:** A parlour tree full of little candle flames, a bucket nearby, a man wiring 80 tiny red, white and blue bulbs, the tree slowly rotating, a reporter scribbling, then a modern kid fighting a tangled string.
-- **True:** 1882, New York City: Edward H. Johnson, a business partner of Thomas Edison, hand-wired 80 red, white and blue bulbs on a tree in his Manhattan home; the tree spun "six times a minute" on a box (History.com; Smithsonian says a generator-powered revolving pedestal); a Detroit Post and Tribune reporter (W.A. Croffut, per Smithsonian) wrote about it. Before that, people used wax candles, "a huge fire hazard", and newspapers printed stories of trees catching fire (History.com; Smithsonian). Society families paid as much as $300 per tree for electricians; a 16-bulb string cost $12 in 1900 (about $350 today, Smithsonian). Electric lights replaced candles on most trees only by the 1940s (History.com). Don't say "buckets of water" as fact (not on the pages) — show a bucket only as a visual joke, unspoken. No brand or Edison company logos. Seasonal. Post between 8–24 Dec.
 
 ## T17. The Book Written on a Fifty-Dollar Bet
 - **Hook:** "You watch The Grinch every December — but his author once wrote a whole book with only fifty different words, just to win a bet."
@@ -147,6 +129,9 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-09 slot2 | T7. The Company That Turned Down the Avengers (Avengers: Doomsday 18 Dec)
+- 2026-12-09 slot4 | T22. The Christmas Special Everyone Said Would Flop (61st anniversary)
+- 2026-12-08 slot2 | T21. The Christmas Tree That Was a Fire Hazard (Christmas season)
 - 2026-12-08 slot4 | T20. One of the First Video Games Began Because an Open Day Was Boring (The Game Awards Thu 10 Dec)
 - 2026-12-07 slot4 | T15. The Hero Named After a Stranger (Mario movie on Netflix)
 - 2026-12-07 slot2 | T11. Chopin's Heart in a Jar (Chopin late-night piano sound)
