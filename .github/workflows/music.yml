@@ -1,0 +1,40 @@
+name: Fetch music library
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/music.yml"
+      - "tools/fetch_music.py"
+  workflow_dispatch: {}
+
+concurrency:
+  group: music-library
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+      - name: Download tracks (incompetech, CC BY 4.0)
+        run: python tools/fetch_music.py
+      - name: Commit library
+        if: always()
+        run: |
+          git config user.name "music-bot"; git config user.email "music-bot@users.noreply.github.com"
+          git add music_library/ || true
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "music library: $(ls music_library/*/ 2>/dev/null | grep -c mp3) tracks"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

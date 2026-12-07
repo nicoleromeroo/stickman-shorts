@@ -268,7 +268,15 @@ of a run. Copy the example's `index.html` unchanged; write `world.js`, `story.js
    flat cards under the floor, mirrored or unreadable text, HUD over faces. Repeat until clean. (~1.5–2 s per frame.)
 
 ## Step 5 — sound + build
-- `work/<dir>/audio.py` (copy `examples3d/eiffel/audio.py`): `score(D, preset, seed, stop=F(twist_frame))` + SFX cues
+- **Real music first (Nicole, 7 Dec 2026: "copyright-free music that fits the video").** `music_library/<preset>/` holds real
+  recorded tracks by Kevin MacLeod (incompetech.com, CC BY 4.0, downloaded by the "Fetch music library" Action, list in
+  `music_library/credits.json`). In audio.py use `music = pick_music(D, preset, seed, stop=F(twist_frame), workdir=W)`
+  instead of `score(...)`: it takes a fitting track for that preset/mood that wasn't used in the last 12 videos, skips its
+  quiet intro, loops/fades it, stops it at the twist, and writes `work/<dir>/music_credit.txt`. With no track for that mood
+  it falls back to the synthesized `score()` automatically. **The licence requires the credit in the description:** run
+  `python3 tools/add_credit.py work/<dir>` after writing meta.json and before queueing (it is idempotent). Never queue a
+  video that has `music_credit.txt` without the credit in its description. Never use music from anywhere else.
+- `work/<dir>/audio.py` (copy `examples3d/eiffel/audio.py`, but call `pick_music` as above) + SFX cues
   (whoosh, ting, thunk, creak, rustle, pop, shh, step, chuff, whistle, slide_down, scrape, ding_cash …) on the visual beats.
   Only synthesized audio. **Warm sound (Nicole, 2 Dec: the old music sounded too dry):** `score()` tames the highs and puts the music in
   a room reverb (`warm=True`, amount set per preset; the held-chord bed is only used where it suits); never turn it off.
@@ -326,6 +334,7 @@ else   # branch is deleted when empty -> start a fresh one
   mkdir -p $QD && git -C $QD init -q -b queue
 fi
 for each finished video:
+  python3 tools/add_credit.py work/<dir>   # music licence credit (no-op without library music)
   mkdir -p $QD/<tag> && cp work/<dir>/final.mp4 $QD/<tag>/video.mp4 && cp work/<dir>/meta.json $QD/<tag>/meta.json
 cd $QD && git add -A && git commit -m "queue <date>" && git push origin HEAD:queue
 cd - && (git worktree remove --force $QD 2>/dev/null || rm -rf $QD)

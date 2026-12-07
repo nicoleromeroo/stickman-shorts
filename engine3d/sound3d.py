@@ -351,3 +351,50 @@ def score(dur, preset="sly", seed=1, stop=None, drone_after_stop=True, warm=True
             dr = (np.sin(2 * np.pi * 55 * t) + 0.5 * np.sin(2 * np.pi * 82.4 * t)) * np.minimum(1, t / 0.8) * np.minimum(1, (dl - t) / 1.0) * 0.35
             place(out, stop + 0.3, lpf(dr, 900), 1.0)
     return out
+
+# ======================= real music from music_library/ (Nicole, 7 Dec) =======================
+# music_library/<preset>/*.mp3 are real recorded tracks (Kevin MacLeod / incompetech.com, CC BY 4.0, fetched by the
+# "Fetch music library" Action). pick_music() prefers them; with no track for that mood it falls back to score().
+import glob as _glob, os as _os, subprocess as _sp
+LIB = "music_library"
+def _recent_tracks(n=12, skip=None):
+    out = []
+    for f in sorted(_glob.glob("work/20*/music_credit.txt")):
+        if skip and _os.path.normpath(_os.path.dirname(f)) == _os.path.normpath(skip): continue
+        out.append(open(f).read().split("\n")[0])
+    return out[-n:]
+def _load_mp3(path):
+    raw = _sp.check_output(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"])
+    return np.frombuffer(raw, np.float32).astype(np.float64)
+def pick_music(dur, preset, seed=1, stop=None, workdir=None, drone_after_stop=True):
+    """Returns the music stem. Uses a real track for this mood when one exists (and writes workdir/music_credit.txt,
+    which tools/add_credit.py puts into the description), else the synthesized score()."""
+    cred = json.load(open(f"{LIB}/credits.json")) if _os.path.exists(f"{LIB}/credits.json") else {}
+    files = sorted(f for f in _glob.glob(f"{LIB}/{preset}/*.mp3") if f in cred)
+    if not files:
+        print(f"pick_music: no library track for '{preset}', using synthesized score")
+        if workdir and _os.path.exists(f"{workdir}/music_credit.txt"): _os.remove(f"{workdir}/music_credit.txt")
+        return score(dur, preset, seed, stop, drone_after_stop)
+    recent = _recent_tracks(skip=workdir)
+    fresh = [f for f in files if cred[f]["title"] not in recent] or files
+    f = fresh[int(np.random.default_rng(seed).integers(0, len(fresh)))]
+    x = _load_mp3(f)
+    a = np.abs(x); w = int(0.05 * SR); env_ = np.convolve(a, np.ones(w) / w, "same")
+    start = int(np.argmax(env_ > env_.max() * 0.15))       # skip silent / very soft intros
+    x = x[start:]
+    n = int(dur * SR)
+    if len(x) < n:  # loop with a short crossfade
+        k = int(0.5 * SR); y = x.copy()
+        while len(y) < n:
+            fade = np.linspace(0, 1, k); y[-k:] = y[-k:] * (1 - fade) + x[:k] * fade; y = np.concatenate([y, x[k:]])
+        x = y
+    x = x[:n].copy(); x[: int(0.15 * SR)] *= np.linspace(0, 1, int(0.15 * SR))
+    end = n if stop is None else int((stop - 0.05) * SR)
+    fl = min(int(0.8 * SR), end); x[end - fl:end] *= np.linspace(1, 0, fl); x[end:] = 0
+    if stop is None: x[-int(1.0 * SR):] *= np.linspace(1, 0, int(1.0 * SR))
+    elif drone_after_stop and dur - stop > 0.8:
+        place(x, stop, np.sin(2 * np.pi * 55 * tt(2.5)) * env(int(2.5 * SR), 0.003, 0.9) * np.abs(x).max() * 0.6, 1.0)
+    if workdir:
+        open(f"{workdir}/music_credit.txt", "w").write(cred[f]["title"] + "\n" + cred[f]["credit"] + "\n")
+    print(f"pick_music: {preset} -> {cred[f]['title']} ({f})")
+    return x

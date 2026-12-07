@@ -22,3 +22,4 @@ ffmpeg -hide_banner -i "$W/final.mp4" -af ebur128 -f null - 2>&1 | grep -E "^\s+
 ffmpeg -hide_banner -i "$W/final.mp4" -vf "freezedetect=n=0.0008:d=0.4,blackdetect=d=0.1:pix_th=0.06" -an -f null - 2>&1 | grep -E "freeze_start|black_start" || echo "no freezes / black frames"
 ffmpeg -y -v error -i "$W/final.mp4" -vf "fps=1.5,scale=216:384,tile=10x6" -frames:v 1 "$W/qa_sheet.jpg"
 echo "$W/final.mp4"
+[ -f "$W/meta.json" ] && python3 tools/add_credit.py "$W" || true   # CC BY credit for library music
