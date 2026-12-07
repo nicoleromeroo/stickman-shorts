@@ -8,12 +8,6 @@ Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The tr
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 not on the same day (both Marvel); T17, T21, T22, T24 are seasonal — max one per day.
 
-## T20. The First Video Game Was Built to Fix a Boring Open Day
-- **Hook:** "You'll watch The Game Awards on Thursday — but the first video game was made so a science open day wouldn't be boring."
-- **Twist:** Hundreds of people queued to play it, then it was taken apart for spare parts. He never patented it, because it didn't seem new enough.
-- **Why it animates well:** A dull 1958 lab hall with static displays, a physicist sketching a circuit in two hours, a tiny round green screen with a bouncing dot, a long queue of teens, then a technician unscrewing it into a box of parts.
-- **True:** Physicist William Higinbotham made "Tennis for Two" for Brookhaven National Laboratory's visitors' day, first shown 18 Oct 1958; he thought most exhibits were static and "it might liven up the place to have a game that people could play"; design laid out in about two hours, built by technician Robert Dvorak in about three weeks (APS says two weeks — say "a few weeks"); screen an oscilloscope only five inches across; "Hundreds of visitors lined up"; he didn't patent it because it didn't seem more novel than a bouncing-ball circuit in an instruction book (and a patent would have belonged to the government); dismantled after the 1959 show so the parts could be reused (BNL history page bnl.gov/about/history/firstvideo.php; APS News Oct 2008; Wikipedia "Tennis for Two"). Say "one of the first video games" / "what many call the first" (BNL says no single game is fairly "the first"). Trend: The Game Awards Thu 10 Dec. Not on the same day as T6. Post between 8–14 Dec.
-
 ## T6. The Game That Made a Billion Before Anyone Played It
 - **Hook:** "GTA 6 made more money before launch day than most movies make ever."
 - **Twist:** About 17 million people paid for a game they couldn't play yet, then waited a week staring at a download bar.
@@ -153,6 +147,7 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-08 slot4 | T20. One of the First Video Games Began Because an Open Day Was Boring (The Game Awards Thu 10 Dec)
 - 2026-12-07 slot4 | T15. The Hero Named After a Stranger (Mario movie on Netflix)
 - 2026-12-07 slot2 | T11. Chopin's Heart in a Jar (Chopin late-night piano sound)
 - 2026-12-06 slot4 | T13. The First Song Ever Recorded Couldn't Be Played (Spotify Wrapped)
