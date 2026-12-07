@@ -270,21 +270,30 @@ of a run. Copy the example's `index.html` unchanged; write `world.js`, `story.js
 ## Step 5 — sound + build
 - `work/<dir>/audio.py` (copy `examples3d/eiffel/audio.py`): `score(D, preset, seed, stop=F(twist_frame))` + SFX cues
   (whoosh, ting, thunk, creak, rustle, pop, shh, step, chuff, whistle, slide_down, scrape, ding_cash …) on the visual beats.
-  Only synthesized audio. **Warm sound (Nicole, 2 Dec: the old music sounded too dry):** `score()` now adds a soft held-chord bed,
-  tames the highs and puts the music in a room reverb by default (`warm=True`); never turn it off. **Pick the preset from the video's topic (Nicole, 2 Dec: "it should be fitting to the video topics"):**
+  Only synthesized audio. **Warm sound (Nicole, 2 Dec: the old music sounded too dry):** `score()` tames the highs and puts the music in
+  a room reverb (`warm=True`, amount set per preset; the held-chord bed is only used where it suits); never turn it off.
+  **Music must change from video to video (Nicole, 7 Dec 2026: "the music is always the same, change it").** The music
+  engine was rebuilt on 7 Dec (v2): every preset is now a different band with its own instruments, groove, scale, tempo
+  and a catchy repeating motif, and the key changes with the seed. Pick the preset that fits THIS video's topic and mood:
   | topic / mood | preset |
   |---|---|
-  | Christmas, winter, snow, holidays | festive (sleigh bells) |
-  | history, empires, battles (absurd side), ships, expeditions, big engineering | epic (taiko + low brass) |
-  | inventions, lucky accidents, odd science, funny animals | quirky (woodblock + pizzicato), or upbeat |
-  | con artists, heists, sneaky plans, weird laws | sly |
-  | unexplained events, medical/science mysteries, eerie places | mystery |
-  | disasters, chases, countdowns, danger | tense |
-  | games, internet, tech, records, crowds | chip or hype |
-  | heart-warming animal or friendship stories | cozy |
-  | space, ocean, nature awe, dreams, sleep | dreamy |
-  Write the chosen preset and why in PLAN.md. If both videos of a day land on the same preset, give the second one its
-  topic's second choice or at least a different seed. The series keeps its fixed preset; every video gets its own seed.
+  | Christmas, winter, snow, holidays | festive (sleigh bells + oom-pah) |
+  | history, empires, ships, expeditions, big engineering | epic (taiko + brass + strings), or heroic for a triumph |
+  | superheroes, movies, sport, big wins, comebacks | heroic (fanfare brass + driving strings) |
+  | inventions, lucky accidents, odd science, funny animals | quirky (woodblocks + marimba) or upbeat (marimba + claps) |
+  | con artists, heists, sneaky plans, weird laws | sly (swing walking bass + clarinet) |
+  | money, deals, shopping, dance/music trends | funky (slap bass + organ) |
+  | unexplained events, medical/science mysteries | mystery (music box + theremin + heartbeat) |
+  | creepy legends, ghosts, eerie places | spooky (3/4 music-box waltz + theremin) |
+  | disasters, chases, countdowns, danger | tense (ticking clock + nervous strings) |
+  | games, internet, apps, AI, records | chip (8-bit), hype (trap 808) or synthwave (80s / retro tech) |
+  | heart-warming animals, friendship, family | cozy (swung Rhodes + brushes) |
+  | study, late night, sleep, chill everyday science | lofi (dusty beat + vinyl crackle) |
+  | space, ocean, nature awe, dreams | dreamy (lydian bells, no drums) |
+  **Rotation rule:** before writing audio.py run `python3 tools/music_check.py <preset> work/<dir>`. It fails when that
+  preset was used in any of the last 4 videos: then take the topic's second choice or the next-closest mood from the table.
+  Never use the same preset twice in a row, and use a new seed every video. Write the chosen preset and why in PLAN.md and
+  add `| music: <preset>` at the end of the video's topics_log line. The series keeps its fixed preset.
 - Levels are fixed by `engine3d/mix.py` (Nicole, 2 Dec: music at **5 %** of the voice level, −26 dB gated RMS (was 10 %); SFX ~15 % with
   peaks capped at 0.35× the voice peak — the voice must be easy to follow). Never raise them. Never edit or re-time Nicole's voice.
 - `bash engine3d/build.sh work/<dir>` renders all frames (resumable), mixes, masters to ~−14 LUFS and writes
