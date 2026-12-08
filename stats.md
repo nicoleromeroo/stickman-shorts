@@ -1,4 +1,4 @@
-# Channel stats — 2026-12-08 16:29 UTC
+# Channel stats — 2026-12-08 16:42 UTC
 Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every run: see CLAUDE.md "GROWTH PLAN".
 
 **Fallback mode** (no analytics access: <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics&mine=true&alt=json returned "Request had insufficient authentication scopes.". Details: "[{'message': ). Nicole must re-run `tools/get_youtube_token.py` and replace the `YT_REFRESH_TOKEN` secret to get subscribers per video.
@@ -7,12 +7,12 @@ Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every ru
 
 | views | published | title |
 |---:|---|---|
-| 104 | 2026-12-08 | [Christmas Trees Used to Be Lit With Real Fire 🎄 #shorts](https://youtu.be/vGxdAV6D210) |
+| 151 | 2026-12-08 | [Christmas Trees Used to Be Lit With Real Fire 🎄 #shorts](https://youtu.be/vGxdAV6D210) |
 | 60 | 2026-12-08 | [The First Video Game Queue Was at a Science Lab 🎮 #shorts](https://youtu.be/RYRvTBVUjGI) |
 | 1018 | 2026-12-07 | [That Sad Piano Song's Writer: His Heart Is in a Jar 🎹 #shorts](https://youtu.be/BaOL2bsXitI) |
 | 997 | 2026-12-07 | [Mario Was Named After a Total Stranger 🎮 #shorts](https://youtu.be/uLmUhTwupug) |
 | 1170 | 2026-12-06 | [Your Cat Doesn't Meow at Other Cats 🐱 #shorts](https://youtu.be/_kGbCPpFjdo) |
-| 1017 | 2026-12-06 | [The First Song Ever Recorded Waited 148 Years 🎙️ #shorts](https://youtu.be/AwsOYfnRhEs) |
+| 1022 | 2026-12-06 | [The First Song Ever Recorded Waited 148 Years 🎙️ #shorts](https://youtu.be/AwsOYfnRhEs) |
 | 1020 | 2026-12-05 | [Real Zombies Exist. They're Ants. 🐜 #shorts](https://youtu.be/OIqmTeI9EWg) |
 | 1097 | 2026-12-05 | [The Song You Know Was a 10-Minute Leftover 🎵 #shorts](https://youtu.be/aDhoeTzmCp8) |
 | 708 | 2026-12-04 | [The School That Couldn't Stop Laughing 😂 #shorts](https://youtu.be/wuTLgLDXDp0) |
