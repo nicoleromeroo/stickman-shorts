@@ -84,6 +84,12 @@ def main():
             lines += ["", f"Subscribers per 1,000 views (28 days): {1000 * tot_s / tot_v:.2f}"]
     except Exception as ex:
         msg = str(ex).replace("\n", " ")[:200]
+        try:   # which permissions does the stored token actually have?
+            tok = creds().token
+            info = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/tokeninfo?access_token=" + tok, timeout=20))
+            msg = "token has only: " + info.get("scope", "?") + " | " + msg[:120]
+        except Exception:
+            pass
         lines += ["**Fallback mode** (no analytics access: " + msg + "). Nicole must re-run `tools/get_youtube_token.py` "
                   "and replace the `YT_REFRESH_TOKEN` secret to get subscribers per video.", "",
                   "## Latest 15 videos (public RSS)", "", "| views | published | title |", "|---:|---|---|"]
