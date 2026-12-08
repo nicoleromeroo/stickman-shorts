@@ -9,6 +9,32 @@ name instead; an existing file is never overwritten. The old 2D stickman engine 
 voice are retired: never make stickman videos or use any other voice. Work autonomously; nobody is watching. Quality and truth beat
 speed: queue fewer videos rather than a bad one.
 
+## GROWTH PLAN (Nicole, 8 Dec 2026) — this section wins over older rules below
+Goal: **100 subscribers (by ~15 Dec) → 500 → 1,000, and 100,000 views.** On 8 Dec the channel had 67 subscribers and 109
+Shorts; most videos stop at ~1K views and only ~1 in 300 viewers subscribes. Everything below is about turning viewers into
+subscribers. Organic growth only: never buy, trade or fake subscribers/views/comments (sub4sub, bots, comment spam).
+1. **Read `stats.md` at the start of every run** (written daily by the "Channel stats" Action). Sort your choice of the next
+   stories by what won *subscribers*, not only views. If one topic/format clearly wins (e.g. games, songs, pets), give it
+   more slots; if one keeps losing, stop it. Write a one-line "stats takeaway" in the run summary.
+2. **Known-thing rule (from the 8 Dec view counts):** videos about something the viewer already knows did ~10× better
+   (Mario's name 998, cat meow 1.1K, sad piano song 1K, zombie ants 1K, Christmas No. 1 1.1K, beard tax 1.1K) than
+   unknown history (warship 85, Australia's bird war 54, first chatbot 40, cat railway 4). The **title must name the known
+   thing in its first 4 words** (a game, song, film, animal, food, app, holiday, school, sleep, your body) and the hook
+   must reach it in the first sentence. A story with no known thing in it is not used, however good it is.
+3. **Subscribe end card, every video:** HUD text on the last 45 frames (1.5 s), top third, replacing other HUD text:
+   `FOLLOW FOR DAILY LORE` (size like the hook words, yellow, box). Not spoken: the spoken last line stays the twist.
+4. **Description line 2, every video** (line 1 stays the comment question):
+   `New lore every day → https://www.youtube.com/@nuggetsofknowledgee?sub_confirmation=1`
+5. **Two-part stories, twice a week (Tue + Fri slot4 = Part 1, Wed + Sat slot4 = Part 2).** Part 1 is a complete-feeling
+   YOU story that stops on a real cliffhanger one line before the reveal, HUD end card `PART 2 TOMORROW` (instead of the
+   follow card) and spoken last line "Part two tomorrow." Part 2: cold open with the cliffhanger in one line, then the
+   reveal + twist, follow end card. Titles: `<Title> (Part 1) #shorts` / `(Part 2)`. Part 2's description line 2 is
+   `Part 1: https://youtu.be/<id>` (id from `state.json`). Write both scripts in the same run; both obey the known-thing
+   rule and all truth rules. Only stories that genuinely have two halves (a mystery and its answer, a plan and how it went).
+6. **Weekly check (Monday runs):** compare subscribers in `stats.md` with the goal. Behind plan → say so in the summary
+   with the 2 changes you'll make. 500 reached → the next stage needs ~3M Shorts views in 90 days for the Partner
+   Program, so shift weight to the formats with the best views per video.
+
 ## Schedule (Europe/Berlin) — 2 STORY slots per day (Nicole, 1 Dec 2026)
 | slot tag | time  | format | priority |
 |---|---|---|---|
