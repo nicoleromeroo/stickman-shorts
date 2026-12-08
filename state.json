@@ -1,5 +1,5 @@
 {
- "uploaded_count": 100,
+ "uploaded_count": 101,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -801,6 +801,14 @@
    "mode": "scheduled 2026-12-08T15:00:00Z",
    "publish_at": "2026-12-08T16:00:00+01:00",
    "uploaded_at": "2026-12-07T20:12:20+00:00"
+  },
+  {
+   "tag": "video-20261209-slot4",
+   "video_id": "BoHWyRlVVwE",
+   "title": "The Christmas Cartoon Its Makers Thought They Ruined \ud83c\udf84 #shorts",
+   "mode": "scheduled 2026-12-09T10:30:00Z",
+   "publish_at": "2026-12-09T11:30:00+01:00",
+   "uploaded_at": "2026-12-08T15:23:31+00:00"
   }
  ]
 }
