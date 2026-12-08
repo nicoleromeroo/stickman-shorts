@@ -14,23 +14,11 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **Why it animates well:** A countdown clock, a giant pre-order queue, a download bar crawling, a money pile growing.
 - **True (estimates):** Sensor Tower ~17.07M copies / $1.65B by 18 Nov 2026; PlayStation and Xbox store pre-order records (PlayStation Blog 10 Nov 2026). Say "estimated". Ride The Game Awards (10 Dec, GTA VI has 8 nominations, Gematsu). Post between 4–12 Dec. USK 18 game: only money/records/waiting, nothing from inside the game.
 
-## T23. The World's Top Artist Used to Bag Your Groceries
-- **Hook:** "Check your Spotify Wrapped — the most-streamed artist on the planet, for the fifth time, used to pack groceries at a supermarket."
-- **Twist:** Between shifts he uploaded songs to SoundCloud, and when the music industry finally called, he had to answer at work. Now he's in your Wrapped.
-- **Why it animates well:** A checkout line, a student in an apron packing bags, a phone on the shelf with an upload bar, the phone ringing mid-shift, then a counter spinning up to "19.5 BILLION".
-- **True (public career only):** Bad Bunny was Spotify's global top artist of 2026 with more than 19.5 billion streams, "the first artist to top Spotify's annual global rankings five times" (2020, 2021, 2022, 2025, 2026) (Axios, 2 Dec 2026). While a student at the University of Puerto Rico at Arecibo he worked in a supermarket in Vega Baja and shared his music on SoundCloud in his off time; his song "Diles" took off in 2016 and he "had to take their calls while working at the grocery store" (Fortune); ET (2018) says he was a bagger at the ECONO supermarket. Living celebrity: never draw him (a generic student with headphones), no song lyrics, nothing about politics, the Super Bowl show debate, relationships or his private life. Post between 8–11 Dec (Wrapped is fading).
-
 ## T16. Spider-Man Was Hidden in a Dying Comic
 - **Hook:** "You're watching Spider-Man: Brand New Day on Netflix like millions of others — but Spider-Man only exists because his comic was about to be cancelled."
 - **Twist:** His boss didn't like the idea, so the hero got squeezed into the last issue of a comic nobody expected to last. In 2021, one copy of that "throwaway" issue sold for three point six million dollars.
 - **Why it animates well:** A 1962 comic office, a stern boss shaking his head, a writer sneaking pages into a stack marked "LAST ISSUE", a newsstand, an auction hammer slamming down as the price ticks up to $3,600,000.
 - **True / Disputed:** Spider-Man debuted in Amazing Fantasy #15 (cover date Aug 1962), the final issue; Stan Lee recalled the title "had been slated for cancellation", the "only reason Goodman allowed him to present Spider-Man" — but a citation says the cancellation "had not been made when it went to print" (Wikipedia "Amazing Fantasy", "Spider-Man") → frame as "Stan Lee said…". Goodman objected (per Lee, 1986) — don't quote "people hate spiders" (not verified). Sept 2021 a CGC 9.6 copy sold at Heritage Auctions for $3,600,000, Guinness record. Trend: Brand New Day No. 4 on Netflix Global Top 10 films, 9.5M views, 23–29 Nov (Netflix Tudum); grossed $2.513B worldwide (Wikipedia). Never draw Spider-Man, his suit, logo, web or the comic cover — "a masked hero" in words only. Don't post on the same day as T7 (also Marvel). Post between 4–17 Dec.
-
-## T8. The Sci-Fi Epic That Started With Grass
-- **Hook:** "Dune Part Three hits cinemas on December eighteenth — and the whole saga started with a guy writing about grass."
-- **Twist:** His article about stopping the sand was never published. The book about sand got rejected twenty-three times — then sold around twenty million copies.
-- **Why it animates well:** A small plane over giant Oregon dunes, sand swallowing a road and a house, workers planting beach grass, a typewriter, a pile of rejection letters, a mountain of books.
-- **True:** 1957, Frank Herbert visited Florence, Oregon to write about the USDA stabilising moving dunes with European beach grass (sand was burying cars and homes); article "They Stopped the Moving Sands" never published; Dune rejected 23 times, accepted by Chilton Book Company ($7,500 advance); ~20 million copies sold (History.com; OPB; Gizmodo quoting the LA Times). Don't claim Chilton printed car manuals (not on the opened pages). No sandworms, costumes or film imagery drawn. Post between 10–22 Dec.
 
 ## T17. The Book Written on a Fifty-Dollar Bet
 - **Hook:** "You watch The Grinch every December — but his author once wrote a whole book with only fifty different words, just to win a bet."
@@ -129,6 +117,8 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-10 slot2 | T8. The Sci-Fi Epic That Started With Grass (Dune: Part Three 18 Dec)
+- 2026-12-10 slot4 | T23. The World's Top Artist Used to Bag Your Groceries (Spotify Wrapped 2026)
 - 2026-12-09 slot2 | T7. The Company That Turned Down the Avengers (Avengers: Doomsday 18 Dec)
 - 2026-12-09 slot4 | T22. The Christmas Special Everyone Said Would Flop (61st anniversary)
 - 2026-12-08 slot2 | T21. The Christmas Tree That Was a Fire Hazard (Christmas season)
