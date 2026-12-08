@@ -20,17 +20,24 @@ subscribers. Organic growth only: never buy, trade or fake subscribers/views/com
    (Mario's name 998, cat meow 1.1K, sad piano song 1K, zombie ants 1K, Christmas No. 1 1.1K, beard tax 1.1K) than
    unknown history (warship 85, Australia's bird war 54, first chatbot 40, cat railway 4). The **title must name the known
    thing in its first 4 words** (a game, song, film, animal, food, app, holiday, school, sleep, your body) and the hook
-   must reach it in the first sentence. A story with no known thing in it is not used, however good it is.
+   must reach it in the first sentence. A story with no known thing in it is not used, however good it is (the fiction series in point 5 is exempt).
 3. **Subscribe end card, every video:** HUD text on the last 45 frames (1.5 s), top third, replacing other HUD text:
    `FOLLOW FOR DAILY LORE` (size like the hook words, yellow, box). Not spoken: the spoken last line stays the twist.
 4. **Description line 2, every video** (line 1 stays the comment question):
    `New lore every day → https://www.youtube.com/@nuggetsofknowledgee?sub_confirmation=1`
-5. **Two-part stories, twice a week (Tue + Fri slot4 = Part 1, Wed + Sat slot4 = Part 2).** Part 1 is a complete-feeling
-   YOU story that stops on a real cliffhanger one line before the reveal, HUD end card `PART 2 TOMORROW` (instead of the
-   follow card) and spoken last line "Part two tomorrow." Part 2: cold open with the cliffhanger in one line, then the
-   reveal + twist, follow end card. Titles: `<Title> (Part 1) #shorts` / `(Part 2)`. Part 2's description line 2 is
-   `Part 1: https://youtu.be/<id>` (id from `state.json`). Write both scripts in the same run; both obey the known-thing
-   rule and all truth rules. Only stories that genuinely have two halves (a mystery and its answer, a plan and how it went).
+5. **Formats by subscriber data (stats.md, 28 days to 8 Dec)** — subscribers per video: **series episodes 3.2**
+   (RESPAWN 1–5 alone brought 20 of the channel's subscribers), what-if / pick-one 1.8, Nov facts/myths/gaming 1.0,
+   one-off story shorts since 28 Nov only 0.6 (also the fewest views). So from the first day that has no scripts yet (11 Dec; 9 + 10 Dec are already scripted, keep them):
+   - **slot4 (11:30) = the daily SERIES episode.** Step 1b ("SERIES slot") is active again with these changes: 3D engine and
+     Jarnathan voice as everywhere; 5–7 episodes, ~40–50 s; Ep 1 hook = YOU dropped into the situation in the first second
+     (RESPAWN/LOW BATTERY style: second person, survival/mystery/game-world, PG); every episode ends on a cliffhanger with
+     HUD `PART <N+1> TOMORROW`, the final one with `FOLLOW FOR THE NEXT SERIES`. Description line 2 of every episode from 2 on:
+     `Part 1: https://youtu.be/<id>` (id from `state.json`). Write the bible in `series.md` before Ep 1, and start the next
+     series the day after a finale. THE LAST BUS stays closed; start a new one. If a series' Ep 2–3 get less than half of
+     Ep 1's views in stats.md, wrap it up in the next 1–2 episodes.
+   - **slot2 (16:00) = YOU-video rotating: what-if / pick-one → myth-flip → known-thing story** (one per day in that order).
+     The known-thing rule (point 2) applies to all three; what-ifs follow the paused-format rules for real numbers.
+   - Trend cards from `ideas.md` still feed slot2 when one fits; they no longer have to fill both slots.
 6. **Weekly check (Monday runs):** compare subscribers in `stats.md` with the goal. Behind plan → say so in the summary
    with the 2 changes you'll make. 500 reached → the next stage needs ~3M Shorts views in 90 days for the Partner
    Program, so shift weight to the formats with the best views per video.
