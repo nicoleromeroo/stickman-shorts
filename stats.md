@@ -1,4 +1,4 @@
-# Channel stats — 2026-12-08 16:48 UTC
+# Channel stats — 2026-12-08 16:56 UTC
 Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every run: see CLAUDE.md "GROWTH PLAN".
 
 **Fallback mode** (no analytics access: token has only: https://www.googleapis.com/auth/youtube.upload | <HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/channels?part=statistics&mine=true&alt=json ret). Nicole must re-run `tools/get_youtube_token.py` and replace the `YT_REFRESH_TOKEN` secret to get subscribers per video.
@@ -7,7 +7,7 @@ Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every ru
 
 | views | published | title |
 |---:|---|---|
-| 161 | 2026-12-08 | [Christmas Trees Used to Be Lit With Real Fire 🎄 #shorts](https://youtu.be/vGxdAV6D210) |
+| 174 | 2026-12-08 | [Christmas Trees Used to Be Lit With Real Fire 🎄 #shorts](https://youtu.be/vGxdAV6D210) |
 | 60 | 2026-12-08 | [The First Video Game Queue Was at a Science Lab 🎮 #shorts](https://youtu.be/RYRvTBVUjGI) |
 | 1018 | 2026-12-07 | [That Sad Piano Song's Writer: His Heart Is in a Jar 🎹 #shorts](https://youtu.be/BaOL2bsXitI) |
 | 997 | 2026-12-07 | [Mario Was Named After a Total Stranger 🎮 #shorts](https://youtu.be/uLmUhTwupug) |
