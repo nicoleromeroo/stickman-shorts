@@ -71,7 +71,8 @@ top right. Night palette: navy `#0b1020` / `#1e1b4b`, digital clock in red 7-seg
 - Part 6 (FINALE) · 2026-11-26 · Cold open: 1 %, one text left, and sending it ends the night. You type "Don't open the door at midnight" and send it to 11:58 PM, then every other warning ("They'll knock 3 times", "Find Mia", "Don't let her phone die"); The Static flickers like an old TV and fades away, your screen goes black at 0 %, and with a click every clock moves to 00:01. Ending: behind you a flashlight clicks on, Mia is awake and asks "Did you just text yourself?" (comment prompt: would you have sent the texts?). THE END — series finished; next run starts a new series.
 
 
-## Current series: THE LAST BUS (6 parts, from 2026-11-27) — music preset: `spooky` (all episodes)
+## Closed series: THE LAST BUS (on hold since 28 Nov, closed by the growth plan 8 Dec — never resumed)
+## (was) THE LAST BUS (6 parts, from 2026-11-27) — music preset: `spooky` (all episodes)
 **Premise:** You fall asleep on the last bus home and wake up alone. Outside there is only fog, your phone has no
 signal, and the sign above the driver says "NO STOPS LEFT". The driver never turns around and only asks for your
 ticket. A PG mystery: no gore, no violence; the creepiness comes from fog, silence and rules nobody explains.
@@ -99,3 +100,33 @@ drifting white fog, orange LED sign `#fb923c` on black ("NEXT STOP: ..." / "NO S
 ## Episodes (THE LAST BUS)
 - Part 1 · 2026-11-27 · You wake up alone on the last bus: every seat is empty, outside there is only fog, your phone says 23:47 with no signal, and your stop was an hour ago. You press STOP, it dings, and the sign above the driver flickers to "NO STOPS LEFT"; the driver never turns around, just holds out his hand: "Ticket, please." Your ticket says ONE WAY with no destination. Cliffhanger: from the very last row, a whisper: "Don't give him your ticket." (comment prompt: would you give him the ticket?)
 - Part 2 · 2026-11-28 · Cold open: the bus stops at your old school, the doors open and a hand grabs your arm: "Don't get off." In the last row sits Zoe (purple jacket, green beanie), who gave the driver her ticket three days ago and now the bus never lets her off; the fog opens on your old school with the same red door, and as you step toward the doors Zoe pulls you back: get off at a memory and you stay there forever. Cliffhanger: the sign flickers to "NEXT: YOUR HOUSE" (comment prompt: would you get off at your house?).
+
+
+## Current series: SNOW DAY (6 parts, 11–16 Dec 2026, slot4 11:30) — music preset: `mystery` (all episodes, fixed for the series)
+**Premise:** Your phone says school is cancelled: snow day. But the snow is falling UP, your town is empty, every house
+has one light on in the same window, and your messages are "Delivered. Never read." Twice a day the whole sky shakes
+("the Shake"). The truth, revealed slowly: your town is inside a snow globe on a shelf, and someone outside keeps
+shaking it. A cosy-creepy PG mystery, no gore, no violence; the threat is the Shake and the giant eye in the clouds.
+Each episode ends on a cliffhanger, HUD `PART <N+1> TOMORROW` (finale: `FOLLOW FOR THE NEXT SERIES`), a comment
+question in the middle (theory / would-you).
+
+**Characters (keep these looks in every episode):**
+- **You** — teen card, blue hoodie `#3b82f6`, dark pants `#334155`, brown hair, white sneakers; red knitted scarf from Part 2 on (Juno gives it).
+- **Juno** (from Part 2) — the only other person awake. Teen card, yellow puffer jacket `#facc15`, green beanie `#16a34a`,
+  black hair, mittens. Calm and a little sarcastic; she has counted 212 Shakes and keeps a tally on her sleeve.
+- **The Eye** — only ever a huge, blurry, warm-brown eye beyond the clouds (seen through the glass, never a full face).
+  Later the giant blurry hand. Never threatening on screen: it just looks.
+
+**Look:** small snowy town (6 houses with warm yellow windows, a big pine tree in the centre, one street lamp, a bus stop),
+night-blue morning sky `#1e3a5f`, snowflakes drifting upward, soft fog at the edges. From Part 3 the curved glass wall
+(a huge transparent dome, faint reflections) and beyond it a blurry giant room (a shelf, a lamp, wrapping paper).
+
+**Arc:**
+1. Snow day text; snow falls up; empty silent street; every house one light in the same window; texts "Delivered. Never read."; snow doesn't crunch. Cliff: the sky shakes, a giant eye slides across the clouds, looking straight at you.
+2. Cold open: the Shake knocks you flat. Juno (yellow puffer) pulls you under the bus stop: "Don't look at it." She has counted 212 Shakes; after each one the town resets (your footprints vanish). Cliff: the bus-stop timetable lists only one stop: "THE EDGE".
+3. You walk to the end of the road: the snow stops at a curved wall of glass; beyond it, a blurry giant room. Cliff: written on the glass, backwards, from the outside: your name.
+4. Under the town square there is a hatch: brass gears, a wind-up key, a music-box tune (the globe's base). Juno: "Every time it plays, someone forgets." Cliff: the music starts, and Juno doesn't recognise you.
+5. You hum the tune back to her and she remembers. Then darkness: the globe is lifted, wrapped in paper, and the world goes quiet. Cliff: tearing paper and a gift tag: "TO: (your name). DON'T SHAKE IT TOO HARD."
+6. Finale: the gift is opened; the eye is a kid's eye — yours, on Christmas morning, holding the globe. You wake up in bed, phone buzzing: "Snow day." On your shelf: a snow globe of your town; inside, a tiny figure in a yellow puffer waves. THE END.
+
+## Episodes (SNOW DAY)

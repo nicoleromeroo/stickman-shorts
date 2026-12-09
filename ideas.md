@@ -8,12 +8,6 @@ Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The tr
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 not on the same day (both Marvel); T16 and T25 not on the same day (Marvel); T6 and T27 not on the same day (Game Awards); Christmas-seasonal T17, T24, T28, T29, T31 — max one per day (T26 snowflakes is winter, not Christmas); T32 only 26–31 Dec.
 
-## T25. Avengers or Dune: You Only Get One Ticket (PICK-ONE)
-- **Hook:** "December eighteenth. Avengers: Doomsday and Dune: Part Three open on the same day, and you've got one ticket. Pick one."
-- **Twist:** Experts expect the Avengers to make about four times what Dune makes that weekend, maybe the first four-hundred-million opening ever in North America. And you'd sit in your seat for two hours and forty-five minutes.
-- **Why it animates well:** You in a cinema queue holding ONE glowing ticket, two doors left/right (purple vs sand-orange light, no logos), a big money meter filling up on each side, a giant clock for the runtime, a calendar page "DEC 18". Pick-one format = 1.8 subs/video.
-- **True (forecasts, say "expected" / "tracking"):** Both open 18 Dec 2026 and share IMAX screens; Box Office Pro long-range forecast (as of 27 Nov): Doomsday $370–400M domestic opening, "the high end could be North America's first $400M opener", Dune: Part 3 $85–100M (boxofficepro.com/?p=46736). NRG tracking $270M+ per Deadline; Doomsday runtime 165 min, final trailer 563M views (comicbasics.com, 25 Nov 2026). Re-check the latest tracking on the day of scripting; forecasts are not results. Comment question = "A or B?" before the reveal. Never draw Marvel heroes, shields, sandworms, logos or posters — words only. Not on the same day as T16. Post between 10–18 Dec (best 11 Dec, slot2 = pick-one day).
-
 ## T26. Snowflakes: No Two Are Alike? Except Two Were. (MYTH-FLIP)
 - **Hook:** "Every snowflake is one of a kind. Everyone told you that. Except a scientist caught two that looked the same."
 - **Twist:** She found them in a Wisconsin snowstorm in 1988, and they were the plainest kind of snowflake. The fancy ones with branches really are unique — so you're both right and wrong.
@@ -199,4 +193,11 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - 2026-11-28 (made in chat, not uploaded) | The Man Who Sold the Eiffel Tower | examples3d/eiffel
 
 ## Expired trend cards
+## T25. Avengers or Dune: You Only Get One Ticket (PICK-ONE)
+- **Hook:** "December eighteenth. Avengers: Doomsday and Dune: Part Three open on the same day, and you've got one ticket. Pick one."
+- **Twist:** Experts expect the Avengers to make about four times what Dune makes that weekend, maybe the first four-hundred-million opening ever in North America. And you'd sit in your seat for two hours and forty-five minutes.
+- **Why it animates well:** You in a cinema queue holding ONE glowing ticket, two doors left/right (purple vs sand-orange light, no logos), a big money meter filling up on each side, a giant clock for the runtime, a calendar page "DEC 18". Pick-one format = 1.8 subs/video.
+- **True (forecasts, say "expected" / "tracking"):** Both open 18 Dec 2026 and share IMAX screens; Box Office Pro long-range forecast (as of 27 Nov): Doomsday $370–400M domestic opening, "the high end could be North America's first $400M opener", Dune: Part 3 $85–100M (boxofficepro.com/?p=46736). NRG tracking $270M+ per Deadline; Doomsday runtime 165 min, final trailer 563M views (comicbasics.com, 25 Nov 2026). Re-check the latest tracking on the day of scripting; forecasts are not results. Comment question = "A or B?" before the reveal. Never draw Marvel heroes, shields, sandworms, logos or posters — words only. Not on the same day as T16. Post between 10–18 Dec (best 11 Dec, slot2 = pick-one day).
+- **Dropped 2026-12-09:** near-duplicate of the 27 Nov video "Dune or Avengers? They Open the SAME Day" (385 views, 0 subs), and 9 + 10 Dec slot2 are already Marvel and Dune stories. 11 Dec slot2 got the what-if "What If the Sun Vanished Right Now?" instead.
+
 (none yet — scan of 9 Dec 2026: no unused card has expired; T6 ends 12 Dec; T18 stays on hold, not in Netflix's global top 10 films and no TV chart could be read)
