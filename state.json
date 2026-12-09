@@ -1,5 +1,5 @@
 {
- "uploaded_count": 102,
+ "uploaded_count": 103,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -817,6 +817,14 @@
    "mode": "scheduled 2026-12-09T15:00:00Z",
    "publish_at": "2026-12-09T16:00:00+01:00",
    "uploaded_at": "2026-12-08T20:25:31+00:00"
+  },
+  {
+   "tag": "video-20261210-slot4",
+   "video_id": "7XafrivnBrE",
+   "title": "Bad Bunny Used to Bag Your Groceries \ud83d\uded2 #shorts",
+   "mode": "scheduled 2026-12-10T10:30:00Z",
+   "publish_at": "2026-12-10T11:30:00+01:00",
+   "uploaded_at": "2026-12-09T15:16:46+00:00"
   }
  ]
 }
