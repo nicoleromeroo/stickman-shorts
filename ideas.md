@@ -3,10 +3,22 @@ Each card: title, hook (first spoken sentence), twist (last line), why it animat
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
-Order = most urgent first (scan of Mon 7 Dec 2026). Check each card's "post between" window.
+Order = most urgent first (scan of Wed 9 Dec 2026). From 11 Dec slot4 is the daily SERIES, so trend cards feed slot2 only (rotation what-if/pick-one → myth-flip → known-thing; T25 = pick-one, T26 = myth-flip). Check each card's "post between" window.
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
-Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 not on the same day (both Marvel); T17, T21, T22, T24 are seasonal — max one per day.
+Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 not on the same day (both Marvel); T16 and T25 not on the same day (Marvel); T6 and T27 not on the same day (Game Awards); Christmas-seasonal T17, T24, T28, T29, T31 — max one per day (T26 snowflakes is winter, not Christmas); T32 only 26–31 Dec.
+
+## T25. Avengers or Dune: You Only Get One Ticket (PICK-ONE)
+- **Hook:** "December eighteenth. Avengers: Doomsday and Dune: Part Three open on the same day, and you've got one ticket. Pick one."
+- **Twist:** Experts expect the Avengers to make about four times what Dune makes that weekend, maybe the first four-hundred-million opening ever in North America. And you'd sit in your seat for two hours and forty-five minutes.
+- **Why it animates well:** You in a cinema queue holding ONE glowing ticket, two doors left/right (purple vs sand-orange light, no logos), a big money meter filling up on each side, a giant clock for the runtime, a calendar page "DEC 18". Pick-one format = 1.8 subs/video.
+- **True (forecasts, say "expected" / "tracking"):** Both open 18 Dec 2026 and share IMAX screens; Box Office Pro long-range forecast (as of 27 Nov): Doomsday $370–400M domestic opening, "the high end could be North America's first $400M opener", Dune: Part 3 $85–100M (boxofficepro.com/?p=46736). NRG tracking $270M+ per Deadline; Doomsday runtime 165 min, final trailer 563M views (comicbasics.com, 25 Nov 2026). Re-check the latest tracking on the day of scripting; forecasts are not results. Comment question = "A or B?" before the reveal. Never draw Marvel heroes, shields, sandworms, logos or posters — words only. Not on the same day as T16. Post between 10–18 Dec (best 11 Dec, slot2 = pick-one day).
+
+## T26. Snowflakes: No Two Are Alike? Except Two Were. (MYTH-FLIP)
+- **Hook:** "Every snowflake is one of a kind. Everyone told you that. Except a scientist caught two that looked the same."
+- **Twist:** She found them in a Wisconsin snowstorm in 1988, and they were the plainest kind of snowflake. The fancy ones with branches really are unique — so you're both right and wrong.
+- **Why it animates well:** You catching flakes on your sleeve, a giant magnifier, two tiny ice "columns" side by side under a microscope, a scientist in a freezing lab, then a blizzard of fancy branching flakes, each different.
+- **True:** Nancy Knight (NCAR) photographed "two nearly identical snowflakes" collected in a Wisconsin field campaign; 1988 paper "No Two Alike?" (news.ucar.edu "Nancy Knight: Life of a singular scientist"); Mental Floss: "two identical snowflakes of the hollow column type", Wilson Bentley (first snowflake photo 15 Jan 1885, 5,381 photos) told people he'd never seen two alike (mentalfloss.com). NatGeo: the rule "is likely true for fully developed snowflakes", but may not hold for simple prisms (nationalgeographic.com/science/article/no-two-snowflakes-the-same). Say "nearly identical". Winter, but NOT a Christmas video (can share a day with one). Post between 10 Dec – 15 Jan (best 12 Dec, slot2 = myth-flip day).
 
 ## T6. The Game That Made a Billion Before Anyone Played It
 - **Hook:** "GTA 6 made more money before launch day than most movies make ever."
@@ -14,11 +26,47 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **Why it animates well:** A countdown clock, a giant pre-order queue, a download bar crawling, a money pile growing.
 - **True (estimates):** Sensor Tower ~17.07M copies / $1.65B by 18 Nov 2026; PlayStation and Xbox store pre-order records (PlayStation Blog 10 Nov 2026). Say "estimated". Ride The Game Awards (10 Dec, GTA VI has 8 nominations, Gematsu). Post between 4–12 Dec. USK 18 game: only money/records/waiting, nothing from inside the game.
 
+## T27. Zelda's Lock-On Came From a Ninja Show
+- **Hook:** "You lock on to an enemy in almost every 3D game. That button was invented after a trip to a ninja show."
+- **Twist:** The ninjas circled the hero and attacked one at a time — so the game makes enemies politely wait their turn. Just like in every fight you've ever played.
+- **Why it animates well:** A theme-park stage with a samurai and circling ninjas (generic, no game art), three devs in the audience scribbling, an invisible "chain" line between you and one enemy, the others freezing politely in a queue.
+- **True:** Iwata Asks, Ocarina of Time 3D: Osawa, Koizumi and Ikeda went to Toei Kyoto Studio Park; ninja "moved in a circle around him", one used a kusarigama; Koizumi: "The enemies don't all attack at once… First, one attacks while the others wait"; "Z-targeting flags one particular opponent, telling the other enemies to wait" (iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/2; Siliconera 16 Jun 2011). Osawa only "I think so, if my memory serves me" on the chain → frame as "the developers said". Don't give a release year (not verified this scan). Trend: Ocarina of Time is a Game of the Year nominee at The Game Awards, Thu 10 Dec (wccftech, 8 Dec 2026). Never draw Link, the fairy, the sword/shield, the logo or any game screen; game name in words only. Not on the same day as T6. Post between 10–17 Dec.
+
+## T28. Jingle Bells Was Played in Space First
+- **Hook:** "You've heard Jingle Bells a thousand times. But it was the first song ever played in space."
+- **Twist:** Before they played, the astronauts told Mission Control they'd spotted a strange object in polar orbit — heading north to south. Then a harmonica started. Ground control's answer: "You're too much."
+- **Why it animates well:** A cramped two-seat capsule, Earth in the window, a tiny harmonica and bells taped to the wall, a flight controller leaning to the speaker in shock, a sleigh-shaped blip on the radar.
+- **True:** Gemini 6, 16 Dec 1965: Tom Stafford reported "an object, looks like a satellite going from north to south, probably in polar orbit… very low, looks like he might be going to re-enter soon"; "Schirra played the harmonica, while Stafford jingled the bells"; they "didn't tell the guys on the ground"; 8-note Hohner "Little Lady" harmonica; donated to the National Air and Space Museum in 1967 (airandspace.si.edu, "Tom Stafford's Jingle Bells and Wally Schirra's Harmonica"; Smithsonian Magazine 2025 "Sixty years ago…": instruments held to the walls "using dental floss and Velcro", capcom Elliot See: "You're too much"). Don't say "smuggled" (not sourced) and don't say the harmonica is on display now. "First song played in space" = the Smithsonian's "instruments were played in space for the first time" — word it like that. Christmas seasonal (max one Christmas video per day). Post between 12–20 Dec (16 Dec = anniversary).
+
+## T29. The Chipmunk Voice Filter Is Older Than Your Grandparents
+- **Hook:** "That squeaky chipmunk voice filter on your phone? A man made it in 1958 with one tape machine and his last two hundred dollars."
+- **Twist:** He sang every chipmunk himself, slowly, and sped the tape up. And he named the three chipmunks after the bosses at his record label.
+- **Why it animates well:** You recording a voice note → time-warp to a 1958 studio, a big reel-to-reel spinning faster, a man singing in slow motion, voices jumping up into tiny squeaks, three name plates on executives' office doors, a chart rocketing to No. 1.
+- **True:** Ross Bagdasarian "recorded his slowly-sung voice at half speed and then played it back at normal speed", technique first used on "Witch Doctor" (1958); he "was down to his last $200" when he bought the speed-adjustable recorder; Alvin, Simon and Theodore named after Liberty Records execs Al Bennett, Simon Waronker, Ted Keep; "The Chipmunk Song" (Nov 1958) hit No. 1 on the Hot 100 and was the only Christmas record to do so until 2019; three Grammys at the first Grammy Awards (Wikipedia "The Chipmunk Song"; Hollywood Reporter "Chipmunk Song turns 60": all voices recorded solo by Bagdasarian). Weeks at No. 1 (3 vs 4) and sales numbers conflict — don't say them. Never draw Alvin and the Chipmunks (generic real chipmunks or just sound waves). Christmas seasonal. Post between 10–24 Dec.
+
+## T30. The Rio Bird Was the Last of His Kind
+- **Hook:** "You know Rio, the blue parrot who's the last male of his kind? That happened for real."
+- **Twist:** The real last wild one lived alone for years and paired up with a parrot of a different species. Their eggs never hatched. The film came out eleven years after he vanished.
+- **Why it animates well:** You watching a film on the sofa → a dry Brazilian forest, one blue macaw on a branch, a green-blue different parrot joining him, an empty nest, a "last seen 2000" sign, then cages being opened in 2022 and blue birds flying out.
+- **True:** Rio (2011) hero Blu is a Spix's macaw; the last wild male "disappeared in 2000"; he was "paired with a female Blue-winged Macaw" (found July 1990, Snopes citing a 2018 paper), their eggs "didn't hatch"; declared extinct in the wild in 2019; captive-bred birds released near Curaçá, Bahia, from 11 June 2022 (8, then 12 more) (Smithsonian Magazine "Brazil's beautiful blue bird…"; snopes.com/fact-check/rio-macaw-extinct; Discover Wildlife). CAREFUL: in Nov 2025 the 11 remaining released birds were recaptured and the program is on hold with a criminal investigation (Smithsonian) → do NOT end on "now they fly free"; end on the lone male. Trend: Rio No. 8 and Rio 2 No. 9 on Netflix's Global Top 10 English films, 30 Nov–6 Dec 2026 (5.3M / 5.0M views, netflix.com/tudum/top10). Never draw Blu or film characters — a realistic-ish generic blue parrot. Post between 10–20 Dec.
+
 ## T16. Spider-Man Was Hidden in a Dying Comic
 - **Hook:** "You're watching Spider-Man: Brand New Day on Netflix like millions of others — but Spider-Man only exists because his comic was about to be cancelled."
 - **Twist:** His boss didn't like the idea, so the hero got squeezed into the last issue of a comic nobody expected to last. In 2021, one copy of that "throwaway" issue sold for three point six million dollars.
 - **Why it animates well:** A 1962 comic office, a stern boss shaking his head, a writer sneaking pages into a stack marked "LAST ISSUE", a newsstand, an auction hammer slamming down as the price ticks up to $3,600,000.
 - **True / Disputed:** Spider-Man debuted in Amazing Fantasy #15 (cover date Aug 1962), the final issue; Stan Lee recalled the title "had been slated for cancellation", the "only reason Goodman allowed him to present Spider-Man" — but a citation says the cancellation "had not been made when it went to print" (Wikipedia "Amazing Fantasy", "Spider-Man") → frame as "Stan Lee said…". Goodman objected (per Lee, 1986) — don't quote "people hate spiders" (not verified). Sept 2021 a CGC 9.6 copy sold at Heritage Auctions for $3,600,000, Guinness record. Trend: Brand New Day No. 4 on Netflix Global Top 10 films, 9.5M views, 23–29 Nov (Netflix Tudum); grossed $2.513B worldwide (Wikipedia). Never draw Spider-Man, his suit, logo, web or the comic cover — "a masked hero" in words only. Don't post on the same day as T7 (also Marvel). Post between 4–17 Dec.
+
+## T31. Rudolph Was a Store's Trick to Save Money
+- **Hook:** "You know Rudolph and his red nose. He was invented by a shop that didn't want to buy colouring books."
+- **Twist:** His bosses almost said no, because back then a red nose meant someone who drank too much. The store gave away two point four million copies in the first year.
+- **Why it animates well:** A 1939 department store, a man at a typewriter, managers frowning at a red-nosed sketch, an illustrator's cute reindeer drawing winning them over, mountains of booklets handed to kids.
+- **True:** Robert L. May, Montgomery Ward copywriter, 1939; the store "had been buying and giving away coloring books for Christmas every year; and it was decided that creating its own book would save money" (newsdesk.si.edu snapshot); 2.4 million copies the first year (si.edu "Where did Rudolph get his shiny nose"; Wikipedia); red nose "closely associated with chronic alcoholism and drunkards, so the story idea was initially rejected" until Denver Gillen's cute reindeer drawing (Wikipedia — add a second source before scripting; say "the story goes"); Johnny Marks (May's brother-in-law) song, Gene Autry 1949 hit No. 1 (Wikipedia). Rejected names differ by source — don't list them. Leave out his wife's illness. Rudolph is a trademarked character: draw a generic reindeer WITHOUT a glowing red nose (show the red nose only as a paint dab on the sketch paper), name in words only. Christmas seasonal. Post between 12–24 Dec.
+
+## T24. The Advent Calendar Started With Cookies Sewn to a Box
+- **Hook:** "You open a little door every morning until Christmas — the first advent calendars didn't have doors at all."
+- **Twist:** A boy whose mother sewed 24 cookies onto a box lid grew up to print the first ones for sale. The doors only came in the 1920s, and the chocolate not until the 1950s.
+- **Why it animates well:** Chalk lines being ticked off on a door, a mother sewing cookies to a cardboard lid while a kid asks "is it Christmas yet?", a printing press, little doors popping open, chocolate appearing behind them.
+- **True / Disputed:** German families counted down with chalk marks on doors and candles (Britannica; NPR 2022). Gerhard Lang is credited with the first printed commercial advent calendar in the early 1900s; his mother sewed 24 cookies (NPR) — Britannica says "24 cookies or 24 pictures, depending on the source" → say "the story goes". Doors added in the 1920s (Britannica; NPR); chocolate calendars "reportedly" appeared in the 1950s (NPR; Britannica "apparently"). Don't give an exact first year (sources differ) and leave out the WWII paper ban (war). Seasonal, and Berlin-friendly. Post between 8–22 Dec.
 
 ## T17. The Book Written on a Fifty-Dollar Bet
 - **Hook:** "You watch The Grinch every December — but his author once wrote a whole book with only fifty different words, just to win a bet."
@@ -31,12 +79,6 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **Twist:** They were nearly bankrupt and had money for one more try. Game number fifty-two was a bird you throw at pigs, and it turned into movies.
 - **Why it animates well:** An office shrinking from 50 desks to 12, a wall of 51 forgotten game boxes, a designer sketching fat round birds, a slingshot, a download counter exploding, a cinema marquee.
 - **True:** Rovio's official history: "51 games later, near bankruptcy, and in need of a big hit, Rovio develops its 52nd game, Angry Birds, in eight months" (rovio.com/rovio-history); by 2009 staff had shrunk "from a peak of fifty employees to just twelve" and it "only had the money for one more game" (PocketGamer.biz, 2022); launched on the iPhone App Store in December 2009, first hit No. 1 in Finland, then other small countries, before the US (YourStory 2012); designer Jaakko Iisalo sketched "fat round birds" (YourStory). The swine-flu origin of the pigs is a rumour Rovio doesn't confirm — leave it out. The Angry Birds Movie 3: Paramount, in theatres 23 Dec 2026, cast includes MrBeast and Salish Matter (Rovio press release). Never draw the birds, pigs, slingshot design or logo — "round angry birds" in words, generic coloured balls on screen; don't draw MrBeast; don't make Salish Matter (a minor) part of the story. Post between 14–28 Dec.
-
-## T24. The Advent Calendar Started With Cookies Sewn to a Box
-- **Hook:** "You open a little door every morning until Christmas — the first advent calendars didn't have doors at all."
-- **Twist:** A boy whose mother sewed 24 cookies onto a box lid grew up to print the first ones for sale. The doors only came in the 1920s, and the chocolate not until the 1950s.
-- **Why it animates well:** Chalk lines being ticked off on a door, a mother sewing cookies to a cardboard lid while a kid asks "is it Christmas yet?", a printing press, little doors popping open, chocolate appearing behind them.
-- **True / Disputed:** German families counted down with chalk marks on doors and candles (Britannica; NPR 2022). Gerhard Lang is credited with the first printed commercial advent calendar in the early 1900s; his mother sewed 24 cookies (NPR) — Britannica says "24 cookies or 24 pictures, depending on the source" → say "the story goes". Doors added in the 1920s (Britannica; NPR); chocolate calendars "reportedly" appeared in the 1950s (NPR; Britannica "apparently"). Don't give an exact first year (sources differ) and leave out the WWII paper ban (war). Seasonal, and Berlin-friendly. Post between 8–22 Dec.
 
 ## T18. The Love Story Rejected Without a Look
 - **Hook:** "You're watching the new Pride and Prejudice on Netflix — the first publisher turned it down by return of post."
@@ -55,6 +97,12 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **Twist:** Lizzie Magie made it to show how unfair it is when one player grabs everything. She sold her patent for five hundred dollars — and the game became about grabbing everything.
 - **Why it animates well:** A 1900s woman sketching a board, families playing while one player's money pile towers, a man selling a copy to a toy company, a $500 cheque vs a mountain of game boxes.
 - **True:** The Landlord's Game, patented 1904 by Lizzie Magie, "to demonstrate the evils of accruing vast sums of wealth at the expense of others"; she sold her patent to Parker Brothers for $500; Charles Darrow sold his copied version to Parker Brothers in 1935 with a made-up origin story; her role surfaced in a 1973 lawsuit (Smithsonian Magazine, Mary Pilon; History.com). Name the game in words only, no board design, logo or mascot drawn. Keep it historical, no politics. Jumanji: Open World 23 Dec UK / 25 Dec US (GamesRadar). Post between 18–30 Dec.
+
+## T32. The New Year's Ball Drop Exists Because Fireworks Were Banned
+- **Hook:** "You count down ten seconds every New Year's Eve and watch a ball drop. It only exists because a city banned fireworks."
+- **Twist:** The first ball was iron and wood with a hundred light bulbs, and it copied an old sailors' trick for setting clocks. Now about a billion people watch a ball fall down a pole.
+- **Why it animates well:** You counting down on a sofa → 1907 rooftop, fireworks ash raining on a crowd, a policeman's "NO FIREWORKS" sign, workers hoisting a glowing ball, a ship captain checking his clock against a falling ball in a harbour, then the modern crowd.
+- **True:** First drop 31 Dec 1907 from One Times Square; the city banned the fireworks display after two years; ball "made of iron and wood and adorned with one hundred 25-watt light bulbs, was 5 feet in diameter and weighed 700 pounds"; time-balls (Greenwich 1833) let ship captains set chronometers; "a worldwide audience estimated at over one billion" (timessquarenyc.org NYE history); Smithsonian (crowd cheered "Hurrah for 1908"); NPR 31 Dec 2024. Say "about a billion, organisers estimate". Leave out the 1942–43 wartime pause (war). Seasonal (New Year). Post between 26–31 Dec.
 
 ## 20. The Chef Who Invented Crisps Out of Spite
 - **Hook:** "Legend says potato chips were invented to annoy a customer."
@@ -151,4 +199,4 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - 2026-11-28 (made in chat, not uploaded) | The Man Who Sold the Eiffel Tower | examples3d/eiffel
 
 ## Expired trend cards
-(none yet — scan of 7 Dec 2026: no card has expired; T6 ends 12 Dec, T23 ends 11 Dec)
+(none yet — scan of 9 Dec 2026: no unused card has expired; T6 ends 12 Dec; T18 stays on hold, not in Netflix's global top 10 films and no TV chart could be read)
