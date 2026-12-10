@@ -8,12 +8,6 @@ Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The tr
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 not on the same day (both Marvel); T16 and T25 not on the same day (Marvel); T6 and T27 not on the same day (Game Awards); Christmas-seasonal T17, T24, T28, T29, T31 — max one per day (T26 snowflakes is winter, not Christmas); T32 only 26–31 Dec.
 
-## T26. Snowflakes: No Two Are Alike? Except Two Were. (MYTH-FLIP)
-- **Hook:** "Every snowflake is one of a kind. Everyone told you that. Except a scientist caught two that looked the same."
-- **Twist:** She found them in a Wisconsin snowstorm in 1988, and they were the plainest kind of snowflake. The fancy ones with branches really are unique — so you're both right and wrong.
-- **Why it animates well:** You catching flakes on your sleeve, a giant magnifier, two tiny ice "columns" side by side under a microscope, a scientist in a freezing lab, then a blizzard of fancy branching flakes, each different.
-- **True:** Nancy Knight (NCAR) photographed "two nearly identical snowflakes" collected in a Wisconsin field campaign; 1988 paper "No Two Alike?" (news.ucar.edu "Nancy Knight: Life of a singular scientist"); Mental Floss: "two identical snowflakes of the hollow column type", Wilson Bentley (first snowflake photo 15 Jan 1885, 5,381 photos) told people he'd never seen two alike (mentalfloss.com). NatGeo: the rule "is likely true for fully developed snowflakes", but may not hold for simple prisms (nationalgeographic.com/science/article/no-two-snowflakes-the-same). Say "nearly identical". Winter, but NOT a Christmas video (can share a day with one). Post between 10 Dec – 15 Jan (best 12 Dec, slot2 = myth-flip day).
-
 ## T6. The Game That Made a Billion Before Anyone Played It
 - **Hook:** "GTA 6 made more money before launch day than most movies make ever."
 - **Twist:** About 17 million people paid for a game they couldn't play yet, then waited a week staring at a download bar.
@@ -159,6 +153,7 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-12 slot2 | T26. Snowflakes: No Two Are Alike? Except Two Were. (myth-flip; scripted 10 Dec)
 - 2026-12-10 slot2 | T8. The Sci-Fi Epic That Started With Grass (Dune: Part Three 18 Dec)
 - 2026-12-10 slot4 | T23. The World's Top Artist Used to Bag Your Groceries (Spotify Wrapped 2026)
 - 2026-12-09 slot2 | T7. The Company That Turned Down the Avengers (Avengers: Doomsday 18 Dec)
