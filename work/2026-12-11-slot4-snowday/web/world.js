@@ -1,0 +1,174 @@
+// SNOW DAY (Part 1): the snowy town at the origin (street along z, 6 houses with ONE lit window in the same spot,
+// big pine, lamp, bus stop), your bedroom at x=1000 with a window onto a small snowy backdrop.
+// Snow drifts UP everywhere (instanced soft flakes). In the sky: a sliding dark shape and the giant blurry eye (soft planes).
+export default function buildWorld(api) {
+  const { THREE, P, scene, camera, toon, unlit, tbox, frustum, cyl, sph, at } = api;
+  const B = 1000;
+  const snowTex = P.ctex("snowg", 256, 256, (g, r, W, H) => {
+    g.fillStyle = "#eef3fb"; g.fillRect(0, 0, W, H);
+    for (let i = 0; i < 160; i++) { g.fillStyle = P.jit(r, "#dfe7f4", 0.05); g.beginPath(); g.ellipse(r() * W, r() * H, 6 + r() * 14, 3 + r() * 6, 0, 0, 7); g.fill(); }
+  });
+  const snowM = toon("snowG", { map: snowTex });
+  const roofSnow = toon("roofS", { color: "#f2f6ff" });
+  const glowM = unlit("winLit", { color: "#ffd77a" });
+  const darkWin = toon("winDark", { color: "#22305a" });
+  const frameM = toon("wfr", { color: "#f4efe4" });
+  const wallCols = ["#c8664a", "#6a8ac8", "#e0b860", "#7aa874", "#b07ab8", "#d89a6a"];
+  const lit = [];
+
+  // ---------- house: facade at local +z, the lit window is ALWAYS upper-left (local) ----------
+  const house = (x, z, ry, v, parent = scene) => {
+    const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry; parent.add(g);
+    const body = tbox(6, 4.6, 5, toon("hw" + v, { color: wallCols[v % 6] }), [2, 2], g); body.position.y = 2.3;
+    frustum([0, 0], [6.6, 5.8], 4.6, [0, 0], [6.6, 0.25], 7.0, roofSnow, [3, 3], g);
+    const eave = tbox(6.7, 0.18, 5.9, toon("eave", { color: "#5a3a2e" }), [2, 2], g); eave.position.y = 4.62;
+    const ch = tbox(0.6, 1.6, 0.6, toon("chim", { color: "#8a4a3a" }), [1, 1], g); ch.position.set(1.8, 6.4, -0.8);
+    const door = tbox(1.1, 2.1, 0.12, toon("door" + (v % 3), { color: ["#5a2e22", "#2e3a5a", "#2e5a3a"][v % 3] }), [1, 1], g); door.position.set(0, 1.05, 2.53);
+    const knob = sph(0.06, toon("knob", { color: "#e0c060" }), g, 8); knob.position.set(0.38, 1.05, 2.62);
+    const step = tbox(1.6, 0.18, 0.7, snowM, [2, 2], g); step.position.set(0, 0.09, 2.85);
+    for (const [wx, wy, isLit] of [[-1.7, 3.5, true], [1.7, 3.5, false], [-1.9, 1.45, false], [1.9, 1.45, false]]) {
+      const w = tbox(1.1, 1.0, 0.08, isLit ? glowM : darkWin, [1, 1], g); w.position.set(wx, wy, 2.52);
+      for (const [dx, dy, ww, hh] of [[0, 0.54, 1.26, 0.1], [0, -0.54, 1.26, 0.1], [-0.58, 0, 0.1, 1.1], [0.58, 0, 0.1, 1.1], [0, 0, 0.06, 1.0]]) { const b = tbox(ww, hh, 0.1, frameM, [1, 1], g); b.position.set(wx + dx, wy + dy, 2.56); }
+      const sill = tbox(1.3, 0.1, 0.25, roofSnow, [1, 1], g); sill.position.set(wx, wy - 0.6, 2.65);
+      if (isLit) lit.push(w);
+    }
+    return g;
+  };
+  const pine = (x, z, s = 1, parent = scene) => {
+    const g = new THREE.Group(); g.position.set(x, 0, z); g.scale.setScalar(s); parent.add(g);
+    const t = cyl(0.25, 0.35, 1.2, toon("ptr", { color: "#5a3e2a" }), 8, g); t.position.y = 0.6;
+    for (let i = 0; i < 4; i++) {
+      const c = cyl(0.1, 2.3 - i * 0.48, 1.7, toon("pn" + (i % 2), { color: i % 2 ? "#2f6a4a" : "#3a7a52" }), 12, g); c.position.y = 1.5 + i * 1.05;
+      const cap = cyl(0.1, 1.2 - i * 0.25, 0.35, roofSnow, 12, g); cap.position.y = 2.2 + i * 1.05;
+    }
+    return g;
+  };
+
+  // ================= town (origin) =================
+  const ground = tbox(700, 1, 700, snowM, [6, 6]); at(ground, 0, -0.5, 0); ground.castShadow = false;
+  const road = tbox(6, 0.04, 90, toon("road", { color: "#e6ecf7" }), [3, 3]); at(road, 0, 0.02, -10); road.castShadow = false;
+  for (const s of [-1, 1]) { const kerb = tbox(0.3, 0.16, 90, toon("kerb", { color: "#d4dceb" }), [2, 2]); at(kerb, s * 3.15, 0.08, -10); }
+  let v = 0;
+  for (const z of [0, -12, -24]) { house(8.2, z, -Math.PI / 2, v++); house(-8.2, z, Math.PI / 2, v++); }
+  pine(0, -40, 2.0);
+  for (const [x, z, s] of [[-14, -40, 1.3], [14, -38, 1.2], [-16, 10, 1.1], [15, 13, 1.3], [-6, 26, 1.0], [7, 30, 1.2], [-22, -12, 1.4], [22, -20, 1.3], [-24, 22, 1.2], [26, 2, 1.1]]) pine(x, z, s);
+  for (let i = 0; i < 30; i++) { const a = (i / 30) * Math.PI * 2, r = 70 + (i % 5) * 9; pine(Math.cos(a) * r, Math.sin(a) * r - 10, 1.6 + (i % 3) * 0.4); }
+  const hm = toon("hillS", { color: "#dfe7f6" });
+  for (let i = 0; i < 22; i++) { const a = (i / 22) * Math.PI * 2, r = 420 + (i % 4) * 90; const s = sph(160 + (i % 3) * 50, hm, scene, 14); at(s, Math.cos(a) * r, -90, Math.sin(a) * r); s.scale.y = 0.5; s.castShadow = false; }
+  // street lamp
+  const poleM = toon("pole", { color: "#2a2e3a" });
+  const pole = cyl(0.08, 0.1, 4.2, poleM, 8); at(pole, 3.4, 2.1, -6);
+  const arm = tbox(0.8, 0.08, 0.08, poleM, [1, 1]); at(arm, 3.05, 4.15, -6);
+  const lampG = sph(0.28, unlit("lampG", { color: "#ffe6a0" }), scene, 12); at(lampG, 2.7, 3.95, -6);
+  // bus stop (Part 2 uses it): shelter, bench, sign
+  const BS = [-3.9, -16];
+  const shM = toon("shel", { color: "#3a5a7a" });
+  for (const [dx, dz] of [[-1.3, -0.6], [1.3, -0.6], [-1.3, 0.6], [1.3, 0.6]]) { const p = cyl(0.05, 0.05, 2.5, shM, 6); at(p, BS[0] + dz, 1.25, BS[1] + dx); }
+  const roofB = tbox(1.6, 0.12, 3.0, shM, [1, 1]); at(roofB, BS[0], 2.55, BS[1]);
+  const roofBS = tbox(1.6, 0.1, 3.0, roofSnow, [1, 1]); at(roofBS, BS[0], 2.66, BS[1]);
+  const backB = tbox(0.06, 1.7, 2.6, unlit("glassB", { color: "#9ab8d8" }), [1, 1]); at(backB, BS[0] - 0.6, 1.25, BS[1]);
+  const bench = tbox(0.45, 0.08, 2.2, toon("bench", { map: P.wood("bn", "#8a5a34") }), [1, 1]); at(bench, BS[0] - 0.3, 0.5, BS[1]);
+  const signP = cyl(0.05, 0.05, 2.8, poleM, 6); at(signP, BS[0] + 0.6, 1.4, BS[1] + 2.0);
+  const signB = tbox(0.08, 0.6, 0.6, unlit("busS", { map: P.signTex("bus", "BUS", "#2f8a4a", "#fbf7ec", 256, 256, "bold 110px Arial Black, Impact, sans-serif") }), [0.6, 0.6]); at(signB, BS[0] + 0.6, 2.75, BS[1] + 2.0);
+
+  // ================= bedroom (x=1000) =================
+  const wallM = toon("bedW", { color: "#4a5a9a" });
+  const fl = tbox(9, 0.3, 8, toon("bedF", { map: P.carpet() }), [2, 2]); at(fl, B, -0.15, 0); fl.castShadow = false;
+  // back wall at z=-3 with a window hole x in [B+0.5, B+2.1], y in [1.2, 2.6]
+  const wx0 = B + 0.5, wx1 = B + 2.1, wy0 = 1.2, wy1 = 2.6, H = 3.6;
+  const wpart = (x0, x1, y0, y1) => { const b = tbox(x1 - x0, y1 - y0, 0.3, wallM, [3, 3]); at(b, (x0 + x1) / 2, (y0 + y1) / 2, -3.0); b.castShadow = false; };
+  wpart(B - 4.5, wx0, 0, H); wpart(wx1, B + 4.5, 0, H); wpart(wx0, wx1, 0, wy0); wpart(wx0, wx1, wy1, H);
+  for (const s of [-1, 1]) { const sw = tbox(0.3, H, 8, wallM, [3, 3]); at(sw, B + s * 4.5, H / 2, 0); sw.castShadow = false; }
+  const ceil = tbox(9, 0.2, 8, toon("ceil", { color: "#e8e2f0" }), [4, 4]); at(ceil, B, H + 0.1, 0); ceil.castShadow = false;
+  for (const [dx, dy, w, h] of [[0, 0.75, 1.8, 0.12], [0, -0.75, 1.8, 0.12], [-0.85, 0, 0.12, 1.6], [0.85, 0, 0.12, 1.6], [0, 0, 0.07, 1.4]]) { const b = tbox(w, h, 0.36, frameM, [1, 1]); at(b, B + 1.3 + dx, 1.9 + dy, -2.98); }
+  const sillR = tbox(1.9, 0.08, 0.4, frameM, [1, 1]); at(sillR, B + 1.3, 1.16, -2.75);
+  const bed = tbox(2.4, 0.5, 1.6, toon("bedB", { map: P.wood("bd", "#8a5a34") }), [1, 1]); at(bed, B - 2.0, 0.25, -1.9);
+  const duvet = tbox(2.3, 0.18, 1.5, toon("duv", { color: "#e2453c" }), [1, 1]); at(duvet, B - 1.95, 0.58, -1.9);
+  const pillow = tbox(0.7, 0.18, 0.9, toon("pil", { color: "#f4f1ea" }), [1, 1]); at(pillow, B - 2.85, 0.72, -1.9);
+  const nst = tbox(0.6, 0.7, 0.5, toon("nst", { map: P.wood("ns", "#6a4a2a") }), [1, 1]); at(nst, B - 3.6, 0.35, -2.3);
+  const lamp = sph(0.16, unlit("lampB", { color: "#ffd890" }), scene, 12); at(lamp, B - 3.6, 0.95, -2.3);
+  const poster = tbox(0.9, 1.1, 0.02, toon("post", { map: P.ctex("snowp", 256, 320, (g) => { g.fillStyle = "#2f8a8a"; g.fillRect(0, 0, 256, 320); g.fillStyle = "#ffe066"; g.beginPath(); g.arc(128, 120, 60, 0, 7); g.fill(); g.fillStyle = "#f4f1ea"; g.fillRect(0, 230, 256, 90); }, { repeat: false }) }), [0.9, 1.1]); at(poster, B - 1.6, 2.2, -2.83);
+  const desk = tbox(1.4, 0.75, 0.6, toon("desk", { map: P.wood("dk", "#9a6a3a") }), [1, 1]); at(desk, B + 3.4, 0.375, -2.4);
+  // outside the window: snowy slope + two little houses with the same lit window
+  const og = tbox(80, 0.5, 40, snowM, [6, 6]); at(og, B, -0.25, -25); og.castShadow = false;
+  house(B - 4, -16, 0, 2); house(B + 7, -19, -0.2, 4); house(B + 18, -24, -0.3, 0);
+  for (const [x, z, s] of [[B - 10, -14, 1.2], [B + 2, -12, 0.9], [B + 13, -14, 1.1], [B - 2, -28, 1.4]]) pine(x, z, s);
+
+  // ================= flakes drifting UP (soft, not inked) =================
+  const flakeM = new THREE.MeshBasicMaterial({ color: 0xf4f8ff, fog: true });
+  const mkField = (n, cx, cz, sx, sz, sy, r, seed) => {
+    const geo = new THREE.SphereGeometry(r, 6, 4), m = new THREE.InstancedMesh(geo, flakeM, n);
+    m.userData.kind = "soft"; m.frustumCulled = false; scene.add(m);
+    const R = P.rng(seed), pts = [];
+    for (let i = 0; i < n; i++) pts.push([cx + (R() - 0.5) * sx, R() * sy, cz + (R() - 0.5) * sz, 0.6 + R() * 0.8, R() * 6.28]);
+    return { m, pts, sy };
+  };
+  const fields = [mkField(2600, 0, -6, 44, 60, 16, 0.045, 7), mkField(900, 0, -10, 140, 140, 60, 0.16, 8), mkField(900, B + 1, -9, 22, 14, 8, 0.04, 9)];
+  const M4 = new THREE.Matrix4();
+
+  // ================= sky things: sliding shape, clouds, the giant eye =================
+  const soft = (key, w, h, draw) => { const t = P.ctex(key, w, h, draw, { repeat: false }); return new THREE.MeshBasicMaterial({ map: t, transparent: true, depthWrite: false, fog: false }); };
+  const shape = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), soft("shapeT", 512, 512, (g) => {
+    g.filter = "blur(26px)"; g.fillStyle = "rgba(8,12,28,0.92)"; g.beginPath(); g.ellipse(256, 270, 190, 150, 0.2, 0, 7); g.fill();
+    g.beginPath(); g.ellipse(140, 170, 80, 60, 0, 0, 7); g.fill(); g.filter = "none";
+  }));
+  shape.userData.kind = "soft"; shape.renderOrder = 4; scene.add(shape);
+  const eyeTex = (open) => P.ctex("eye" + open, 1024, 640, (g) => {
+    g.filter = "blur(14px)";
+    const sk = g.createRadialGradient(512, 320, 60, 512, 320, 470); sk.addColorStop(0, "rgba(214,160,122,1)"); sk.addColorStop(0.65, "rgba(196,140,104,0.95)"); sk.addColorStop(1, "rgba(160,110,90,0)");
+    g.fillStyle = sk; g.beginPath(); g.ellipse(512, 320, 500, 300, 0, 0, 7); g.fill();
+    const hgt = 170 * open;
+    if (open > 0.05) {
+      g.save(); g.beginPath(); g.moveTo(170, 320); g.quadraticCurveTo(512, 320 - 2 * hgt, 854, 320); g.quadraticCurveTo(512, 320 + 2 * hgt * 0.8, 170, 320); g.closePath(); g.clip();
+      g.fillStyle = "#f3ebe2"; g.fillRect(0, 0, 1024, 640);
+      const ir = g.createRadialGradient(512, 318, 20, 512, 318, 150); ir.addColorStop(0, "#3a2210"); ir.addColorStop(0.35, "#7a4a22"); ir.addColorStop(0.8, "#a8703a"); ir.addColorStop(1, "#4a2a14");
+      g.fillStyle = ir; g.beginPath(); g.arc(512, 318, 150, 0, 7); g.fill();
+      g.fillStyle = "#120a06"; g.beginPath(); g.arc(512, 318, 62, 0, 7); g.fill();
+      g.fillStyle = "rgba(255,255,255,0.9)"; g.beginPath(); g.arc(470, 280, 26, 0, 7); g.fill();
+      g.restore();
+    }
+    g.strokeStyle = "rgba(70,40,30,0.85)"; g.lineWidth = 22; g.beginPath(); g.moveTo(170, 320); g.quadraticCurveTo(512, 320 - 2 * hgt - 6, 854, 320); g.stroke();
+    g.filter = "none";
+  }, { repeat: false });
+  const eyeMat = new THREE.MeshBasicMaterial({ map: eyeTex(0), transparent: true, depthWrite: false, fog: false });
+  const eye = new THREE.Mesh(new THREE.PlaneGeometry(1, 0.625), eyeMat); eye.userData.kind = "soft"; eye.renderOrder = 2; scene.add(eye);
+  const EYE_POS = new THREE.Vector3(-6, 70, -170);
+  const cloudPlanes = [];
+  const CP = [[-60, 58, -150, 70], [40, 50, -148, 80], [-20, 92, -152, 70], [55, 95, -155, 60], [-75, 100, -160, 60], [5, 40, -140, 60], [-45, 70, -146, 40], [35, 74, -146, 40]];
+  CP.forEach(([x, y, z, s], i) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 0.5), new THREE.MeshBasicMaterial({ map: P.cloudTex(30 + i, { lit: "#8494c2", mid: "#5e70a2", shade: "#3f4f82" }), transparent: true, depthWrite: false, fog: false }));
+    m.userData = { kind: "soft", x, y, z, s }; m.renderOrder = 3; scene.add(m); cloudPlanes.push(m);
+  });
+
+  return {
+    update(st, f, shot) {
+      const cp = camera.position;
+      const swirl = st.swirl ?? 0;
+      for (const F of fields) {
+        const { m, pts, sy } = F;
+        for (let i = 0; i < pts.length; i++) {
+          const [x, y0, z, sp, ph] = pts[i];
+          const y = (((y0 + f * 0.016 * sp) % sy) + sy) % sy;
+          const sx = 0.18 * Math.sin(f * 0.04 + ph) + swirl * 1.6 * Math.sin(f * 0.25 + ph * 3), sz = 0.12 * Math.cos(f * 0.033 + ph) + swirl * 1.2 * Math.cos(f * 0.21 + ph * 2);
+          M4.makeTranslation(x + sx, y, z + sz); m.setMatrixAt(i, M4);
+        }
+        m.instanceMatrix.needsUpdate = true;
+      }
+      // window flicker during the Shake
+      const fl = st.flicker ?? 0;
+      glowM.color.set(fl > 0 && Math.sin(f * 1.7) > 0.2 ? "#8a7040" : "#ffd77a");
+      // sky shape slides across
+      const sh = st.shape ?? -1;
+      shape.visible = sh >= 0 && sh <= 1;
+      if (shape.visible) { shape.position.set(-150 + 260 * sh, 74, -140); shape.scale.set(150, 110, 1); shape.lookAt(cp); }
+      const eo = st.eye ?? -1;
+      eye.visible = eo >= 0;
+      if (eye.visible) {
+        const k = Math.round(Math.min(1, eo) * 8) / 8; eyeMat.map = eyeTex(k);
+        eye.position.copy(EYE_POS); eye.position.x += st.eyeDX ?? 0; eye.scale.set(78, 78, 1); eye.lookAt(cp);
+      }
+      const showC = shot.light === "snow" && (st.skyClouds ?? 0) > 0;
+      for (const c of cloudPlanes) { const u = c.userData; c.visible = showC; if (!showC) continue; c.position.set(u.x + Math.sin(f * 0.004 + u.x) * 3, u.y, u.z); c.scale.set(u.s, u.s, 1); c.lookAt(cp); }
+    },
+  };
+}
