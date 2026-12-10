@@ -122,6 +122,11 @@ const LIGHTS = {
   snow: { az: -35, el: 32, sun: "#c8d8ff", sunI: 1.25, sky: "#9ab0e0", ground: "#c8d4ec", hemiI: 0.9, amb: 0.36, top: "#12264a", hor: "#3d5c8c", fog: [40, 760], card: "#e2e8ff", sat: 1.0, gain: 1.0, lift: [0.0, 0.01, 0.03], sunK: 0, cloud: { lit: "#7f90bf", mid: "#5a6c9e", shade: "#3c4c7e" } },
   jungle: { az: 40, el: 58, sun: "#fff4d2", sunI: 2.0, sky: "#d4ecc4", ground: "#5a6a34", hemiI: 0.95, amb: 0.32, top: "#4f9ad8", hor: "#cfe8c6", fog: [30, 420], card: "#fffbea", sat: 1.1, gain: 1.0, lift: [0.01, 0.02, 0.01], sunK: 0.5, cloud: P.CLOUD },
   candle: { az: -120, el: 26, sun: "#ffc890", sunI: 1.35, sky: "#c8a888", ground: "#4a3040", hemiI: 0.6, amb: 0.34, top: "#2a2440", hor: "#3a3050", fog: [400, 3000], card: "#ffe6cc", sat: 1.04, gain: 0.96, lift: [0.02, 0.01, 0.04], sunK: 0, cloud: P.CLOUD },
+  // void = the sun is gone (dark sky, no sun disc); space / spacedark = outer space with / without sunlight; deep = deep sea
+  void: { noCloud: true, az: -40, el: 50, sun: "#5a6a9a", sunI: 0.55, sky: "#3a4a7a", ground: "#141826", hemiI: 0.65, amb: 0.3, top: "#02030a", hor: "#0b1024", fog: [40, 700], card: "#8f9ad0", sat: 0.9, gain: 1.0, lift: [0.0, 0.005, 0.02], sunK: 0, cloud: { lit: "#0d1228", mid: "#0b1024", shade: "#090d1e" } },
+  space: { noCloud: true, az: 180, el: 8, sun: "#fff4dc", sunI: 2.4, sky: "#3a4a7a", ground: "#101020", hemiI: 0.35, amb: 0.14, top: "#020208", hor: "#05061a", fog: [3000, 6000], card: "#ffffff", sat: 1.1, gain: 1.0, lift: [0.0, 0.0, 0.01], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
+  spacedark: { noCloud: true, az: 180, el: 8, sun: "#8090c0", sunI: 0.25, sky: "#6070a0", ground: "#101020", hemiI: 0.7, amb: 0.4, top: "#020208", hor: "#05061a", fog: [3000, 6000], card: "#c0c8ff", sat: 0.95, gain: 1.0, lift: [0.0, 0.0, 0.015], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
+  deep: { noCloud: true, az: 0, el: 80, sun: "#6ab0ff", sunI: 0.7, sky: "#2a6aa8", ground: "#0a1a2a", hemiI: 0.8, amb: 0.35, top: "#021028", hor: "#06264a", fog: [6, 60], card: "#c0d4ff", sat: 1.0, gain: 1.0, lift: [0.0, 0.01, 0.03], sunK: 0, cloud: { lit: "#06264a", mid: "#05223f", shade: "#041c36" } },
   interior: { az: -100, el: 30, sun: "#fff0d0", sunI: 1.6, sky: "#ffe6c0", ground: "#a05a40", hemiI: 0.75, amb: 0.45, top: "#fff2cf", hor: "#fff2cf", fog: [400, 3000], card: "#fff4e4", sat: 1.06, gain: 1.0, lift: [0.02, 0.015, 0.01], sunK: 0, cloud: P.CLOUD },
 };
 let curLight = null;
@@ -270,7 +275,7 @@ window.renderFrame = (f) => {
   if (world.update) world.update(st, f, shot);
   for (const o of cullable) o.visible = shot.cullFront ? false : true;
   // clouds: billboard ring around the camera
-  for (const c of clouds) { const u = c.userData, a = u.a + f * 0.00015; c.position.set(camera.position.x + Math.cos(a) * u.r, u.y, camera.position.z + Math.sin(a) * u.r); c.scale.set(u.s, u.s, 1); c.lookAt(camera.position.x, u.y, camera.position.z); c.visible = shot.light !== "interior"; }
+  for (const c of clouds) { const u = c.userData, a = u.a + f * 0.00015; c.position.set(camera.position.x + Math.cos(a) * u.r, u.y, camera.position.z + Math.sin(a) * u.r); c.scale.set(u.s, u.s, 1); c.lookAt(camera.position.x, u.y, camera.position.z); c.visible = shot.light !== "interior" && !L.noCloud; }
   sky.visible = shot.light !== "interior";
   drawActors(S.actorsAt(f, camera.position), L);
   // passes

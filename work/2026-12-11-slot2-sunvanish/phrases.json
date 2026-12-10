@@ -1,0 +1,142 @@
+[
+ {
+  "text": "The sun just vanished,",
+  "t0": 0.0,
+  "t1": 1.639,
+  "f0": 0,
+  "f1": 49
+ },
+ {
+  "text": "and you have no idea.",
+  "t0": 1.88,
+  "t1": 3.821,
+  "f0": 56,
+  "f1": 115
+ },
+ {
+  "text": "Guess how long you'd stay clueless.",
+  "t0": 4.804,
+  "t1": 6.721,
+  "f0": 144,
+  "f1": 202
+ },
+ {
+  "text": "Comment a number.",
+  "t0": 7.465,
+  "t1": 8.308,
+  "f0": 224,
+  "f1": 249
+ },
+ {
+  "text": "Sunlight takes eight minutes and twenty seconds to reach you.",
+  "t0": 9.285,
+  "t1": 12.659,
+  "f0": 279,
+  "f1": 380
+ },
+ {
+  "text": "So for eight minutes,",
+  "t0": 13.099,
+  "t1": 14.846,
+  "f0": 393,
+  "f1": 445
+ },
+ {
+  "text": "everything looks normal.",
+  "t0": 14.846,
+  "t1": 16.883,
+  "f0": 445,
+  "f1": 506
+ },
+ {
+  "text": "Then,",
+  "t0": 17.463,
+  "t1": 17.707,
+  "f0": 524,
+  "f1": 531
+ },
+ {
+  "text": "lights out.",
+  "t0": 17.707,
+  "t1": 18.194,
+  "f0": 531,
+  "f1": 546
+ },
+ {
+  "text": "The moon goes dark too.",
+  "t0": 19.032,
+  "t1": 20.442,
+  "f0": 571,
+  "f1": 613
+ },
+ {
+  "text": "It only reflects sunlight.",
+  "t0": 20.948,
+  "t1": 22.451,
+  "f0": 628,
+  "f1": 674
+ },
+ {
+  "text": "Earth flies off in a straight line,",
+  "t0": 23.425,
+  "t1": 25.447,
+  "f0": 703,
+  "f1": 763
+ },
+ {
+  "text": "like a ball let go on a string.",
+  "t0": 25.447,
+  "t1": 27.757,
+  "f0": 763,
+  "f1": 833
+ },
+ {
+  "text": "Every day,",
+  "t0": 28.576,
+  "t1": 29.365,
+  "f0": 857,
+  "f1": 881
+ },
+ {
+  "text": "it gets about twenty degrees colder.",
+  "t0": 29.365,
+  "t1": 31.337,
+  "f0": 881,
+  "f1": 940
+ },
+ {
+  "text": "In three days,",
+  "t0": 31.896,
+  "t1": 32.853,
+  "f0": 957,
+  "f1": 986
+ },
+ {
+  "text": "almost the whole world is freezing.",
+  "t0": 33.073,
+  "t1": 35.397,
+  "f0": 992,
+  "f1": 1062
+ },
+ {
+  "text": "Only microbes by hot vents deep in the ocean survive.",
+  "t0": 36.069,
+  "t1": 39.404,
+  "f0": 1082,
+  "f1": 1182
+ },
+ {
+  "text": "And the sunlight on your face right now?",
+  "t0": 40.375,
+  "t1": 42.445,
+  "f0": 1211,
+  "f1": 1273
+ },
+ {
+  "text": "It left the sun eight minutes ago.",
+  "t0": 43.152,
+  "t1": 45.871,
+  "f0": 1295,
+  "f1": 1376
+ }
+]
