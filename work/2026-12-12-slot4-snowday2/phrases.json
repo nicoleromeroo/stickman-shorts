@@ -1,0 +1,149 @@
+[
+ {
+  "text": "The sky shakes and throws you into the snow.",
+  "t0": 0.122,
+  "t1": 2.986,
+  "f0": 4,
+  "f1": 90
+ },
+ {
+  "text": "Last time,",
+  "t0": 3.861,
+  "t1": 4.532,
+  "f0": 116,
+  "f1": 136
+ },
+ {
+  "text": "a giant eye looked straight at you.",
+  "t0": 4.946,
+  "t1": 7.224,
+  "f0": 148,
+  "f1": 217
+ },
+ {
+  "text": "A hand grabs your hood and drags you under the bus stop.",
+  "t0": 7.366,
+  "t1": 12.138,
+  "f0": 221,
+  "f1": 364
+ },
+ {
+  "text": "Yellow puffer,",
+  "t0": 12.72,
+  "t1": 14.031,
+  "f0": 382,
+  "f1": 421
+ },
+ {
+  "text": "green beanie.",
+  "t0": 14.031,
+  "t1": 14.686,
+  "f0": 421,
+  "f1": 441
+ },
+ {
+  "text": "Don't look at it,",
+  "t0": 15.352,
+  "t1": 16.396,
+  "f0": 461,
+  "f1": 492
+ },
+ {
+  "text": "she whispers.",
+  "t0": 16.698,
+  "t1": 17.484,
+  "f0": 501,
+  "f1": 525
+ },
+ {
+  "text": "Her name is Juno.",
+  "t0": 18.139,
+  "t1": 19.174,
+  "f0": 544,
+  "f1": 575
+ },
+ {
+  "text": "She's been awake way longer than you.",
+  "t0": 19.691,
+  "t1": 21.892,
+  "f0": 591,
+  "f1": 657
+ },
+ {
+  "text": "Her sleeve has two hundred and twelve tally marks.",
+  "t0": 22.512,
+  "t1": 25.964,
+  "f0": 675,
+  "f1": 779
+ },
+ {
+  "text": "One per Shake.",
+  "t0": 26.481,
+  "t1": 27.903,
+  "f0": 794,
+  "f1": 837
+ },
+ {
+  "text": "Would you trust her?",
+  "t0": 28.79,
+  "t1": 29.561,
+  "f0": 864,
+  "f1": 887
+ },
+ {
+  "text": "Yes or no.",
+  "t0": 30.29,
+  "t1": 31.005,
+  "f0": 909,
+  "f1": 930
+ },
+ {
+  "text": "She wraps a red scarf around your neck.",
+  "t0": 31.992,
+  "t1": 34.07,
+  "f0": 960,
+  "f1": 1022
+ },
+ {
+  "text": "You look back.",
+  "t0": 34.654,
+  "t1": 35.342,
+  "f0": 1040,
+  "f1": 1060
+ },
+ {
+  "text": "Your footprints are gone.",
+  "t0": 35.99,
+  "t1": 37.282,
+  "f0": 1080,
+  "f1": 1118
+ },
+ {
+  "text": "The whole town just reset.",
+  "t0": 37.935,
+  "t1": 40.196,
+  "f0": 1138,
+  "f1": 1206
+ },
+ {
+  "text": "Then you read the timetable.",
+  "t0": 40.196,
+  "t1": 42.781,
+  "f0": 1206,
+  "f1": 1283
+ },
+ {
+  "text": "Only one stop.",
+  "t0": 43.446,
+  "t1": 44.712,
+  "f0": 1303,
+  "f1": 1341
+ },
+ {
+  "text": "The Edge.",
+  "t0": 45.567,
+  "t1": 46.524,
+  "f0": 1367,
+  "f1": 1396
+ }
+]
