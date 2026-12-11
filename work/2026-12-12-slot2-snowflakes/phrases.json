@@ -1,0 +1,128 @@
+[
+ {
+  "text": "Catch a snowflake.",
+  "t0": 0.0,
+  "t1": 0.998,
+  "f0": 0,
+  "f1": 30
+ },
+ {
+  "text": "No two are alike,",
+  "t0": 1.7,
+  "t1": 2.792,
+  "f0": 51,
+  "f1": 84
+ },
+ {
+  "text": "right?",
+  "t0": 2.792,
+  "t1": 3.01,
+  "f0": 84,
+  "f1": 90
+ },
+ {
+  "text": "Except in nineteen eighty-eight,",
+  "t0": 3.996,
+  "t1": 5.793,
+  "f0": 120,
+  "f1": 174
+ },
+ {
+  "text": "a scientist in a Wisconsin snowstorm found two that looked the same.",
+  "t0": 6.235,
+  "t1": 11.051,
+  "f0": 187,
+  "f1": 332
+ },
+ {
+  "text": "Guess before the end:",
+  "t0": 11.99,
+  "t1": 14.063,
+  "f0": 360,
+  "f1": 422
+ },
+ {
+  "text": "fancy stars or plain tubes?",
+  "t0": 14.063,
+  "t1": 16.964,
+  "f0": 422,
+  "f1": 509
+ },
+ {
+  "text": "The twins were hollow columns,",
+  "t0": 18.163,
+  "t1": 20.66,
+  "f0": 545,
+  "f1": 620
+ },
+ {
+  "text": "plain tubes of ice.",
+  "t0": 20.66,
+  "t1": 22.444,
+  "f0": 620,
+  "f1": 673
+ },
+ {
+  "text": "Every flake starts as a simple six-sided prism,",
+  "t0": 23.249,
+  "t1": 26.574,
+  "f0": 697,
+  "f1": 797
+ },
+ {
+  "text": "and simple ones can match.",
+  "t0": 26.574,
+  "t1": 28.365,
+  "f0": 797,
+  "f1": 851
+ },
+ {
+  "text": "Fancy ones grow arms as they tumble,",
+  "t0": 29.281,
+  "t1": 31.987,
+  "f0": 878,
+  "f1": 960
+ },
+ {
+  "text": "and every change in the air adds a new branch.",
+  "t0": 31.987,
+  "t1": 35.233,
+  "f0": 960,
+  "f1": 1057
+ },
+ {
+  "text": "So two fancy flakes being exactly alike?",
+  "t0": 35.966,
+  "t1": 38.834,
+  "f0": 1079,
+  "f1": 1165
+ },
+ {
+  "text": "Virtually zero.",
+  "t0": 39.611,
+  "t1": 41.192,
+  "f0": 1188,
+  "f1": 1236
+ },
+ {
+  "text": "The one on your sleeve is probably unique.",
+  "t0": 42.256,
+  "t1": 44.712,
+  "f0": 1268,
+  "f1": 1341
+ },
+ {
+  "text": "Unless it's boring.",
+  "t0": 45.512,
+  "t1": 46.623,
+  "f0": 1365,
+  "f1": 1399
+ },
+ {
+  "text": "Then it might have a twin.",
+  "t0": 47.112,
+  "t1": 48.927,
+  "f0": 1413,
+  "f1": 1468
+ }
+]
