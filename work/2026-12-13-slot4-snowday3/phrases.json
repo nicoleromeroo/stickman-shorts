@@ -1,0 +1,184 @@
+[
+ {
+  "text": "At the end of your street,",
+  "t0": 0.0,
+  "t1": 1.548,
+  "f0": 0,
+  "f1": 46
+ },
+ {
+  "text": "the snow just stops.",
+  "t0": 1.548,
+  "t1": 2.579,
+  "f0": 46,
+  "f1": 77
+ },
+ {
+  "text": "Against glass.",
+  "t0": 3.064,
+  "t1": 3.78,
+  "f0": 92,
+  "f1": 113
+ },
+ {
+  "text": "Last time,",
+  "t0": 4.81,
+  "t1": 5.508,
+  "f0": 144,
+  "f1": 165
+ },
+ {
+  "text": "Juno showed you the timetable.",
+  "t0": 5.508,
+  "t1": 9.0,
+  "f0": 165,
+  "f1": 270
+ },
+ {
+  "text": "One stop.",
+  "t0": 9.678,
+  "t1": 10.396,
+  "f0": 290,
+  "f1": 312
+ },
+ {
+  "text": "The Edge.",
+  "t0": 11.046,
+  "t1": 11.65,
+  "f0": 331,
+  "f1": 350
+ },
+ {
+  "text": "So you walk there together,",
+  "t0": 12.446,
+  "t1": 14.247,
+  "f0": 373,
+  "f1": 427
+ },
+ {
+  "text": "past six houses with the same light on.",
+  "t0": 14.247,
+  "t1": 16.563,
+  "f0": 427,
+  "f1": 497
+ },
+ {
+  "text": "Then your hand hits something cold and smooth.",
+  "t0": 17.383,
+  "t1": 20.007,
+  "f0": 521,
+  "f1": 600
+ },
+ {
+  "text": "A wall of glass,",
+  "t0": 20.571,
+  "t1": 21.594,
+  "f0": 617,
+  "f1": 648
+ },
+ {
+  "text": "curving up into the sky.",
+  "t0": 21.594,
+  "t1": 23.384,
+  "f0": 648,
+  "f1": 702
+ },
+ {
+  "text": "Behind it,",
+  "t0": 24.185,
+  "t1": 24.855,
+  "f0": 726,
+  "f1": 746
+ },
+ {
+  "text": "everything is huge and blurry.",
+  "t0": 24.855,
+  "t1": 26.864,
+  "f0": 746,
+  "f1": 806
+ },
+ {
+  "text": "A lamp.",
+  "t0": 27.688,
+  "t1": 28.073,
+  "f0": 831,
+  "f1": 842
+ },
+ {
+  "text": "A shelf.",
+  "t0": 28.911,
+  "t1": 29.553,
+  "f0": 867,
+  "f1": 887
+ },
+ {
+  "text": "Shiny paper.",
+  "t0": 30.55,
+  "t1": 31.587,
+  "f0": 916,
+  "f1": 948
+ },
+ {
+  "text": "What's out there?",
+  "t0": 32.707,
+  "t1": 33.419,
+  "f0": 981,
+  "f1": 1003
+ },
+ {
+  "text": "Comment your theory.",
+  "t0": 34.203,
+  "t1": 35.216,
+  "f0": 1026,
+  "f1": 1056
+ },
+ {
+  "text": "Juno touches the glass.",
+  "t0": 36.22,
+  "t1": 37.676,
+  "f0": 1087,
+  "f1": 1130
+ },
+ {
+  "text": "Two hundred and twelve Shakes,",
+  "t0": 38.119,
+  "t1": 40.037,
+  "f0": 1144,
+  "f1": 1201
+ },
+ {
+  "text": "and she never came this far.",
+  "t0": 40.037,
+  "t1": 41.955,
+  "f0": 1201,
+  "f1": 1259
+ },
+ {
+  "text": "Then letters appear in the frost,",
+  "t0": 42.755,
+  "t1": 44.488,
+  "f0": 1283,
+  "f1": 1335
+ },
+ {
+  "text": "written from the outside.",
+  "t0": 44.488,
+  "t1": 45.788,
+  "f0": 1335,
+  "f1": 1374
+ },
+ {
+  "text": "Backwards.",
+  "t0": 46.457,
+  "t1": 47.253,
+  "f0": 1394,
+  "f1": 1418
+ },
+ {
+  "text": "It's your name.",
+  "t0": 48.163,
+  "t1": 49.084,
+  "f0": 1445,
+  "f1": 1473
+ }
+]
