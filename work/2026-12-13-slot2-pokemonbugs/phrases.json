@@ -1,0 +1,121 @@
+[
+ {
+  "text": "You've caught a Pok\u00e9mon.",
+  "t0": 0.143,
+  "t1": 1.271,
+  "f0": 4,
+  "f1": 38
+ },
+ {
+  "text": "It started with a kid catching real bugs.",
+  "t0": 2.045,
+  "t1": 4.451,
+  "f0": 61,
+  "f1": 134
+ },
+ {
+  "text": "He lives in a Tokyo suburb,",
+  "t0": 5.077,
+  "t1": 7.066,
+  "f0": 152,
+  "f1": 212
+ },
+ {
+  "text": "with a net and jars of beetles.",
+  "t0": 7.066,
+  "t1": 8.834,
+  "f0": 212,
+  "f1": 265
+ },
+ {
+  "text": "The other kids call him Doctor Bug.",
+  "t0": 9.54,
+  "t1": 11.787,
+  "f0": 286,
+  "f1": 354
+ },
+ {
+  "text": "Then the bulldozers come,",
+  "t0": 12.592,
+  "t1": 14.153,
+  "f0": 378,
+  "f1": 425
+ },
+ {
+  "text": "and your fields get paved over.",
+  "t0": 14.153,
+  "t1": 16.233,
+  "f0": 425,
+  "f1": 487
+ },
+ {
+  "text": "The bugs are gone.",
+  "t0": 17.105,
+  "t1": 18.489,
+  "f0": 513,
+  "f1": 555
+ },
+ {
+  "text": "Years later,",
+  "t0": 19.524,
+  "t1": 20.238,
+  "f0": 586,
+  "f1": 607
+ },
+ {
+  "text": "he looks at the cable that links two Game Boys and pictures bugs crawling across it.",
+  "t0": 20.238,
+  "t1": 25.238,
+  "f0": 607,
+  "f1": 757
+ },
+ {
+  "text": "So he builds a world where kids can still catch things.",
+  "t0": 26.037,
+  "t1": 29.414,
+  "f0": 781,
+  "f1": 882
+ },
+ {
+  "text": "Guess how many years it took.",
+  "t0": 30.142,
+  "t1": 31.466,
+  "f0": 904,
+  "f1": 944
+ },
+ {
+  "text": "Comment a number.",
+  "t0": 32.176,
+  "t1": 33.16,
+  "f0": 965,
+  "f1": 995
+ },
+ {
+  "text": "Six.",
+  "t0": 34.194,
+  "t1": 34.886,
+  "f0": 1026,
+  "f1": 1047
+ },
+ {
+  "text": "It nearly bankrupted his company.",
+  "t0": 35.649,
+  "t1": 37.733,
+  "f0": 1069,
+  "f1": 1132
+ },
+ {
+  "text": "Now you catch them on the bus,",
+  "t0": 38.556,
+  "t1": 40.421,
+  "f0": 1157,
+  "f1": 1213
+ },
+ {
+  "text": "riding over the concrete that took his bugs away.",
+  "t0": 40.421,
+  "t1": 43.886,
+  "f0": 1213,
+  "f1": 1317
+ }
+]
