@@ -1,7 +1,6 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
-Re-verify facts before using an idea. Move used ideas to "## Done
-- 2026-12-15 slot2: T36 Santa's reindeer are probably girls (myth-flip)" with date + slot. Keep ≥10 unused ideas here.
+Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
 Order = most urgent first (scan of Fri 11 Dec 2026). From 11 Dec slot4 is the daily SERIES, so trend cards feed slot2 only (rotation what-if/pick-one → myth-flip → known-thing: 13 Dec known-thing, 14 Dec what-if/pick-one, 15 Dec myth-flip, 16 Dec known-thing…). Myth-flip card: T36 (reindeer). Check each card's "post between" window.
@@ -172,6 +171,7 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-15 slot2 | T36. Santa's Reindeer Are Boys? Probably Not. (myth-flip; scripted 13 Dec)
 - 2026-12-13 slot2 | T35. Pokémon Started Because a Kid Lost His Bug Fields (known-thing story; scripted 11 Dec)
 - 2026-12-12 slot2 | T26. Snowflakes: No Two Are Alike? Except Two Were. (myth-flip; scripted 10 Dec)
 - 2026-12-10 slot2 | T8. The Sci-Fi Epic That Started With Grass (Dune: Part Three 18 Dec)
