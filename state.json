@@ -1,5 +1,5 @@
 {
- "uploaded_count": 111,
+ "uploaded_count": 112,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -889,6 +889,14 @@
    "mode": "scheduled 2026-12-14T10:30:00Z",
    "publish_at": "2026-12-14T11:30:00+01:00",
    "uploaded_at": "2026-12-13T15:11:23+00:00"
+  },
+  {
+   "tag": "video-20261214-slot2",
+   "video_id": "zFHVfiUBtAg",
+   "title": "What If You Never Blinked Again? \ud83d\udc41\ufe0f #shorts",
+   "mode": "scheduled 2026-12-14T15:00:00Z",
+   "publish_at": "2026-12-14T16:00:00+01:00",
+   "uploaded_at": "2026-12-13T20:24:37+00:00"
   }
  ]
 }
