@@ -1,0 +1,142 @@
+[
+ {
+  "text": "Try not to blink.",
+  "t0": 0.0,
+  "t1": 1.0,
+  "f0": 0,
+  "f1": 30
+ },
+ {
+  "text": "Right now.",
+  "t0": 2.071,
+  "t1": 2.53,
+  "f0": 62,
+  "f1": 76
+ },
+ {
+  "text": "Go.",
+  "t0": 3.508,
+  "t1": 3.795,
+  "f0": 105,
+  "f1": 114
+ },
+ {
+  "text": "What if you never blinked again?",
+  "t0": 5.353,
+  "t1": 8.202,
+  "f0": 161,
+  "f1": 246
+ },
+ {
+  "text": "You'd win every staring contest,",
+  "t0": 8.327,
+  "t1": 10.393,
+  "f0": 250,
+  "f1": 312
+ },
+ {
+  "text": "but your eyes would dry out,",
+  "t0": 10.393,
+  "t1": 11.77,
+  "f0": 312,
+  "f1": 353
+ },
+ {
+  "text": "because every blink spreads fresh tears.",
+  "t0": 12.148,
+  "t1": 14.687,
+  "f0": 364,
+  "f1": 441
+ },
+ {
+  "text": "You blink about fifteen times a minute.",
+  "t0": 14.687,
+  "t1": 17.791,
+  "f0": 441,
+  "f1": 534
+ },
+ {
+  "text": "That's nine hundred times an hour.",
+  "t0": 18.236,
+  "t1": 20.225,
+  "f0": 547,
+  "f1": 607
+ },
+ {
+  "text": "Guess how much of your day your eyes are closed.",
+  "t0": 20.663,
+  "t1": 23.441,
+  "f0": 620,
+  "f1": 703
+ },
+ {
+  "text": "Comment a number.",
+  "t0": 23.544,
+  "t1": 25.276,
+  "f0": 706,
+  "f1": 758
+ },
+ {
+  "text": "Three to eight percent of the time you're awake.",
+  "t0": 26.123,
+  "t1": 29.241,
+  "f0": 784,
+  "f1": 877
+ },
+ {
+  "text": "So why doesn't the world keep going dark?",
+  "t0": 29.895,
+  "t1": 32.152,
+  "f0": 897,
+  "f1": 965
+ },
+ {
+  "text": "Because every time you blink,",
+  "t0": 32.786,
+  "t1": 34.774,
+  "f0": 984,
+  "f1": 1043
+ },
+ {
+  "text": "your brain switches off the parts that see,",
+  "t0": 34.774,
+  "t1": 37.01,
+  "f0": 1043,
+  "f1": 1110
+ },
+ {
+  "text": "and hides it from you.",
+  "t0": 37.01,
+  "t1": 38.502,
+  "f0": 1110,
+  "f1": 1155
+ },
+ {
+  "text": "But on a phone,",
+  "t0": 39.298,
+  "t1": 40.217,
+  "f0": 1179,
+  "f1": 1207
+ },
+ {
+  "text": "studies say you blink about half as often.",
+  "t0": 40.217,
+  "t1": 42.743,
+  "f0": 1207,
+  "f1": 1282
+ },
+ {
+  "text": "So you've blinked maybe five times during this video.",
+  "t0": 43.152,
+  "t1": 46.311,
+  "f0": 1295,
+  "f1": 1389
+ },
+ {
+  "text": "And your brain hid every single one.",
+  "t0": 46.438,
+  "t1": 49.398,
+  "f0": 1393,
+  "f1": 1482
+ }
+]
