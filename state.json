@@ -1,5 +1,5 @@
 {
- "uploaded_count": 113,
+ "uploaded_count": 114,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -905,6 +905,14 @@
    "mode": "scheduled 2026-12-15T10:30:00Z",
    "publish_at": "2026-12-15T11:30:00+01:00",
    "uploaded_at": "2026-12-14T15:25:35+00:00"
+  },
+  {
+   "tag": "video-20261215-slot2",
+   "video_id": "hseCXV_MMLM",
+   "title": "Santa's Reindeer Are Probably Girls \ud83e\udd8c #shorts",
+   "mode": "scheduled 2026-12-15T15:00:00Z",
+   "publish_at": "2026-12-15T16:00:00+01:00",
+   "uploaded_at": "2026-12-14T20:18:59+00:00"
   }
  ]
 }
