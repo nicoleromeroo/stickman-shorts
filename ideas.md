@@ -56,12 +56,6 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **Why it animates well:** You on the sofa with popcorn → a 1950s bathroom, a man brushing his teeth, his reflection slowly scowling (a generic grumpy face, never the green Grinch), a calendar on "DEC 26", a typewriter with crumpled endings piling up, then a car driving away with a plate reading GRINCH.
 - **True:** Seuss in Redbook (1957): "I was brushing my teeth on the morning of the 26th of last December when I noted a very Grinchish countenance in the mirror. It was Seuss!" (biography.com/authors-writers/dr-seuss-grinch-inspiration); Dartmouth Alumni Magazine dates it "December 26, 1956"; book published December 1957, first print run 50,000 (dartmouthalumnimagazine.com/articles/youre-green-one-mr-grinch). Vanity "license plates that spelled out the word GRINCH"; he got "hung up on how to get the Grinch out of the mess" — the ending was the hard part (biography.com). Age 53 = the Grinch's "53 years" only per Biography → say "the same age as the Grinch, the story goes" or leave it out. Trend: The Grinch (2018) No. 1 Netflix US film 7–11 Dec, No. 2 on 13 Dec (flixpatrol.com). Never draw the Grinch, Max or Whoville designs — generic grumpy man, words only. Christmas seasonal; not within 3 days of T17 (also Seuss). Post between 16–25 Dec.
 
-## T43. Fortnite Battle Royale Was Made in Two Months
-- **Hook:** "You've probably dropped into Fortnite hundreds of times — the mode you play was built in just two months."
-- **Twist:** It was meant to be a small extra inside a forty-dollar game, and they only decided to make it free in the last two weeks. The free bonus mode became the game, and the game you were supposed to buy is the one nobody remembers.
-- **Why it animates well:** You on the sofa with a controller → a game studio with a big calendar tearing off 8 weeks, a tiny "extra mode" box clipped onto a big "$40" box, a price tag ripped off two weeks before launch, a download counter exploding, the big box shrinking in a corner.
-- **True:** Epic's Ed Zobrist at GDC (PC Gamer, 22 Mar 2018): "Two months in development, launched in September 26"; it was "originally what we thought would be a PvP version inside our PvE game"; the free-to-play decision came "in the final two weeks of Battle Royale's development"; Save the World was in paid early access ($40) (pcgamer.com/fortnite-battle-royale-was-developed-in-just-two-months-and-wasnt-originally-going-to-be-free-to-play). Beebom: Save the World released 21 Jul 2017, Battle Royale 26 Sep 2017 (beebom.com/fortnite-save-the-world-two-months-epic-games). "Nobody remembers" = joke → soften to "far fewer people play". Trend: Fortnite Winterfest 2026, officially 17 Dec – 8 Jan (beebom.com/fortnite-winterfest-2026-start-date/). PEGI 12: no weapons, no fights, no V-Bucks/skins buying. Never draw Fortnite characters, the bus, llama, skins, logo or map. Post between 16–30 Dec.
-
 ## T28. Jingle Bells Was Played in Space First
 - **Hook:** "You've heard Jingle Bells a thousand times. But it was the first song ever played in space."
 - **Twist:** Before they played, the astronauts told Mission Control they'd spotted a strange object in polar orbit — heading north to south. Then a harmonica started. Ground control's answer: "You're too much."
@@ -207,6 +201,7 @@ Pairing limits: T6 and T20 not on the same day (both Game Awards); T16 and T7 no
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-16 slot2 | T43. Fortnite Battle Royale Was Made in Two Months (known-thing story; scripted 14 Dec)
 - 2026-12-15 slot2 | T36. Santa's Reindeer Are Boys? Probably Not. (myth-flip; scripted 13 Dec)
 - 2026-12-13 slot2 | T35. Pokémon Started Because a Kid Lost His Bug Fields (known-thing story; scripted 11 Dec)
 - 2026-12-12 slot2 | T26. Snowflakes: No Two Are Alike? Except Two Were. (myth-flip; scripted 10 Dec)
