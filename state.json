@@ -1,5 +1,5 @@
 {
- "uploaded_count": 115,
+ "uploaded_count": 116,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -921,6 +921,14 @@
    "mode": "scheduled 2026-12-16T10:30:00Z",
    "publish_at": "2026-12-16T11:30:00+01:00",
    "uploaded_at": "2026-12-15T15:16:21+00:00"
+  },
+  {
+   "tag": "video-20261216-slot2",
+   "video_id": "2xrFjPi1NC8",
+   "title": "Fortnite's Free Mode Was Made in Two Months \ud83c\udfae #shorts",
+   "mode": "scheduled 2026-12-16T15:00:00Z",
+   "publish_at": "2026-12-16T16:00:00+01:00",
+   "uploaded_at": "2026-12-15T20:15:17+00:00"
   }
  ]
 }
