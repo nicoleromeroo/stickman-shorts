@@ -102,7 +102,7 @@ drifting white fog, orange LED sign `#fb923c` on black ("NEXT STOP: ..." / "NO S
 - Part 2 · 2026-11-28 · Cold open: the bus stops at your old school, the doors open and a hand grabs your arm: "Don't get off." In the last row sits Zoe (purple jacket, green beanie), who gave the driver her ticket three days ago and now the bus never lets her off; the fog opens on your old school with the same red door, and as you step toward the doors Zoe pulls you back: get off at a memory and you stay there forever. Cliffhanger: the sign flickers to "NEXT: YOUR HOUSE" (comment prompt: would you get off at your house?).
 
 
-## Current series: SNOW DAY (6 parts, 11–16 Dec 2026, slot4 11:30) — music preset: `mystery` (all episodes, fixed for the series)
+## Finished series: SNOW DAY (6 parts, 11–16 Dec 2026, slot4 11:30) — music preset: `mystery` (all episodes, fixed for the series)
 **Premise:** Your phone says school is cancelled: snow day. But the snow is falling UP, your town is empty, every house
 has one light on in the same window, and your messages are "Delivered. Never read." Twice a day the whole sky shakes
 ("the Shake"). The truth, revealed slowly: your town is inside a snow globe on a shelf, and someone outside keeps
@@ -135,3 +135,29 @@ night-blue morning sky `#1e3a5f`, snowflakes drifting upward, soft fog at the ed
 - Part 3 · 2026-12-13 · Cold open: at the end of your street the snow just stops, against glass (recap: the timetable lists one stop, THE EDGE). You and Juno walk past the six houses with the same light on; your hand hits a cold, smooth wall of glass curving up into the sky, and behind it everything is huge and blurry: a lamp, a shelf, shiny red-and-gold paper. Juno touches the glass: 212 Shakes and she never came this far. Cliffhanger: letters appear in the frost, written from the outside, backwards: your name ("UOY") (comment prompt: what's out there? comment your theory). Video: built 12 Dec, queued as video-20261213-slot4, YouTube id qrgCcRFZpNo.
 - Part 4 · 2026-12-14 · Cold open: under the town square the snow is ticking (recap: your name backwards in the frost). Juno brushes the snow off a round brass hatch; you climb down a ladder into a warm dark chamber of brass gears bigger than houses, around a music-box drum with a giant wind-up key on top. Juno: "Every time it plays, someone forgets." The key turns by itself and a music-box tune fills the town. Cliffhanger: Juno looks at you and your red scarf: "Who are you?" (comment prompt: plays what? comment your guess). Video: built 13 Dec, queued as video-20261214-slot4.
 - Part 5 · 2026-12-15 · Cold open: the sky goes dark and crinkles like paper (recap: the music played and Juno forgot you). Juno backs away in the snow; you hum the music-box tune back to her, her eyes go wide, she sees your red scarf and remembers. The ground tilts and the whole snow globe lifts off the shelf into the air; shiny red-and-gold paper folds over the glass and everything goes quiet. Cliffhanger: a giant gift tag slides past the glass, "TO: YOU", and under it four words: "DON'T SHAKE IT TOO HARD" (comment prompt: would you remember the tune? yes or no). Video: built 14 Dec, queued as video-20261215-slot4.
+
+
+## Current series: NPC (6 parts, 17–22 Dec 2026, slot4 11:30) — music preset: `chip` (all episodes, fixed for the series)
+**Premise:** You wake up inside a video game, but you're not the hero. You're Villager 7: a background character who can say
+only ONE sentence, "Nice weather today.", and whose feet walk the same circle around the well. Real players press skip.
+Funny first, then eerie. PG, no fighting, no gore; the threat is being skipped, and later the Update. The game is invented:
+never draw or name a real one.
+
+**Characters (keep these looks in every episode):**
+- **You / Villager 7** — teen card, blue hoodie `#3b82f6`, dark pants `#334155`, brown hair, light sneakers; white floating name tag "VILLAGER 7".
+- **Pip** (whispers at the end of Part 1, seen from Part 2) — the baker. Teen card, orange apron/jacket `#f97316`, white baker's cap,
+  black bun hair, name tag "BAKER". Awake for 412 days. Dry humour. Can speak freely only when no player is near.
+- **The Player** — teen card, red jacket `#dc2626` with gold buttons, blond hair, big gold arrow `#facc15` floating above the head. Not mean, just in a hurry.
+
+**Look:** bright toy-like village on a floating square island: green grass tiles, sand path ring around a stone well, 5 cottages
+with coloured roofs, round trees, box clouds. Dialogue = cream panel with dark border, black text, small yellow "SKIP" button.
+
+**Arc:**
+1. You can only say "Nice weather today."; name tag; your feet circle the well; a player skips you. Cliff: a whisper behind you: "You're awake too?"
+2. Pip, 412 days awake, explains: never stop walking while a player looks. You step off the path: the world behind the houses isn't finished, just grey grid. Cliff: a notice on the board: "UPDATE IN 3 DAYS. OLD VILLAGERS WILL BE REMOVED."
+3. You can't change your sentence, but you can choose WHEN to say it. In pouring rain you say "Nice weather today." The player stops. Cliff: he doesn't press skip, he types: "Are you real?"
+4. He tests you; you answer by walking the circle backwards. Cliff: his name tag finally loads, and it's YOUR username.
+5. Someone is playing as you, in your room, with your face: it took your place the night you skipped every line in this village. Update timer: ten minutes; Pip starts to turn grey. Cliff: the only way out is for a player to listen to a whole dialogue to the end.
+6. Finale: the player listens, box after box, without skipping; your sentence finally changes: "Thank you for listening." You wake up at your desk, game on the screen; at the well stands Villager 7's empty spot, and Pip looks straight out: "Nice weather today." You don't press skip.
+
+## Episodes (NPC)
