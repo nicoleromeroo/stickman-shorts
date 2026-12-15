@@ -134,6 +134,9 @@ const LIGHTS = {
   space: { noCloud: true, az: 180, el: 8, sun: "#fff4dc", sunI: 2.4, sky: "#3a4a7a", ground: "#101020", hemiI: 0.35, amb: 0.14, top: "#020208", hor: "#05061a", fog: [3000, 6000], card: "#ffffff", sat: 1.1, gain: 1.0, lift: [0.0, 0.0, 0.01], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
   spacedark: { noCloud: true, az: 180, el: 8, sun: "#8090c0", sunI: 0.25, sky: "#6070a0", ground: "#101020", hemiI: 0.7, amb: 0.4, top: "#020208", hor: "#05061a", fog: [3000, 6000], card: "#c0c8ff", sat: 0.95, gain: 1.0, lift: [0.0, 0.0, 0.015], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
   deep: { noCloud: true, az: 0, el: 80, sun: "#6ab0ff", sunI: 0.7, sky: "#2a6aa8", ground: "#0a1a2a", hemiI: 0.8, amb: 0.35, top: "#021028", hor: "#06264a", fog: [6, 60], card: "#c0d4ff", sat: 1.0, gain: 1.0, lift: [0.0, 0.01, 0.03], sunK: 0, cloud: { lit: "#06264a", mid: "#05223f", shade: "#041c36" } },
+  // gamer = evening room lit by a TV (violet); dusty = forgotten corner, dim and warm
+  gamer: { noCloud: true, az: 25, el: 34, sun: "#d8d0ff", sunI: 1.45, sky: "#8f86e8", ground: "#6a3f7a", hemiI: 0.85, amb: 0.36, top: "#2a1f4a", hor: "#3a2a66", fog: [400, 3000], card: "#f2ecff", sat: 1.12, gain: 1.0, lift: [0.015, 0.005, 0.04], sunK: 0, cloud: P.CLOUD },
+  dusty: { noCloud: true, az: -50, el: 38, sun: "#ffd8a0", sunI: 1.1, sky: "#8a86b0", ground: "#4a3a4a", hemiI: 0.6, amb: 0.3, top: "#2a2440", hor: "#3a3050", fog: [400, 3000], card: "#f0dcc8", sat: 0.95, gain: 0.95, lift: [0.015, 0.01, 0.03], sunK: 0, cloud: P.CLOUD },
   interior: { az: -100, el: 30, sun: "#fff0d0", sunI: 1.6, sky: "#ffe6c0", ground: "#a05a40", hemiI: 0.75, amb: 0.45, top: "#fff2cf", hor: "#fff2cf", fog: [400, 3000], card: "#fff4e4", sat: 1.06, gain: 1.0, lift: [0.02, 0.015, 0.01], sunK: 0, cloud: P.CLOUD },
 };
 let curLight = null;
