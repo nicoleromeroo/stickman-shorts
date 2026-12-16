@@ -1,5 +1,5 @@
 {
- "uploaded_count": 116,
+ "uploaded_count": 117,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -929,6 +929,14 @@
    "mode": "scheduled 2026-12-16T15:00:00Z",
    "publish_at": "2026-12-16T16:00:00+01:00",
    "uploaded_at": "2026-12-15T20:15:17+00:00"
+  },
+  {
+   "tag": "video-20261217-slot4",
+   "video_id": "7-RfNm780V8",
+   "title": "NPC (Part 1) \ud83c\udfae #shorts",
+   "mode": "scheduled 2026-12-17T10:30:00Z",
+   "publish_at": "2026-12-17T11:30:00+01:00",
+   "uploaded_at": "2026-12-16T15:19:09+00:00"
   }
  ]
 }
