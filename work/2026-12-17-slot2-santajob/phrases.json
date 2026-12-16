@@ -1,0 +1,149 @@
+[
+ {
+  "text": "It's Christmas Eve,",
+  "t0": 0.0,
+  "t1": 1.019,
+  "f0": 0,
+  "f1": 31
+ },
+ {
+  "text": "and you just got Santa's job.",
+  "t0": 1.5,
+  "t1": 3.605,
+  "f0": 45,
+  "f1": 108
+ },
+ {
+  "text": "Two hundred million homes.",
+  "t0": 4.409,
+  "t1": 6.571,
+  "f0": 132,
+  "f1": 197
+ },
+ {
+  "text": "One night.",
+  "t0": 7.109,
+  "t1": 7.914,
+  "f0": 213,
+  "f1": 237
+ },
+ {
+  "text": "Luckily,",
+  "t0": 8.816,
+  "t1": 9.598,
+  "f0": 264,
+  "f1": 288
+ },
+ {
+  "text": "the Earth turns,",
+  "t0": 9.598,
+  "t1": 10.38,
+  "f0": 288,
+  "f1": 311
+ },
+ {
+  "text": "so the night moves around the world,",
+  "t0": 10.38,
+  "t1": 12.726,
+  "f0": 311,
+  "f1": 382
+ },
+ {
+  "text": "and you get thirty-four hours.",
+  "t0": 13.09,
+  "t1": 15.145,
+  "f0": 393,
+  "f1": 454
+ },
+ {
+  "text": "Guess how fast you have to fly.",
+  "t0": 15.9,
+  "t1": 17.587,
+  "f0": 477,
+  "f1": 528
+ },
+ {
+  "text": "Comment a number.",
+  "t0": 18.403,
+  "t1": 19.289,
+  "f0": 552,
+  "f1": 579
+ },
+ {
+  "text": "A passenger plane?",
+  "t0": 20.102,
+  "t1": 21.168,
+  "f0": 603,
+  "f1": 635
+ },
+ {
+  "text": "Not even close.",
+  "t0": 21.748,
+  "t1": 23.154,
+  "f0": 652,
+  "f1": 695
+ },
+ {
+  "text": "One physicist did the maths.",
+  "t0": 23.795,
+  "t1": 25.39,
+  "f0": 714,
+  "f1": 762
+ },
+ {
+  "text": "Four point seven million kilometres an hour.",
+  "t0": 25.938,
+  "t1": 29.354,
+  "f0": 778,
+  "f1": 881
+ },
+ {
+  "text": "That's five thousand times faster than the plane.",
+  "t0": 29.92,
+  "t1": 33.196,
+  "f0": 898,
+  "f1": 996
+ },
+ {
+  "text": "And at that speed,",
+  "t0": 33.687,
+  "t1": 34.797,
+  "f0": 1011,
+  "f1": 1044
+ },
+ {
+  "text": "the air alone would vaporise you.",
+  "t0": 34.797,
+  "t1": 37.293,
+  "f0": 1044,
+  "f1": 1119
+ },
+ {
+  "text": "So you'd need a magic sleigh.",
+  "t0": 38.199,
+  "t1": 40.433,
+  "f0": 1146,
+  "f1": 1213
+ },
+ {
+  "text": "And you'd visit over a hundred homes in a single blink.",
+  "t0": 40.803,
+  "t1": 44.072,
+  "f0": 1224,
+  "f1": 1322
+ },
+ {
+  "text": "So if you've never seen Santa,",
+  "t0": 44.18,
+  "t1": 46.712,
+  "f0": 1325,
+  "f1": 1401
+ },
+ {
+  "text": "you probably just blinked.",
+  "t0": 46.712,
+  "t1": 48.927,
+  "f0": 1401,
+  "f1": 1468
+ }
+]

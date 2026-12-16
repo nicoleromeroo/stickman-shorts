@@ -10,3 +10,8 @@
 9 sparkling magic sleigh (wooden, generic, no reindeer branding)
 10 rooftops strobe past, counter 163 in one blink
 11 you at home by the window, blink → a present is there; end card FOLLOW FOR DAILY LORE
+
+## Build (16 Dec 20:40 run)
+World: merged snowy town that repeats every 96 m (scrolls under the flying sleigh), hero flat roof, 3D sleigh (hot / charred / magic bubble states), plain passenger plane, speed streaks, half-lit Earth (new light preset `spaceside`), blackboard room, living room. Blink = HUD `draw` hook (two eyelids).
+Shots: A 0 roof, hat f78 + sack f99 · B 125 crane over the town, counter · C 208 one night · D 259 Earth turns · E 388 clock 10 → 34 h · F 471 guess · G 598 plane · H 708 blackboard · I 771 dial breaks, 4,700,000 · J 892 plane left behind f907 · K 1005 hot air, poof f1086 (only the hat stays, PG) · L 1137 magic sleigh f1185 · M 1218 over the roofs, blink · N 1322 living room, blink f1448 = present, end card f1423.
+Music: upbeat seed 1218 (festive blocked by music_check), stops at f1401.
