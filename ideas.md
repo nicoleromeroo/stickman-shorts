@@ -1,7 +1,6 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
-- 2026-12-18 slot2: T45 Cinemas Hated Popcorn (myth-flip, scripted 16 Dec)
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
 Order = most urgent first (scan of Wed 16 Dec 2026). slot4 is the daily SERIES (NPC, 17–22 Dec), so trend cards feed slot2 only. 17 Dec is scripted.
@@ -221,6 +220,7 @@ Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T3
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-18 slot2 | T45. Cinemas Hated Popcorn (myth-flip; scripted 16 Dec)
 - 2026-12-16 slot2 | T43. Fortnite Battle Royale Was Made in Two Months (known-thing story; scripted 14 Dec)
 - 2026-12-15 slot2 | T36. Santa's Reindeer Are Boys? Probably Not. (myth-flip; scripted 13 Dec)
 - 2026-12-13 slot2 | T35. Pokémon Started Because a Kid Lost His Bug Fields (known-thing story; scripted 11 Dec)

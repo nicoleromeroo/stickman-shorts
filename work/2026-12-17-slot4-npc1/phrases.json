@@ -1,0 +1,163 @@
+[
+ {
+  "text": "You try to scream.",
+  "t0": 0.0,
+  "t1": 1.134,
+  "f0": 0,
+  "f1": 34
+ },
+ {
+  "text": "But only one sentence comes out.",
+  "t0": 1.847,
+  "t1": 3.68,
+  "f0": 55,
+  "f1": 110
+ },
+ {
+  "text": "Nice weather today.",
+  "t0": 4.478,
+  "t1": 5.699,
+  "f0": 134,
+  "f1": 171
+ },
+ {
+  "text": "You try again.",
+  "t0": 6.508,
+  "t1": 7.336,
+  "f0": 195,
+  "f1": 220
+ },
+ {
+  "text": "Nice weather today.",
+  "t0": 8.212,
+  "t1": 9.352,
+  "f0": 246,
+  "f1": 281
+ },
+ {
+  "text": "A name tag floats above your head.",
+  "t0": 10.466,
+  "t1": 12.29,
+  "f0": 314,
+  "f1": 369
+ },
+ {
+  "text": "Villager Seven.",
+  "t0": 13.042,
+  "t1": 14.236,
+  "f0": 391,
+  "f1": 427
+ },
+ {
+  "text": "Your feet start walking on their own.",
+  "t0": 15.148,
+  "t1": 16.958,
+  "f0": 454,
+  "f1": 509
+ },
+ {
+  "text": "Around the well.",
+  "t0": 17.679,
+  "t1": 18.772,
+  "f0": 530,
+  "f1": 563
+ },
+ {
+  "text": "Around the well.",
+  "t0": 19.386,
+  "t1": 20.874,
+  "f0": 582,
+  "f1": 626
+ },
+ {
+  "text": "You're not playing the game.",
+  "t0": 21.838,
+  "t1": 23.181,
+  "f0": 655,
+  "f1": 695
+ },
+ {
+  "text": "You're in it.",
+  "t0": 23.993,
+  "t1": 24.65,
+  "f0": 720,
+  "f1": 740
+ },
+ {
+  "text": "Then a real player runs up.",
+  "t0": 25.573,
+  "t1": 27.271,
+  "f0": 767,
+  "f1": 818
+ },
+ {
+  "text": "You want to beg for help.",
+  "t0": 27.832,
+  "t1": 29.171,
+  "f0": 835,
+  "f1": 875
+ },
+ {
+  "text": "Nice weather today.",
+  "t0": 29.822,
+  "t1": 30.869,
+  "f0": 895,
+  "f1": 926
+ },
+ {
+  "text": "He presses skip.",
+  "t0": 31.577,
+  "t1": 33.191,
+  "f0": 947,
+  "f1": 996
+ },
+ {
+  "text": "What would your one sentence be?",
+  "t0": 34.135,
+  "t1": 35.723,
+  "f0": 1024,
+  "f1": 1072
+ },
+ {
+  "text": "Comment it.",
+  "t0": 36.503,
+  "t1": 37.076,
+  "f0": 1095,
+  "f1": 1112
+ },
+ {
+  "text": "He leaves.",
+  "t0": 37.974,
+  "t1": 38.661,
+  "f0": 1139,
+  "f1": 1160
+ },
+ {
+  "text": "The village goes quiet.",
+  "t0": 39.482,
+  "t1": 40.953,
+  "f0": 1184,
+  "f1": 1229
+ },
+ {
+  "text": "And behind you,",
+  "t0": 41.706,
+  "t1": 42.611,
+  "f0": 1251,
+  "f1": 1278
+ },
+ {
+  "text": "someone whispers.",
+  "t0": 43.053,
+  "t1": 44.29,
+  "f0": 1292,
+  "f1": 1329
+ },
+ {
+  "text": "You're awake too?",
+  "t0": 45.446,
+  "t1": 46.759,
+  "f0": 1363,
+  "f1": 1403
+ }
+]

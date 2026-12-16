@@ -137,6 +137,8 @@ const LIGHTS = {
   // gamer = evening room lit by a TV (violet); dusty = forgotten corner, dim and warm
   gamer: { noCloud: true, az: 25, el: 34, sun: "#d8d0ff", sunI: 1.45, sky: "#8f86e8", ground: "#6a3f7a", hemiI: 0.85, amb: 0.36, top: "#2a1f4a", hor: "#3a2a66", fog: [400, 3000], card: "#f2ecff", sat: 1.12, gain: 1.0, lift: [0.015, 0.005, 0.04], sunK: 0, cloud: P.CLOUD },
   dusty: { noCloud: true, az: -50, el: 38, sun: "#ffd8a0", sunI: 1.1, sky: "#8a86b0", ground: "#4a3a4a", hemiI: 0.6, amb: 0.3, top: "#2a2440", hor: "#3a3050", fog: [400, 3000], card: "#f0dcc8", sat: 0.95, gain: 0.95, lift: [0.015, 0.01, 0.03], sunK: 0, cloud: P.CLOUD },
+  // npcdusk = the game village after the player has left (NPC series)
+  npcdusk: { az: -55, el: 22, sun: "#ff9a6a", sunI: 1.5, sky: "#7a6ac8", ground: "#4a3a6a", hemiI: 0.8, amb: 0.3, top: "#2a2464", hor: "#d8788a", fog: [50, 700], card: "#e4c4dc", sat: 1.05, gain: 1.0, lift: [0.01, 0.0, 0.04], sunK: 0, cloud: { lit: "#f0a0a0", mid: "#a8709c", shade: "#6a4c8a" } },
   interior: { az: -100, el: 30, sun: "#fff0d0", sunI: 1.6, sky: "#ffe6c0", ground: "#a05a40", hemiI: 0.75, amb: 0.45, top: "#fff2cf", hor: "#fff2cf", fog: [400, 3000], card: "#fff4e4", sat: 1.06, gain: 1.0, lift: [0.02, 0.015, 0.01], sunK: 0, cloud: P.CLOUD },
 };
 let curLight = null;
@@ -311,6 +313,7 @@ const drawHud = (items) => {
   og.clearRect(0, 0, W, H); og.drawImage(canvas, 0, 0);
   for (const it of items) {
     const a = it.alpha ?? 1; if (a <= 0) continue;
+    if (it.draw) { og.save(); og.globalAlpha = a; og.scale(SC, SC); it.draw(og, HUD_FONT); og.restore(); continue; } // custom 2D overlay (1080x1920 units)
     const s = (it.size ?? 96) * SC * (it.scale ?? 1), x = (it.x ?? 540) * SC, y = (it.y ?? 260) * SC;
     og.save(); og.globalAlpha = a; og.translate(x, y); og.rotate(it.rot ?? 0);
     og.font = `${s}px ${HUD_FONT}`; og.textAlign = it.align ?? "center"; og.textBaseline = "middle";
