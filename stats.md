@@ -1,8 +1,8 @@
-# Channel stats — 2026-12-16 01:20 UTC
+# Channel stats — 2026-12-16 16:04 UTC
 Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every run: see CLAUDE.md "GROWTH PLAN".
 
-**Subscribers: 81** · total views: 77,188 · videos: 123
-Next goal: 100 subscribers (19 to go)
+**Subscribers: 82** · total views: 78,518 · videos: 125
+Next goal: 100 subscribers (18 to go)
 
 ## Per video, 2026-11-18 to 2026-12-16 (sorted by subscribers gained, then views)
 
