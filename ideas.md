@@ -1,6 +1,7 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
+- 2026-12-18 slot2: T45 Cinemas Hated Popcorn (myth-flip, scripted 16 Dec)
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
 Order = most urgent first (scan of Wed 16 Dec 2026). slot4 is the daily SERIES (NPC, 17–22 Dec), so trend cards feed slot2 only. 17 Dec is scripted.
@@ -8,12 +9,6 @@ Order = most urgent first (scan of Wed 16 Dec 2026). slot4 is the daily SERIES (
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T31, T37, T40, T48, T49, T50); T40 and T17 (both Dr. Seuss) at least 3 days apart; T47 and T41 may run on neighbouring days (solstice) but not the same day; T32, T51, T52 (New Year) on different days; gaming T39 not two days in a row with another gaming video; T34 only until 20 Dec.
-
-## T45. Cinemas Hated Popcorn (MYTH-FLIP)
-- **Hook:** "You can't picture a movie without popcorn. They've always gone together. Except, cinemas used to ban it."
-- **Twist:** Fancy cinemas were scared for their carpets. Then hard times came, and one chain kept popcorn out of its five best cinemas. Those were the five that lost money. So on Dunesday, the snack in your lap is the thing that saved the seat you're in.
-- **Why it animates well:** You in the queue for the biggest film weekend of the year, hugging a huge bucket → an usher in a 1920s palace blocks you, a sign at the coat check, your bucket hung on a hanger between fur coats → a street seller's cart popping outside → an accountant with five sad buildings and lots of glowing popcorn ones → popcorn flooding the foyer.
-- **True:** Smithsonian Magazine (3 Oct 2013): theatres "had beautiful carpets and rugs and didn't want popcorn being ground into it"; also the "distracting noise"; "early movie theaters literally had signs hung outside their coatrooms, requesting that patrons check their popcorn with their coats"; popcorn cost "5 to 10 cents a bag" in the Depression; a Dallas chain put machines in 80 theatres but not its five best, and "the five theaters without popcorn watched their profits go into the red" (smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/). CAREFUL: Snopes rates "banned because of the noise" a Mixture: noise was only one reason (uk.news.yahoo.com/fact-check-claim-popcorn-once-180000879.html) → lead with carpets; say "many cinemas", not "all". Trend: Avengers: Doomsday + Dune: Part Three open Fri 18 Dec; an analyst: "This will be probably the biggest weekend for popcorn in history" (OPB/AP, 15 Dec 2026). Name the films in words only; plain popcorn bucket, no film-themed one. Comment question: "Sweet or salty?" Post between 18–27 Dec (best 18 Dec, the myth-flip day and opening day).
 
 ## T46. The Internet Crashed on Its First Word
 - **Hook:** "The internet was supposed to shut down this week. A post with over twenty million views said so. But it already crashed once: on its very first word."
