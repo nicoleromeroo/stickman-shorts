@@ -1,5 +1,5 @@
 {
- "uploaded_count": 119,
+ "uploaded_count": 120,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -953,6 +953,14 @@
    "mode": "scheduled 2026-12-18T10:30:00Z",
    "publish_at": "2026-12-18T11:30:00+01:00",
    "uploaded_at": "2026-12-17T15:19:28+00:00"
+  },
+  {
+   "tag": "video-20261218-slot2",
+   "video_id": "Mw-vlFKsvHs",
+   "title": "Popcorn Was Banned From Cinemas? \ud83c\udf7f #shorts",
+   "mode": "scheduled 2026-12-18T15:00:00Z",
+   "publish_at": "2026-12-18T16:00:00+01:00",
+   "uploaded_at": "2026-12-17T20:19:35+00:00"
   }
  ]
 }
