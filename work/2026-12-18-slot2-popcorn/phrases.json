@@ -1,0 +1,177 @@
+[
+ {
+  "text": "You can't watch a movie without popcorn.",
+  "t0": 0.0,
+  "t1": 2.058,
+  "f0": 0,
+  "f1": 62
+ },
+ {
+  "text": "Except,",
+  "t0": 2.159,
+  "t1": 2.864,
+  "f0": 65,
+  "f1": 86
+ },
+ {
+  "text": "cinemas used to ban it.",
+  "t0": 2.864,
+  "t1": 5.687,
+  "f0": 86,
+  "f1": 171
+ },
+ {
+  "text": "It's a hundred years ago,",
+  "t0": 6.305,
+  "t1": 8.01,
+  "f0": 189,
+  "f1": 240
+ },
+ {
+  "text": "and your cinema looks like a palace.",
+  "t0": 8.01,
+  "t1": 10.447,
+  "f0": 240,
+  "f1": 313
+ },
+ {
+  "text": "You walk in with a warm bag of popcorn.",
+  "t0": 11.1,
+  "t1": 13.835,
+  "f0": 333,
+  "f1": 415
+ },
+ {
+  "text": "Stop,",
+  "t0": 14.225,
+  "t1": 14.474,
+  "f0": 427,
+  "f1": 434
+ },
+ {
+  "text": "says the man at the door.",
+  "t0": 14.474,
+  "t1": 15.967,
+  "f0": 434,
+  "f1": 479
+ },
+ {
+  "text": "Not on our carpets.",
+  "t0": 16.324,
+  "t1": 17.511,
+  "f0": 490,
+  "f1": 525
+ },
+ {
+  "text": "Some cinemas even had a sign.",
+  "t0": 17.916,
+  "t1": 19.715,
+  "f0": 537,
+  "f1": 591
+ },
+ {
+  "text": "Leave your popcorn with your coat.",
+  "t0": 20.083,
+  "t1": 22.038,
+  "f0": 602,
+  "f1": 661
+ },
+ {
+  "text": "Sweet or salty?",
+  "t0": 22.499,
+  "t1": 23.921,
+  "f0": 675,
+  "f1": 718
+ },
+ {
+  "text": "Comment one word.",
+  "t0": 24.339,
+  "t1": 25.424,
+  "f0": 730,
+  "f1": 763
+ },
+ {
+  "text": "Then hard times hit,",
+  "t0": 26.315,
+  "t1": 27.883,
+  "f0": 789,
+  "f1": 836
+ },
+ {
+  "text": "and everyone is broke.",
+  "t0": 27.883,
+  "t1": 29.764,
+  "f0": 836,
+  "f1": 893
+ },
+ {
+  "text": "But popcorn is five cents a bag.",
+  "t0": 30.283,
+  "t1": 32.576,
+  "f0": 908,
+  "f1": 977
+ },
+ {
+  "text": "So one cinema chain puts popcorn machines in eighty theatres.",
+  "t0": 32.983,
+  "t1": 37.389,
+  "f0": 989,
+  "f1": 1122
+ },
+ {
+  "text": "Just not in its five best ones.",
+  "t0": 37.672,
+  "t1": 40.086,
+  "f0": 1130,
+  "f1": 1203
+ },
+ {
+  "text": "Too classy.",
+  "t0": 40.442,
+  "t1": 41.242,
+  "f0": 1213,
+  "f1": 1237
+ },
+ {
+  "text": "Two years later,",
+  "t0": 41.769,
+  "t1": 42.794,
+  "f0": 1253,
+  "f1": 1284
+ },
+ {
+  "text": "the popcorn cinemas are getting rich.",
+  "t0": 42.794,
+  "t1": 45.354,
+  "f0": 1284,
+  "f1": 1361
+ },
+ {
+  "text": "And the five classy ones?",
+  "t0": 45.724,
+  "t1": 47.186,
+  "f0": 1372,
+  "f1": 1416
+ },
+ {
+  "text": "Losing money.",
+  "t0": 47.605,
+  "t1": 48.567,
+  "f0": 1428,
+  "f1": 1457
+ },
+ {
+  "text": "So hug your bucket this weekend.",
+  "t0": 49.022,
+  "t1": 51.109,
+  "f0": 1471,
+  "f1": 1533
+ },
+ {
+  "text": "It helped save your seat.",
+  "t0": 51.484,
+  "t1": 53.002,
+  "f0": 1545,
+  "f1": 1590
+ }
+]

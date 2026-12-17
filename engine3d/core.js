@@ -143,6 +143,11 @@ const LIGHTS = {
   npcdusk: { az: -55, el: 22, sun: "#ff9a6a", sunI: 1.5, sky: "#7a6ac8", ground: "#4a3a6a", hemiI: 0.8, amb: 0.3, top: "#2a2464", hor: "#d8788a", fog: [50, 700], card: "#e4c4dc", sat: 1.05, gain: 1.0, lift: [0.01, 0.0, 0.04], sunK: 0, cloud: { lit: "#f0a0a0", mid: "#a8709c", shade: "#6a4c8a" } },
   // gridvoid = unfinished grey grid world (NPC series)
   gridvoid: { noCloud: true, az: 150, el: 48, sun: "#ffffff", sunI: 1.3, sky: "#e8ecf6", ground: "#9aa0b0", hemiI: 0.95, amb: 0.4, top: "#c6cad4", hor: "#c6cad4", fog: [30, 260], card: "#f4f5fa", sat: 1.0, gain: 1.0, lift: [0.005, 0.005, 0.015], sunK: 0, cloud: P.CLOUD },
+  // movie = cinema hall lit by the screen (violet shadows, bright faces); palace = golden picture-palace lobby; hardtimes = grey, washed-out street
+  movie: { noCloud: true, az: 12, el: 34, sun: "#fff0e0", sunI: 1.55, sky: "#a89af0", ground: "#5a3a7a", hemiI: 0.8, amb: 0.34, top: "#2a1f4a", hor: "#3a2a66", fog: [400, 3000], card: "#fff6f0", sat: 1.12, gain: 1.0, lift: [0.015, 0.005, 0.035], sunK: 0, cloud: P.CLOUD },
+  palace: { noCloud: true, az: 28, el: 42, sun: "#ffe6b4", sunI: 1.7, sky: "#ffe2b0", ground: "#b0583c", hemiI: 0.75, amb: 0.36, top: "#f6dca0", hor: "#f6dca0", fog: [400, 3000], card: "#fff2dc", sat: 1.08, gain: 1.0, lift: [0.02, 0.01, 0.005], sunK: 0, cloud: P.CLOUD },
+  palacedull: { noCloud: true, az: 28, el: 42, sun: "#f0e4d4", sunI: 1.25, sky: "#d8d4e0", ground: "#8a7470", hemiI: 1.3, amb: 0.7, top: "#c8c0b4", hor: "#c8c0b4", fog: [400, 3000], card: "#f0e8e4", sat: 0.5, gain: 0.95, lift: [0.01, 0.01, 0.02], sunK: 0, cloud: P.CLOUD },
+  hardtimes: { az: 50, el: 44, sun: "#dfe4ec", sunI: 1.2, sky: "#b8c2d4", ground: "#7a7674", hemiI: 0.95, amb: 0.36, top: "#7c8798", hor: "#b4bac4", fog: [18, 120], card: "#e4e6ec", sat: 0.5, gain: 0.97, lift: [0.012, 0.014, 0.024], sunK: 0, cloud: { lit: "#c4c9d2", mid: "#a2a9b6", shade: "#848c9c" } },
   interior: { az: -100, el: 30, sun: "#fff0d0", sunI: 1.6, sky: "#ffe6c0", ground: "#a05a40", hemiI: 0.75, amb: 0.45, top: "#fff2cf", hor: "#fff2cf", fog: [400, 3000], card: "#fff4e4", sat: 1.06, gain: 1.0, lift: [0.02, 0.015, 0.01], sunK: 0, cloud: P.CLOUD },
 };
 let curLight = null;
