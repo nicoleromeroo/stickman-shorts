@@ -9,12 +9,6 @@ Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The tr
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T31, T37, T40, T48, T49, T50); T40 and T17 (both Dr. Seuss) at least 3 days apart; T47 and T41 may run on neighbouring days (solstice) but not the same day; T32, T51, T52 (New Year) on different days; gaming T39 not two days in a row with another gaming video; T34 only until 20 Dec.
 
-## T46. The Internet Crashed on Its First Word
-- **Hook:** "The internet was supposed to shut down this week. A post with over twenty million views said so. But it already crashed once: on its very first word."
-- **Twist:** They were trying to type "login". Two letters got through before the crash, so the first thing the internet ever said was "lo". An hour later they got it working again. And you panic when the wifi takes ten seconds.
-- **Why it animates well:** You staring at a frozen phone with a 42-hour countdown → 1969, late at night, you're a 21-year-old programmer with a telephone headset in a room of cupboard-sized computers, one glowing L flying down a wire across California, one glowing O, then the whole machine at the other end coughing smoke → a clock spinning one hour → your phone reconnecting.
-- **True:** 29 Oct 1969, 22:30, UCLA to Stanford Research Institute (UCLA "IMP log": "They succeeded in transmitting the 'l' and the 'o' and then the system crashed!"; full login "about an hour later", lk.cs.ucla.edu/internet_first_words.html); typed by Charley Kline, "I was 21", on the phone with Stanford: "I typed the O, and he got the O"; then the G crashed it (npr.org/2009/10/29/114280698). This was ARPANET → say "the network that became the internet". Use roles, not names (some are still alive). Trend: the X post "In 42 hours, the Internet will shut down" (13 Dec; 22M views per LADbible, 15 Dec); the deadline passed on 15 Dec and the internet kept working (nacionale.com); Facebook, Instagram and WhatsApp did have an outage 13–14 Dec, which Meta called a technical issue, not an attack. Say clearly that the post was NOT true; don't name the account (meme/crypto account), don't draw any film robot or app logo. Post between 19–23 Dec (fast trend, best 19 Dec).
-
 ## T47. What If YOUR Night Lasted 65 Days? (WHAT-IF)
 - **Hook:** "Monday is the longest night of the year. But what if your night lasted sixty-five days? Guess what you'd do first."
 - **Twist:** It's real. In one town in Alaska the sun went down on November eighteenth and comes back on January twenty-third, for about an hour. And in summer it won't go down for eighty-four days. So good luck telling your parents it's not bedtime yet.
@@ -220,6 +214,7 @@ Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T3
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-19 slot2 | T46 The Internet Crashed on Its First Word (scripted 17 Dec)
 - 2026-12-18 slot2 | T45. Cinemas Hated Popcorn (myth-flip; scripted 16 Dec)
 - 2026-12-16 slot2 | T43. Fortnite Battle Royale Was Made in Two Months (known-thing story; scripted 14 Dec)
 - 2026-12-15 slot2 | T36. Santa's Reindeer Are Boys? Probably Not. (myth-flip; scripted 13 Dec)

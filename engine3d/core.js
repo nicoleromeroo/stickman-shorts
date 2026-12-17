@@ -141,6 +141,8 @@ const LIGHTS = {
   dusty: { noCloud: true, az: -50, el: 38, sun: "#ffd8a0", sunI: 1.1, sky: "#8a86b0", ground: "#4a3a4a", hemiI: 0.6, amb: 0.3, top: "#2a2440", hor: "#3a3050", fog: [400, 3000], card: "#f0dcc8", sat: 0.95, gain: 0.95, lift: [0.015, 0.01, 0.03], sunK: 0, cloud: P.CLOUD },
   // npcdusk = the game village after the player has left (NPC series)
   npcdusk: { az: -55, el: 22, sun: "#ff9a6a", sunI: 1.5, sky: "#7a6ac8", ground: "#4a3a6a", hemiI: 0.8, amb: 0.3, top: "#2a2464", hor: "#d8788a", fog: [50, 700], card: "#e4c4dc", sat: 1.05, gain: 1.0, lift: [0.01, 0.0, 0.04], sunK: 0, cloud: { lit: "#f0a0a0", mid: "#a8709c", shade: "#6a4c8a" } },
+  // gridvoid = unfinished grey grid world (NPC series)
+  gridvoid: { noCloud: true, az: 150, el: 48, sun: "#ffffff", sunI: 1.3, sky: "#e8ecf6", ground: "#9aa0b0", hemiI: 0.95, amb: 0.4, top: "#c6cad4", hor: "#c6cad4", fog: [30, 260], card: "#f4f5fa", sat: 1.0, gain: 1.0, lift: [0.005, 0.005, 0.015], sunK: 0, cloud: P.CLOUD },
   interior: { az: -100, el: 30, sun: "#fff0d0", sunI: 1.6, sky: "#ffe6c0", ground: "#a05a40", hemiI: 0.75, amb: 0.45, top: "#fff2cf", hor: "#fff2cf", fog: [400, 3000], card: "#fff4e4", sat: 1.06, gain: 1.0, lift: [0.02, 0.015, 0.01], sunK: 0, cloud: P.CLOUD },
 };
 let curLight = null;
