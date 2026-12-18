@@ -142,6 +142,7 @@ const LIGHTS = {
   // npcdusk = the game village after the player has left (NPC series)
   npcdusk: { az: -55, el: 22, sun: "#ff9a6a", sunI: 1.5, sky: "#7a6ac8", ground: "#4a3a6a", hemiI: 0.8, amb: 0.3, top: "#2a2464", hor: "#d8788a", fog: [50, 700], card: "#e4c4dc", sat: 1.05, gain: 1.0, lift: [0.01, 0.0, 0.04], sunK: 0, cloud: { lit: "#f0a0a0", mid: "#a8709c", shade: "#6a4c8a" } },
   // gridvoid = unfinished grey grid world (NPC series)
+  npcrain: { az: 40, el: 50, sun: "#d4dcec", sunI: 1.05, sky: "#a4b0c8", ground: "#5a6470", hemiI: 1.0, amb: 0.4, top: "#3c4660", hor: "#8c96aa", fog: [22, 260], card: "#e2e8f2", sat: 0.86, gain: 0.98, lift: [0.008, 0.012, 0.03], sunK: 0, cloud: { lit: "#9aa2b4", mid: "#788094", shade: "#596178" } },
   gridvoid: { noCloud: true, az: 150, el: 48, sun: "#ffffff", sunI: 1.3, sky: "#e8ecf6", ground: "#9aa0b0", hemiI: 0.95, amb: 0.4, top: "#c6cad4", hor: "#c6cad4", fog: [30, 260], card: "#f4f5fa", sat: 1.0, gain: 1.0, lift: [0.005, 0.005, 0.015], sunK: 0, cloud: P.CLOUD },
   // movie = cinema hall lit by the screen (violet shadows, bright faces); palace = golden picture-palace lobby; hardtimes = grey, washed-out street
   movie: { noCloud: true, az: 12, el: 34, sun: "#fff0e0", sunI: 1.55, sky: "#a89af0", ground: "#5a3a7a", hemiI: 0.8, amb: 0.34, top: "#2a1f4a", hor: "#3a2a66", fog: [400, 3000], card: "#fff6f0", sat: 1.12, gain: 1.0, lift: [0.015, 0.005, 0.035], sunK: 0, cloud: P.CLOUD },
