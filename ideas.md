@@ -3,17 +3,11 @@ Each card: title, hook (first spoken sentence), twist (last line), why it animat
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
-Order = most urgent first (scan of Fri 18 Dec 2026). slot4 is the daily SERIES (NPC until 22 Dec, then a new series), so trend cards feed slot2 only. 18 + 19 Dec are scripted.
+Order = most urgent first (scan of Fri 18 Dec 2026). slot4 is the daily SERIES (NPC until 22 Dec, then a new series), so trend cards feed slot2 only. 18–20 Dec are scripted.
 **Suggested slot2 plan (rotation what-if → myth-flip → known-thing):** 20 Dec T47 65-day night (what-if) · 21 Dec T41 earliest sunset (myth-flip) · 22 Dec T56 Christmas fried chicken in Japan, T50 Home Alone or T33 Panem (last day) · 23 Dec T48 Twelve Days (what-if) · 24 Dec T55 Santa tracker (known-thing, Christmas Eve) · 25 Dec T49 red Santa (myth-flip) · 26 Dec T53 Doomsday asteroid (what-if) · 27 Dec T54 eye whites (known-thing: your body) · 28 Dec T52 Deck the Halls · 29 Dec T51 New Year twice (what-if) · 30 Dec T57 12 grapes (myth-flip) · 31 Dec T32 ball drop. Spares: T58 Jingle Bell Rock (by 25 Dec), T40, T18, T44, T2, T12, T19. Check each card's "post between" window.
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T31, T37, T40, T48, T49, T50, T55, T56, T58); T40 and T17 (both Dr. Seuss) at least 3 days apart; T47 and T41 may run on neighbouring days (solstice) but not the same day; T32, T51, T52, T57 (New Year) on different days; gaming T39 not two days in a row with another gaming video; T34 and T28 only until 20 Dec.
-
-## T47. What If YOUR Night Lasted 65 Days? (WHAT-IF)
-- **Hook:** "Monday is the longest night of the year. But what if your night lasted sixty-five days? Guess what you'd do first."
-- **Twist:** It's real. In one town in Alaska the sun went down on November eighteenth and comes back on January twenty-third, for about an hour. And in summer it won't go down for eighty-four days. So good luck telling your parents it's not bedtime yet.
-- **Why it animates well:** You leaving school at lunchtime as the sun drops behind a snowy horizon and a giant counter starts at 1 → day 10 breakfast under stars, day 33 (the solstice) a thin blue glow at noon, streetlights always on, you in pyjamas with no idea what time it is → day 65 the whole town watching one orange sliver come up → smash cut to summer, sun blazing at 2 AM through your curtains.
-- **True:** Utqiaġvik, Alaska: sun set at 1:42 p.m. on 18 Nov 2026, "65 full days without a sunrise, from Nov. 19 through Jan. 22", back "shortly after 1 p.m. on Jan. 23, 2027, for about an hour"; on 21 Dec still "nearly three hours of twilight" around noon (accuweather.com …/1957669) → never say it is pitch-black all day. About 4,500 people; 84 days of midnight sun, 10 May–2 Aug 2025 (science.nasa.gov/earth/earth-observatory/months-in-the-midnight-sun-154342/). Longest night = Northern Hemisphere only. No mood/health claims, and don't show local people as a costume cliché. Trend: winter solstice Mon 21 Dec, #wintersolstice 105.1K videos (SocialPilot, 15 Dec). Different from the old video "What if it never got dark again?" (26 Nov). Post between 19–22 Dec (best 20 Dec, what-if day; "Monday" only works before the 21st). Pairs well with T41 on 21 Dec.
 
 ## T41. The Shortest Day Has the Earliest Sunset? It Doesn't. (MYTH-FLIP)
 - **Hook:** "December twenty-first is the shortest day of the year, so that's when it gets dark earliest. Except, it isn't."
@@ -250,6 +244,7 @@ Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T3
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-20 slot2 | T47 What If YOUR Night Lasted 65 Days? (what-if; scripted 18 Dec)
 - 2026-12-19 slot2 | T46 The Internet Crashed on Its First Word (scripted 17 Dec)
 - 2026-12-18 slot2 | T45. Cinemas Hated Popcorn (myth-flip; scripted 16 Dec)
 - 2026-12-16 slot2 | T43. Fortnite Battle Royale Was Made in Two Months (known-thing story; scripted 14 Dec)
