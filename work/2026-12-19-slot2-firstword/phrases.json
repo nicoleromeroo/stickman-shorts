@@ -1,0 +1,149 @@
+[
+ {
+  "text": "The internet was supposed to shut down this week.",
+  "t0": 0.0,
+  "t1": 2.292,
+  "f0": 0,
+  "f1": 69
+ },
+ {
+  "text": "One post with ten million views said so.",
+  "t0": 2.911,
+  "t1": 5.376,
+  "f0": 87,
+  "f1": 161
+ },
+ {
+  "text": "It didn't.",
+  "t0": 6.281,
+  "t1": 6.721,
+  "f0": 188,
+  "f1": 202
+ },
+ {
+  "text": "But it did crash once.",
+  "t0": 7.627,
+  "t1": 9.028,
+  "f0": 229,
+  "f1": 271
+ },
+ {
+  "text": "On its very first word.",
+  "t0": 9.612,
+  "t1": 11.231,
+  "f0": 288,
+  "f1": 337
+ },
+ {
+  "text": "It's nineteen sixty-nine,",
+  "t0": 12.152,
+  "t1": 13.896,
+  "f0": 365,
+  "f1": 417
+ },
+ {
+  "text": "and you're a programmer,",
+  "t0": 13.896,
+  "t1": 15.39,
+  "f0": 417,
+  "f1": 462
+ },
+ {
+  "text": "working at night.",
+  "t0": 16.169,
+  "t1": 17.166,
+  "f0": 485,
+  "f1": 515
+ },
+ {
+  "text": "You're about to send one word to a computer in another city.",
+  "t0": 17.166,
+  "t1": 21.649,
+  "f0": 515,
+  "f1": 649
+ },
+ {
+  "text": "Login.",
+  "t0": 22.33,
+  "t1": 22.919,
+  "f0": 670,
+  "f1": 688
+ },
+ {
+  "text": "Guess how many letters make it.",
+  "t0": 22.919,
+  "t1": 25.275,
+  "f0": 688,
+  "f1": 758
+ },
+ {
+  "text": "You type L.",
+  "t0": 26.023,
+  "t1": 26.696,
+  "f0": 781,
+  "f1": 801
+ },
+ {
+  "text": "It arrives.",
+  "t0": 27.319,
+  "t1": 28.237,
+  "f0": 820,
+  "f1": 847
+ },
+ {
+  "text": "You type O.",
+  "t0": 28.947,
+  "t1": 29.681,
+  "f0": 868,
+  "f1": 890
+ },
+ {
+  "text": "It arrives.",
+  "t0": 30.427,
+  "t1": 30.908,
+  "f0": 913,
+  "f1": 927
+ },
+ {
+  "text": "You type G.",
+  "t0": 31.126,
+  "t1": 31.617,
+  "f0": 934,
+  "f1": 949
+ },
+ {
+  "text": "Crash.",
+  "t0": 32.88,
+  "t1": 33.485,
+  "f0": 986,
+  "f1": 1005
+ },
+ {
+  "text": "So the first message on the network that became the internet was just,",
+  "t0": 34.178,
+  "t1": 38.521,
+  "f0": 1025,
+  "f1": 1156
+ },
+ {
+  "text": "lo.",
+  "t0": 38.521,
+  "t1": 38.763,
+  "f0": 1156,
+  "f1": 1163
+ },
+ {
+  "text": "It takes an hour to fix.",
+  "t0": 39.512,
+  "t1": 40.893,
+  "f0": 1185,
+  "f1": 1227
+ },
+ {
+  "text": "And you panic when the wifi takes ten seconds.",
+  "t0": 41.392,
+  "t1": 45.244,
+  "f0": 1242,
+  "f1": 1357
+ }
+]

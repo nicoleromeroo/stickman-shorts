@@ -11,3 +11,10 @@ Title idea: "The Internet Crashed on Its First Word 💻 #shorts". Never draw th
 10 the two letters left glowing: "LO"
 11 wall clock spins one hour, light back on
 12 today: you staring at the wifi spinner, shaking the router; FOLLOW FOR DAILY LORE
+
+## Built (18 Dec 20:40 run) — 1357 f, 45.2 s
+Shots: A–E bedroom today (candle light, D = glitch "wrapped" + flash) · F 1969 lab crane reveal · G map LA → Menlo Park, pulse along the wire ·
+H LOGIN + comment guess · I/K/M you type L/O/G (lab) · J/L letters land at the far terminal, colleague cheers · N G hits, far machine shakes + smoke + burst ·
+O map, "LO" hovering over Menlo Park, G broken on the wire · P clock spins one hour · Q today: shaking the router, phone spinner, FOLLOW end card.
+HUD: hook "THE INTERNET SHUTS DOWN?", "10 MILLION VIEWS", "IT DIDN'T." + "the post was false", LOGIN tally L O G I N, "\"LO\"", "1 HOUR LATER".
+Music: synthwave (retro computers; music_check OK, not in the last 4), seed 2191, stops at the twist f1242.
