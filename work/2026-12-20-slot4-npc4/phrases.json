@@ -1,0 +1,170 @@
+[
+ {
+  "text": "You're walking backwards,",
+  "t0": 0.0,
+  "t1": 1.176,
+  "f0": 0,
+  "f1": 35
+ },
+ {
+  "text": "and a stranger is watching every step.",
+  "t0": 1.176,
+  "t1": 3.763,
+  "f0": 35,
+  "f1": 113
+ },
+ {
+  "text": "Last time,",
+  "t0": 3.898,
+  "t1": 4.349,
+  "f0": 117,
+  "f1": 130
+ },
+ {
+  "text": "a player stopped and typed,",
+  "t0": 5.335,
+  "t1": 7.979,
+  "f0": 160,
+  "f1": 239
+ },
+ {
+  "text": "are you real?",
+  "t0": 7.979,
+  "t1": 9.113,
+  "f0": 239,
+  "f1": 273
+ },
+ {
+  "text": "You can't answer.",
+  "t0": 10.092,
+  "t1": 11.035,
+  "f0": 303,
+  "f1": 331
+ },
+ {
+  "text": "You only have one sentence.",
+  "t0": 11.427,
+  "t1": 13.808,
+  "f0": 343,
+  "f1": 414
+ },
+ {
+  "text": "So you stop walking your circle.",
+  "t0": 14.566,
+  "t1": 17.402,
+  "f0": 437,
+  "f1": 522
+ },
+ {
+  "text": "Pip nearly drops her bread.",
+  "t0": 17.686,
+  "t1": 19.258,
+  "f0": 531,
+  "f1": 578
+ },
+ {
+  "text": "Then you turn around,",
+  "t0": 20.002,
+  "t1": 21.633,
+  "f0": 600,
+  "f1": 649
+ },
+ {
+  "text": "and walk the circle backwards.",
+  "t0": 21.633,
+  "t1": 23.916,
+  "f0": 649,
+  "f1": 717
+ },
+ {
+  "text": "No villager has ever done that.",
+  "t0": 24.446,
+  "t1": 26.577,
+  "f0": 733,
+  "f1": 797
+ },
+ {
+  "text": "The player types,",
+  "t0": 27.181,
+  "t1": 28.165,
+  "f0": 815,
+  "f1": 845
+ },
+ {
+  "text": "do it again if you're trapped.",
+  "t0": 28.165,
+  "t1": 30.134,
+  "f0": 845,
+  "f1": 904
+ },
+ {
+  "text": "You do it again.",
+  "t0": 30.733,
+  "t1": 31.601,
+  "f0": 922,
+  "f1": 948
+ },
+ {
+  "text": "Faster.",
+  "t0": 32.369,
+  "t1": 33.069,
+  "f0": 971,
+  "f1": 992
+ },
+ {
+  "text": "Who is he?",
+  "t0": 33.891,
+  "t1": 34.813,
+  "f0": 1017,
+  "f1": 1044
+ },
+ {
+  "text": "Comment your guess.",
+  "t0": 35.441,
+  "t1": 36.46,
+  "f0": 1063,
+  "f1": 1094
+ },
+ {
+  "text": "He steps closer,",
+  "t0": 37.079,
+  "t1": 38.204,
+  "f0": 1112,
+  "f1": 1146
+ },
+ {
+  "text": "and the rain stops.",
+  "t0": 38.514,
+  "t1": 39.787,
+  "f0": 1155,
+  "f1": 1194
+ },
+ {
+  "text": "Above his head,",
+  "t0": 40.289,
+  "t1": 41.495,
+  "f0": 1209,
+  "f1": 1245
+ },
+ {
+  "text": "his name tag finally loads.",
+  "t0": 41.698,
+  "t1": 43.777,
+  "f0": 1251,
+  "f1": 1313
+ },
+ {
+  "text": "It's not a random name.",
+  "t0": 44.365,
+  "t1": 45.607,
+  "f0": 1331,
+  "f1": 1368
+ },
+ {
+  "text": "It's your username.",
+  "t0": 46.364,
+  "t1": 48.118,
+  "f0": 1391,
+  "f1": 1444
+ }
+]
