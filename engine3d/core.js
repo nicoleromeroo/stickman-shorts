@@ -150,6 +150,11 @@ const LIGHTS = {
   palacedull: { noCloud: true, az: 28, el: 42, sun: "#f0e4d4", sunI: 1.25, sky: "#d8d4e0", ground: "#8a7470", hemiI: 1.3, amb: 0.7, top: "#c8c0b4", hor: "#c8c0b4", fog: [400, 3000], card: "#f0e8e4", sat: 0.5, gain: 0.95, lift: [0.01, 0.01, 0.02], sunK: 0, cloud: P.CLOUD },
   hardtimes: { az: 50, el: 44, sun: "#dfe4ec", sunI: 1.2, sky: "#b8c2d4", ground: "#7a7674", hemiI: 0.95, amb: 0.36, top: "#7c8798", hor: "#b4bac4", fog: [18, 120], card: "#e4e6ec", sat: 0.5, gain: 0.97, lift: [0.012, 0.014, 0.024], sunK: 0, cloud: { lit: "#c4c9d2", mid: "#a2a9b6", shade: "#848c9c" } },
   interior: { az: -100, el: 30, sun: "#fff0d0", sunI: 1.6, sky: "#ffe6c0", ground: "#a05a40", hemiI: 0.75, amb: 0.45, top: "#fff2cf", hor: "#fff2cf", fog: [400, 3000], card: "#fff4e4", sat: 1.06, gain: 1.0, lift: [0.02, 0.015, 0.01], sunK: 0, cloud: P.CLOUD },
+  // polar night (20 Dec 2026 longnight): low sun on the -z horizon / deep night / blue noon twilight; the sun disc is a world mesh
+  polardusk: { noCloud: true, az: 172, el: 5, sun: "#ffb47a", sunI: 1.7, sky: "#9a86c0", ground: "#d4c4dc", hemiI: 0.9, amb: 0.34, top: "#2e3a7c", hor: "#ffb48a", fog: [60, 1300], card: "#ffe8dc", sat: 1.08, gain: 1.0, lift: [0.02, 0.01, 0.04], sunK: 0, cloud: P.CLOUD },
+  polarnight: { noCloud: true, az: -35, el: 40, sun: "#9ab0f0", sunI: 0.9, sky: "#6a7ab0", ground: "#a8b6d8", hemiI: 0.85, amb: 0.34, top: "#050a20", hor: "#1c2c5c", fog: [60, 1100], card: "#ccd6ff", sat: 1.0, gain: 1.0, lift: [0.0, 0.01, 0.04], sunK: 0, cloud: P.CLOUD },
+  polarblue: { noCloud: true, az: 175, el: 3, sun: "#a8c4ff", sunI: 1.0, sky: "#7a92d4", ground: "#b4c4e8", hemiI: 0.9, amb: 0.36, top: "#101c48", hor: "#8cb4ec", fog: [60, 1300], card: "#d8e2ff", sat: 1.02, gain: 1.0, lift: [0.0, 0.01, 0.04], sunK: 0, cloud: P.CLOUD },
+  spacenight: { noCloud: true, az: 70, el: 12, sun: "#fff4dc", sunI: 2.6, sky: "#3a4a8a", ground: "#101028", hemiI: 0.35, amb: 0.14, top: "#03030c", hor: "#070a22", fog: [3000, 6000], card: "#ffffff", sat: 1.1, gain: 1.0, lift: [0.0, 0.0, 0.012], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
 };
 let curLight = null;
 const applyLight = (key, target, camPos) => {
