@@ -1,5 +1,5 @@
 {
- "uploaded_count": 123,
+ "uploaded_count": 124,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -985,6 +985,14 @@
    "mode": "scheduled 2026-12-20T10:30:00Z",
    "publish_at": "2026-12-20T11:30:00+01:00",
    "uploaded_at": "2026-12-19T15:14:48+00:00"
+  },
+  {
+   "tag": "video-20261220-slot2",
+   "video_id": "bmZ63-aDk-Y",
+   "title": "What If Your Night Lasted 65 Days? \ud83c\udf19 #shorts",
+   "mode": "scheduled 2026-12-20T15:00:00Z",
+   "publish_at": "2026-12-20T16:00:00+01:00",
+   "uploaded_at": "2026-12-19T20:12:04+00:00"
   }
  ]
 }
