@@ -1,6 +1,7 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
-Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
+Re-verify facts before using an idea. Move used ideas to "## Done"- 2026-12-21 slot2 (scripted 19 Dec): T41 The Shortest Day Has the Earliest Sunset? It Doesn't. (myth-flip)
+ with date + slot. Keep ≥10 unused ideas here.
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
 Order = most urgent first (scan of Fri 18 Dec 2026). slot4 is the daily SERIES (NPC until 22 Dec, then a new series), so trend cards feed slot2 only. 18–20 Dec are scripted.
@@ -8,12 +9,6 @@ Order = most urgent first (scan of Fri 18 Dec 2026). slot4 is the daily SERIES (
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T31, T37, T40, T48, T49, T50, T55, T56, T58); T40 and T17 (both Dr. Seuss) at least 3 days apart; T47 and T41 may run on neighbouring days (solstice) but not the same day; T32, T51, T52, T57 (New Year) on different days; gaming T39 not two days in a row with another gaming video; T34 and T28 only until 20 Dec.
-
-## T41. The Shortest Day Has the Earliest Sunset? It Doesn't. (MYTH-FLIP)
-- **Hook:** "December twenty-first is the shortest day of the year, so that's when it gets dark earliest. Except, it isn't."
-- **Twist:** The earliest sunsets already happened around December seventh. Your evenings have been getting lighter for two weeks — it's your mornings that keep getting darker, until January.
-- **Why it animates well:** You at a window after school watching the sun dip, a giant wall calendar flipping, a sun on a rail sliding later each day while a "daylight" bar still shrinks, the Earth on a slightly oval track speeding up near the Sun, a clock showing "solar noon" drifting, then you in a dark January morning at the bus stop.
-- **True:** EarthSky (Bruce McClure, 8 Dec 2026): "The solstice comes on December 21, 2026, at 20:50 UTC"; at about 40° N "the earliest sunsets of the year occur around December 7-8"; "the latest sunrises come in early January"; "the shifting solar noon is pushing sunsets later, but the shortening of the days is pulling them earlier"; in December the solar day is about "half a minute longer than 24 hours" (Earth's elliptical orbit + tilt) (earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/). timeanddate: the solstice "does not have the latest sunrise nor the earliest sunset of the year"; New York earliest sunset 7 Dec, latest sunrise 3–4 Jan (2024/25 table); higher latitudes get closer to the solstice (timeanddate.com/astronomy/earliest-sunset.html). Dates are for ~40° N (New York, Madrid, Beijing) — say "in places like New York", don't give Berlin/London dates (not sourced). Myth-flip card, seasonal (winter, not Christmas). Post between 15–21 Dec (best 18 or 21 Dec myth-flip day).
 
 ## T33. Panem Means Bread
 - **Hook:** "Panem today, Panem tomorrow, Panem forever. You've heard that line all over TikTok this week, but Panem is a real Latin word, and it means bread."
