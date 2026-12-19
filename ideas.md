@@ -1,7 +1,6 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
-Re-verify facts before using an idea. Move used ideas to "## Done"- 2026-12-21 slot2 (scripted 19 Dec): T41 The Shortest Day Has the Earliest Sunset? It Doesn't. (myth-flip)
- with date + slot. Keep ≥10 unused ideas here.
+Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
 Order = most urgent first (scan of Fri 18 Dec 2026). slot4 is the daily SERIES (NPC until 22 Dec, then a new series), so trend cards feed slot2 only. 18–20 Dec are scripted.
@@ -239,6 +238,7 @@ Pairing limits: max ONE Christmas-seasonal video per day (T17, T24, T28, T29, T3
 - **True:** Spencer Silver 1968 adhesive, Art Fry's hymnal bookmark 1974 (Science History Institute; Smithsonian Magazine). Name only, no brand logos drawn.
 
 ## Done
+- 2026-12-21 slot2 (scripted 19 Dec): T41 The Shortest Day Has the Earliest Sunset? It Doesn't. (myth-flip)
 - 2026-12-20 slot2 | T47 What If YOUR Night Lasted 65 Days? (what-if; scripted 18 Dec)
 - 2026-12-19 slot2 | T46 The Internet Crashed on Its First Word (scripted 17 Dec)
 - 2026-12-18 slot2 | T45. Cinemas Hated Popcorn (myth-flip; scripted 16 Dec)
