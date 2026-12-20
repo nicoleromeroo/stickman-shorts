@@ -1,5 +1,5 @@
 {
- "uploaded_count": 125,
+ "uploaded_count": 126,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1001,6 +1001,14 @@
    "mode": "scheduled 2026-12-21T10:30:00Z",
    "publish_at": "2026-12-21T11:30:00+01:00",
    "uploaded_at": "2026-12-20T15:23:43+00:00"
+  },
+  {
+   "tag": "video-20261221-slot2",
+   "video_id": "77nnYNvwyGc",
+   "title": "The Shortest Day Doesn't Have the Earliest Sunset \ud83c\udf05 #shorts",
+   "mode": "scheduled 2026-12-21T15:00:00Z",
+   "publish_at": "2026-12-21T16:00:00+01:00",
+   "uploaded_at": "2026-12-20T20:04:07+00:00"
   }
  ]
 }
