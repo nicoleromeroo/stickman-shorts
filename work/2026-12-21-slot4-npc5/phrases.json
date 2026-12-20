@@ -1,0 +1,177 @@
+[
+ {
+  "text": "The player who found you is sitting in your room.",
+  "t0": 0.109,
+  "t1": 2.172,
+  "f0": 3,
+  "f1": 65
+ },
+ {
+  "text": "With your face.",
+  "t0": 3.043,
+  "t1": 4.2,
+  "f0": 91,
+  "f1": 126
+ },
+ {
+  "text": "Last time,",
+  "t0": 5.056,
+  "t1": 5.586,
+  "f0": 152,
+  "f1": 168
+ },
+ {
+  "text": "his name tag loaded.",
+  "t0": 5.586,
+  "t1": 6.91,
+  "f0": 168,
+  "f1": 207
+ },
+ {
+  "text": "It was your username.",
+  "t0": 7.278,
+  "t1": 8.516,
+  "f0": 218,
+  "f1": 255
+ },
+ {
+  "text": "He types.",
+  "t0": 9.337,
+  "t1": 9.909,
+  "f0": 280,
+  "f1": 297
+ },
+ {
+  "text": "Sorry.",
+  "t0": 10.775,
+  "t1": 11.278,
+  "f0": 323,
+  "f1": 338
+ },
+ {
+  "text": "I was Villager Seven before you.",
+  "t0": 11.757,
+  "t1": 13.527,
+  "f0": 353,
+  "f1": 406
+ },
+ {
+  "text": "The night you skipped every line in this game,",
+  "t0": 14.183,
+  "t1": 17.913,
+  "f0": 425,
+  "f1": 537
+ },
+ {
+  "text": "we swapped.",
+  "t0": 17.913,
+  "t1": 18.845,
+  "f0": 537,
+  "f1": 565
+ },
+ {
+  "text": "He got your bed,",
+  "t0": 19.195,
+  "t1": 19.968,
+  "f0": 576,
+  "f1": 599
+ },
+ {
+  "text": "your phone,",
+  "t0": 20.484,
+  "t1": 20.929,
+  "f0": 615,
+  "f1": 628
+ },
+ {
+  "text": "your face.",
+  "t0": 20.929,
+  "t1": 21.373,
+  "f0": 628,
+  "f1": 641
+ },
+ {
+  "text": "You got the well.",
+  "t0": 22.169,
+  "t1": 23.235,
+  "f0": 665,
+  "f1": 697
+ },
+ {
+  "text": "A timer appears in the sky.",
+  "t0": 24.355,
+  "t1": 25.88,
+  "f0": 731,
+  "f1": 776
+ },
+ {
+  "text": "Update in ten minutes.",
+  "t0": 26.607,
+  "t1": 28.025,
+  "f0": 798,
+  "f1": 841
+ },
+ {
+  "text": "Pip's apron starts to fade to grey.",
+  "t0": 28.791,
+  "t1": 30.777,
+  "f0": 864,
+  "f1": 923
+ },
+ {
+  "text": "Would you forgive him?",
+  "t0": 31.632,
+  "t1": 32.461,
+  "f0": 949,
+  "f1": 974
+ },
+ {
+  "text": "Yes or no.",
+  "t0": 33.198,
+  "t1": 34.323,
+  "f0": 996,
+  "f1": 1030
+ },
+ {
+  "text": "Then,",
+  "t0": 35.538,
+  "t1": 35.935,
+  "f0": 1066,
+  "f1": 1078
+ },
+ {
+  "text": "one more line.",
+  "t0": 36.24,
+  "t1": 37.194,
+  "f0": 1087,
+  "f1": 1116
+ },
+ {
+  "text": "There's one way back.",
+  "t0": 38.164,
+  "t1": 39.463,
+  "f0": 1145,
+  "f1": 1184
+ },
+ {
+  "text": "A player has to listen to a whole dialogue,",
+  "t0": 40.238,
+  "t1": 43.029,
+  "f0": 1207,
+  "f1": 1291
+ },
+ {
+  "text": "to the end.",
+  "t0": 43.029,
+  "t1": 43.727,
+  "f0": 1291,
+  "f1": 1312
+ },
+ {
+  "text": "No player has ever done that.",
+  "t0": 44.508,
+  "t1": 46.524,
+  "f0": 1335,
+  "f1": 1396
+ }
+]
