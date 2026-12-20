@@ -1,0 +1,156 @@
+[
+ {
+  "text": "Today is the shortest day of the year.",
+  "t0": 0.0,
+  "t1": 2.459,
+  "f0": 0,
+  "f1": 74
+ },
+ {
+  "text": "So tonight,",
+  "t0": 2.929,
+  "t1": 3.722,
+  "f0": 88,
+  "f1": 112
+ },
+ {
+  "text": "the sun sets earliest.",
+  "t0": 4.001,
+  "t1": 5.809,
+  "f0": 120,
+  "f1": 174
+ },
+ {
+  "text": "Right?",
+  "t0": 6.342,
+  "t1": 6.645,
+  "f0": 190,
+  "f1": 199
+ },
+ {
+  "text": "Except,",
+  "t0": 7.655,
+  "t1": 8.238,
+  "f0": 230,
+  "f1": 247
+ },
+ {
+  "text": "it doesn't.",
+  "t0": 8.238,
+  "t1": 8.821,
+  "f0": 247,
+  "f1": 265
+ },
+ {
+  "text": "Guess when the earliest sunset was.",
+  "t0": 8.967,
+  "t1": 11.543,
+  "f0": 269,
+  "f1": 346
+ },
+ {
+  "text": "Comment a date.",
+  "t0": 11.543,
+  "t1": 12.831,
+  "f0": 346,
+  "f1": 385
+ },
+ {
+  "text": "In places like New York,",
+  "t0": 13.28,
+  "t1": 15.249,
+  "f0": 398,
+  "f1": 457
+ },
+ {
+  "text": "it was around December seventh.",
+  "t0": 15.249,
+  "t1": 18.202,
+  "f0": 457,
+  "f1": 546
+ },
+ {
+  "text": "Since then,",
+  "t0": 18.632,
+  "t1": 19.336,
+  "f0": 559,
+  "f1": 580
+ },
+ {
+  "text": "your evenings have been getting lighter.",
+  "t0": 19.336,
+  "t1": 22.856,
+  "f0": 580,
+  "f1": 686
+ },
+ {
+  "text": "But your mornings keep getting darker,",
+  "t0": 23.002,
+  "t1": 24.752,
+  "f0": 690,
+  "f1": 743
+ },
+ {
+  "text": "all the way into January.",
+  "t0": 24.752,
+  "t1": 26.308,
+  "f0": 743,
+  "f1": 789
+ },
+ {
+  "text": "You see,",
+  "t0": 27.088,
+  "t1": 27.567,
+  "f0": 813,
+  "f1": 827
+ },
+ {
+  "text": "in December,",
+  "t0": 27.567,
+  "t1": 28.525,
+  "f0": 827,
+  "f1": 856
+ },
+ {
+  "text": "noon to noon takes about half a minute longer than twenty-four hours.",
+  "t0": 28.525,
+  "t1": 32.835,
+  "f0": 856,
+  "f1": 985
+ },
+ {
+  "text": "So sunrise and sunset both slide a little later every day.",
+  "t0": 33.086,
+  "t1": 37.718,
+  "f0": 993,
+  "f1": 1132
+ },
+ {
+  "text": "The evenings win first.",
+  "t0": 38.238,
+  "t1": 39.797,
+  "f0": 1147,
+  "f1": 1194
+ },
+ {
+  "text": "The mornings lose.",
+  "t0": 40.097,
+  "t1": 41.472,
+  "f0": 1203,
+  "f1": 1244
+ },
+ {
+  "text": "So the darkest moment of your winter isn't tonight.",
+  "t0": 41.807,
+  "t1": 45.158,
+  "f0": 1254,
+  "f1": 1355
+ },
+ {
+  "text": "It's your alarm in January.",
+  "t0": 45.772,
+  "t1": 48.196,
+  "f0": 1373,
+  "f1": 1446
+ }
+]
