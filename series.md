@@ -138,7 +138,7 @@ night-blue morning sky `#1e3a5f`, snowflakes drifting upward, soft fog at the ed
 - Part 6 (FINALE) · 2026-12-16 · Cold open: the wrapping paper tears open and light floods the town (recap: wrapped as a gift with your name on it). The globe tilts toward the light, Juno grabs your hand ("Don't look away"), and the giant eye comes closer: not angry, sleepy. It blinks, and the face is yours, on Christmas morning. Everything spins; you wake up in bed, your phone says "Snow day", and on your shelf stands a snow globe of your town. Ending: inside it, a girl in a yellow jacket waves back (comment prompt: whose eye is it?). THE END. Video: built 15 Dec, queued as video-20261216-slot4.
 
 
-## Current series: NPC (6 parts, 17–22 Dec 2026, slot4 11:30) — music preset: `chip` (all episodes, fixed for the series)
+## Finished series: NPC (6 parts, 17–22 Dec 2026, slot4 11:30) — music preset: `chip` (all episodes, fixed for the series)
 **Premise:** You wake up inside a video game, but you're not the hero. You're Villager 7: a background character who can say
 only ONE sentence, "Nice weather today.", and whose feet walk the same circle around the well. Real players press skip.
 Funny first, then eerie. PG, no fighting, no gore; the threat is being skipped, and later the Update. The game is invented:
@@ -168,3 +168,31 @@ with coloured roofs, round trees, box clouds. Dialogue = cream panel with dark b
 - Part 4 · 2026-12-20 · Cold open: you walk the circle backwards while the player watches (recap: "Are you real?"). You can't answer, so you stop your circle (Pip nearly drops her bread), spin round and walk it backwards; Villagers 3 and 5 freeze. The player types "do it again if you're trapped" and you do, faster. Cliffhanger: the rain stops, his name tag loads ("LOADING...", "????") and it reads @YOU, your username (comment prompt: who is he?). Video: built 19 Dec, queued as video-20261220-slot4 (iwWOqzWjQxk).
 - Part 5 · 2026-12-21 · scripted 19 Dec (work/2026-12-21-slot4-npc5): the player at your desk with your face types "Sorry. I was Villager Seven before you." — the night you skipped every line in this game, you swapped; he got your bed, phone and face, you got the well. Update timer: ten minutes; Pip's apron fades to grey. Cliffhanger: the one way back is for a player to listen to a whole dialogue to the end, and no player has ever done that (comment prompt: would you forgive him?). Video: built 20 Dec, queued as video-20261221-slot4 (bedroom set with the swapped player at your desk, SKIP-spam flashback, sky timer UPDATE IN 10:00, Pip greying, stacked dialogue boxes).
 - Part 6 (FINALE) · 2026-12-22 · scripted 20 Dec (work/2026-12-22-slot4-npc6): cold open: his finger is over SKIP and he doesn't press it (recap: a player has to listen to the end). Pip almost grey; you walk up to him and talk, "Nice weather today." box after box (comment prompt: would you keep reading?); on the last box your words change: "Thank you for listening." You wake up at your desk with your own face; on the screen Pip's apron is orange again; Pip looks straight out of the screen: "Nice weather today." And this time, you don't press skip. End card: FOLLOW FOR THE NEXT SERIES. Next series starts 23 Dec (write its bible first).
+
+
+## Current series: RECENTLY DELETED (6 parts, 23–28 Dec 2026, slot4 11:30) — music preset: `synthwave` (all episodes, fixed for the series)
+**Premise:** You delete a photo on your phone, and the thing in it disappears from real life. Funny first ("bye, homework"),
+then the phone says STORAGE FULL and starts deleting by itself. Deleted things aren't gone: they wait in the "Recently
+Deleted" folder, a real place, and every item there has a countdown. PG, no gore; nobody gets hurt, things just turn into
+squares and pop out. The phone and its app are invented: never draw a real operating system or logo.
+
+**Characters (keep these looks in every episode):**
+- **You** — teen card, blue hoodie `#3b82f6`, dark pants `#334155`, brown hair, light sneakers (left one missing from Part 1 on: white sock).
+- **Noa** (from Part 3) — your best friend, whom you accidentally deleted and forgot. Teen card, pink jacket `#ec4899`,
+  black bun hair, teal pants `#0f766e`. Fast talker, offended, funny. Has been in the folder for 29 days.
+- **The Cleaner** (from Part 4) — the folder's auto-delete: a big round rolling trash bin with one glowing blue light as an eye.
+  Never touches people; it only rolls up when a countdown hits zero.
+
+**Look:** your night bedroom (indigo walls, moon window) → from Part 3 the Folder: an endless white floor with floating, slightly
+faded objects in a neat grid, each with a grey countdown tag ("12 DAYS"). Vanish effect = flat grey squares, then a pop.
+
+**Arc:**
+1. You delete a photo of your lamp: lamp gone. Shoe, homework, "best phone ever". Then STORAGE FULL: it deletes by itself. Cliff: it stops on a photo of you.
+2. Your hand is already turning into squares. You snap a new photo of a pizza box to swap it in the queue: it works, for now. You open Recently Deleted to get your lamp back: restore works, but it comes back upside down. Cliff: in the folder there's a photo of a girl hugging you, and you've never seen her.
+3. Every other photo of you two has a hole in it. Do you press restore? The phone text: "29 days. 1 day left." You press, and instead of her coming out, you fall in. Cliff: an endless white room, and she's furious: "You deleted ME?"
+4. Noa's rules: everything has a countdown, and the Cleaner comes at zero. Your left shoe floats by. Someone has to press restore from the outside. Cliff: your phone is outside, on your bed, and the screen locks in ten minutes.
+5. You find a way: things you restore from inside push out things from outside. You throw your old homework against the glass of the screen, the phone buzzes. Cliff: it opens for one face only, and only one person fits through. Noa's tag says 00:59.
+6. Finale: you take a photo of both of you together, one photo, one item: you both get out. The room fills up with everything you deleted. Even the homework. The storage is full again. Noa: "Delete the app." THE END. End card FOLLOW FOR THE NEXT SERIES.
+
+## Episodes (RECENTLY DELETED)
+- Part 1 · 2026-12-23 · scripted 21 Dec (work/2026-12-23-slot4-deleted1): lamp, left shoe, homework vanish; "best phone ever" (comment prompt: what would you delete first?); STORAGE FULL, no cancel button; it scrolls past your bike and your bed. Cliffhanger: it stops on a photo of you.

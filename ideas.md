@@ -1,6 +1,7 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
+- T48 What If You Really Got the Twelve Days of Christmas? → 2026-12-23 slot2 (what-if)
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
 Order = most urgent first (scan of Mon 21 Dec 2026). slot4 is the daily SERIES (NPC finale 22 Dec, new series from 23 Dec), so trend cards feed slot2 only. 21 + 22 Dec are scripted; the next free slot2 is 23 Dec.
@@ -8,12 +9,6 @@ Order = most urgent first (scan of Mon 21 Dec 2026). slot4 is the daily SERIES (
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: max ONE Christmas-seasonal video per day (T17, T29, T31, T37, T40, T48, T49, T50, T55, T58, T61, T62); T40 and T17 (both Dr. Seuss) at least 3 days apart; New Year cards T32, T51, T52, T57, T63, T65 on different days; Marvel-named T16 and T53 at least 3 days apart; gaming T39 not two days in a row with another gaming video.
-
-## T48. What If You Really Got the Twelve Days of Christmas? (WHAT-IF)
-- **Hook:** "You know the Twelve Days of Christmas song. But what if someone actually sent you all of it? Guess how many presents you'd get."
-- **Twist:** Three hundred and sixty-four: one for every day of the year, except one. A hundred and eighty-four of them are birds. And the bill is over two hundred and twenty thousand dollars, so maybe just ask for a gift card.
-- **Why it animates well:** You opening the door to one bird in a tree, cute → the bell rings again every day, two, three, swans in the bathtub, geese laying on the sofa, drummers on the stairs, lords leaping past the window, a counter spinning up, the house bulging like a cartoon balloon, feathers exploding out of the chimney, one long receipt rolling down the street.
-- **True:** The song repeats every gift each day: 364 in total; "Buying all 364 gifts… would cost $223,602.76"; one set costs $52,983.24, up 2.7 %; ten lords a-leaping are the priciest at $17,000, seven swans $13,387.50 (PNC Christmas Price Index 2026: consumeraffairs.com/news/the-12-days-of-christmas-gifts-cost-nearly-53000-in-2026-120226.html; stocktitan.net PNC release). Own maths (checked in Python, n × (13 − n)): birds 12 + 22 + 30 + 36 + 42 + 42 = 184, people 40 + 36 + 30 + 22 + 12 = 140, rings 40. Say "dollars, in the US". Don't sing or quote lyrics beyond the gift names. Trend: Christmas songs fill the charts; the 2026 index came out early December. Christmas seasonal. Post between 22–26 Dec (best 23 Dec, what-if day).
 
 ## T55. The Santa Tracker Started With a Wrong Number
 - **Hook:** "Tonight you can watch Santa fly across a map on your phone. That only exists because a kid dialled the wrong number in nineteen fifty-five."
