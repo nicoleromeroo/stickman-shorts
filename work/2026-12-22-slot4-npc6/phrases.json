@@ -1,0 +1,163 @@
+[
+ {
+  "text": "His finger is over skip.",
+  "t0": 0.0,
+  "t1": 1.354,
+  "f0": 0,
+  "f1": 41
+ },
+ {
+  "text": "And he doesn't press it.",
+  "t0": 2.079,
+  "t1": 3.171,
+  "f0": 62,
+  "f1": 95
+ },
+ {
+  "text": "Last time:",
+  "t0": 4.129,
+  "t1": 4.737,
+  "f0": 124,
+  "f1": 142
+ },
+ {
+  "text": "a player has to listen to the end.",
+  "t0": 4.737,
+  "t1": 7.476,
+  "f0": 142,
+  "f1": 224
+ },
+ {
+  "text": "Pip is almost grey.",
+  "t0": 8.305,
+  "t1": 9.793,
+  "f0": 249,
+  "f1": 294
+ },
+ {
+  "text": "So you walk up to him,",
+  "t0": 10.91,
+  "t1": 12.358,
+  "f0": 327,
+  "f1": 371
+ },
+ {
+  "text": "and you talk.",
+  "t0": 12.358,
+  "t1": 13.081,
+  "f0": 371,
+  "f1": 392
+ },
+ {
+  "text": "Nice weather today.",
+  "t0": 13.852,
+  "t1": 14.737,
+  "f0": 416,
+  "f1": 442
+ },
+ {
+  "text": "Nice weather today.",
+  "t0": 15.752,
+  "t1": 16.673,
+  "f0": 473,
+  "f1": 500
+ },
+ {
+  "text": "Box after box.",
+  "t0": 17.532,
+  "t1": 19.033,
+  "f0": 526,
+  "f1": 571
+ },
+ {
+  "text": "Would you keep reading?",
+  "t0": 19.833,
+  "t1": 20.911,
+  "f0": 595,
+  "f1": 627
+ },
+ {
+  "text": "Then,",
+  "t0": 21.95,
+  "t1": 22.386,
+  "f0": 658,
+  "f1": 672
+ },
+ {
+  "text": "on the last box,",
+  "t0": 22.507,
+  "t1": 23.683,
+  "f0": 675,
+  "f1": 710
+ },
+ {
+  "text": "your words change.",
+  "t0": 23.883,
+  "t1": 25.238,
+  "f0": 716,
+  "f1": 757
+ },
+ {
+  "text": "Thank you for listening.",
+  "t0": 26.231,
+  "t1": 27.292,
+  "f0": 787,
+  "f1": 819
+ },
+ {
+  "text": "You wake up at your desk,",
+  "t0": 28.353,
+  "t1": 29.867,
+  "f0": 851,
+  "f1": 896
+ },
+ {
+  "text": "with your own face.",
+  "t0": 29.867,
+  "t1": 30.877,
+  "f0": 896,
+  "f1": 926
+ },
+ {
+  "text": "On the screen,",
+  "t0": 31.503,
+  "t1": 32.264,
+  "f0": 945,
+  "f1": 968
+ },
+ {
+  "text": "Pip's apron is orange again.",
+  "t0": 32.264,
+  "t1": 34.292,
+  "f0": 968,
+  "f1": 1029
+ },
+ {
+  "text": "Then Pip looks straight out of the screen.",
+  "t0": 34.927,
+  "t1": 37.077,
+  "f0": 1048,
+  "f1": 1112
+ },
+ {
+  "text": "Nice weather today.",
+  "t0": 38.081,
+  "t1": 39.011,
+  "f0": 1142,
+  "f1": 1170
+ },
+ {
+  "text": "And this time,",
+  "t0": 40.012,
+  "t1": 41.325,
+  "f0": 1200,
+  "f1": 1240
+ },
+ {
+  "text": "you don't press skip.",
+  "t0": 41.325,
+  "t1": 43.076,
+  "f0": 1240,
+  "f1": 1292
+ }
+]
