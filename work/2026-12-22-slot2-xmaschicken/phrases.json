@@ -1,0 +1,121 @@
+[
+ {
+  "text": "It's Christmas Eve in Tokyo,",
+  "t0": 0.0,
+  "t1": 1.964,
+  "f0": 0,
+  "f1": 59
+ },
+ {
+  "text": "and you're queuing for fried chicken.",
+  "t0": 2.609,
+  "t1": 4.292,
+  "f0": 78,
+  "f1": 129
+ },
+ {
+  "text": "The line goes out the door.",
+  "t0": 5.184,
+  "t1": 6.965,
+  "f0": 156,
+  "f1": 209
+ },
+ {
+  "text": "Guess how much busier than normal this is.",
+  "t0": 7.947,
+  "t1": 10.531,
+  "f0": 238,
+  "f1": 316
+ },
+ {
+  "text": "Today,",
+  "t0": 11.254,
+  "t1": 11.833,
+  "f0": 338,
+  "f1": 355
+ },
+ {
+  "text": "this one chain sells up to ten times more than on a normal day.",
+  "t0": 11.833,
+  "t1": 16.466,
+  "f0": 355,
+  "f1": 494
+ },
+ {
+  "text": "But less than one percent of people here are Christian.",
+  "t0": 17.306,
+  "t1": 19.796,
+  "f0": 519,
+  "f1": 594
+ },
+ {
+  "text": "So why fried chicken?",
+  "t0": 20.676,
+  "t1": 22.155,
+  "f0": 620,
+  "f1": 665
+ },
+ {
+  "text": "In nineteen seventy-four,",
+  "t0": 23.175,
+  "t1": 25.106,
+  "f0": 695,
+  "f1": 753
+ },
+ {
+  "text": "the chain ran one ad campaign:",
+  "t0": 25.106,
+  "t1": 26.797,
+  "f0": 753,
+  "f1": 804
+ },
+ {
+  "text": "Kentucky for Christmas.",
+  "t0": 27.482,
+  "t1": 29.195,
+  "f0": 824,
+  "f1": 876
+ },
+ {
+  "text": "Even the stories of how it started don't match.",
+  "t0": 30.089,
+  "t1": 32.444,
+  "f0": 903,
+  "f1": 973
+ },
+ {
+  "text": "But fifty-two years later,",
+  "t0": 33.149,
+  "t1": 35.067,
+  "f0": 994,
+  "f1": 1052
+ },
+ {
+  "text": "that bucket is what Christmas tastes like here.",
+  "t0": 35.067,
+  "t1": 38.081,
+  "f0": 1052,
+  "f1": 1142
+ },
+ {
+  "text": "So look at your own Christmas dinner.",
+  "t0": 39.05,
+  "t1": 40.678,
+  "f0": 1172,
+  "f1": 1220
+ },
+ {
+  "text": "Someone decided that once,",
+  "t0": 41.501,
+  "t1": 43.451,
+  "f0": 1245,
+  "f1": 1304
+ },
+ {
+  "text": "too.",
+  "t0": 43.451,
+  "t1": 43.729,
+  "f0": 1304,
+  "f1": 1312
+ }
+]

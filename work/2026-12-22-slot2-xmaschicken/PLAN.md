@@ -11,3 +11,7 @@ Title: "Christmas Dinner in Japan Is Fried Chicken 🍗 #shorts" (known thing in
 9 back at your own table: turkey/roast
 10 push-in on you; twist; music stops.
 Music: festive or cozy (check tools/music_check.py).
+
+## Built 21 Dec (shot plan as made, 1312 frames)
+A you in the queue (hook) · A2 shop front · B crane from the door over the whole queue to you · C "guess" MCU · D counter: 1 bucket vs pyramid of 10 · E 100 pegs, 1 gold · F shrug · G/G2 1974 poster unrolls, words slam on · H three origin bubbles clash · I/I2 city grows 1974→2026 · J Tokyo living room, bucket + strawberry cake · K your own turkey · L gent pops up "MY IDEA!" (joke, no claim) + end card.
+Music: festive ("We Wish you a Merry Christmas", seed 2221), stops at f1245 — Christmas story, preset not in the last 4 videos (chip, lofi, chip, dreamy).
