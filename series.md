@@ -196,3 +196,4 @@ faded objects in a neat grid, each with a grey countdown tag ("12 DAYS"). Vanish
 
 ## Episodes (RECENTLY DELETED)
 - Part 1 · 2026-12-23 · scripted 21 Dec (work/2026-12-23-slot4-deleted1): lamp, left shoe, homework vanish; "best phone ever" (comment prompt: what would you delete first?); STORAGE FULL, no cancel button; it scrolls past your bike and your bed. Cliffhanger: it stops on a photo of you.
+- Part 2 · 2026-12-24 · scripted 22 Dec (work/2026-12-24-slot4-deleted2): your fingers turn into grey squares; you photograph an empty pizza box and drag it to the front of the delete queue, it pops out instead of you (comment prompt: smart or lucky?); in Recently Deleted you restore your lamp, it comes back upside down. Cliffhanger: the last photo, a girl in a pink jacket hugging you, and you've never seen her.
