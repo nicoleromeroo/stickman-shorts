@@ -1,5 +1,5 @@
 {
- "uploaded_count": 129,
+ "uploaded_count": 130,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1033,6 +1033,14 @@
    "mode": "scheduled 2026-12-23T10:30:00Z",
    "publish_at": "2026-12-23T11:30:00+01:00",
    "uploaded_at": "2026-12-22T15:22:02+00:00"
+  },
+  {
+   "tag": "video-20261223-slot2",
+   "video_id": "55wiYzuODn4",
+   "title": "The Twelve Days of Christmas, Delivered to YOU \ud83c\udf81 #shorts",
+   "mode": "scheduled 2026-12-23T15:00:00Z",
+   "publish_at": "2026-12-23T16:00:00+01:00",
+   "uploaded_at": "2026-12-22T20:17:17+00:00"
   }
  ]
 }
