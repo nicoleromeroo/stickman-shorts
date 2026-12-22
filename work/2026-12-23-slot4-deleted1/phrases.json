@@ -1,0 +1,163 @@
+[
+ {
+  "text": "You delete one blurry photo of your lamp.",
+  "t0": 0.0,
+  "t1": 2.574,
+  "f0": 0,
+  "f1": 77
+ },
+ {
+  "text": "And your lamp disappears.",
+  "t0": 3.813,
+  "t1": 5.116,
+  "f0": 114,
+  "f1": 153
+ },
+ {
+  "text": "You check the table.",
+  "t0": 6.172,
+  "t1": 6.939,
+  "f0": 185,
+  "f1": 208
+ },
+ {
+  "text": "Nothing.",
+  "t0": 7.681,
+  "t1": 8.121,
+  "f0": 230,
+  "f1": 244
+ },
+ {
+  "text": "Not even dust.",
+  "t0": 8.512,
+  "t1": 9.39,
+  "f0": 255,
+  "f1": 282
+ },
+ {
+  "text": "So you try it again.",
+  "t0": 10.215,
+  "t1": 11.419,
+  "f0": 306,
+  "f1": 343
+ },
+ {
+  "text": "A photo of your left shoe.",
+  "t0": 11.768,
+  "t1": 13.524,
+  "f0": 353,
+  "f1": 406
+ },
+ {
+  "text": "Gone.",
+  "t0": 14.322,
+  "t1": 14.752,
+  "f0": 430,
+  "f1": 443
+ },
+ {
+  "text": "A photo of your maths homework.",
+  "t0": 15.543,
+  "t1": 18.286,
+  "f0": 466,
+  "f1": 549
+ },
+ {
+  "text": "Gone.",
+  "t0": 19.003,
+  "t1": 19.196,
+  "f0": 570,
+  "f1": 576
+ },
+ {
+  "text": "OK.",
+  "t0": 19.436,
+  "t1": 19.817,
+  "f0": 583,
+  "f1": 595
+ },
+ {
+  "text": "This is the best phone ever.",
+  "t0": 20.106,
+  "t1": 22.137,
+  "f0": 603,
+  "f1": 664
+ },
+ {
+  "text": "What would you delete first?",
+  "t0": 23.021,
+  "t1": 24.312,
+  "f0": 691,
+  "f1": 729
+ },
+ {
+  "text": "Comment it.",
+  "t0": 25.049,
+  "t1": 25.62,
+  "f0": 751,
+  "f1": 769
+ },
+ {
+  "text": "Then your phone buzzes.",
+  "t0": 26.325,
+  "t1": 27.929,
+  "f0": 790,
+  "f1": 838
+ },
+ {
+  "text": "Storage full.",
+  "t0": 28.618,
+  "t1": 29.533,
+  "f0": 859,
+  "f1": 886
+ },
+ {
+  "text": "It wants to delete something by itself.",
+  "t0": 30.165,
+  "t1": 33.798,
+  "f0": 905,
+  "f1": 1014
+ },
+ {
+  "text": "You press cancel.",
+  "t0": 34.472,
+  "t1": 35.778,
+  "f0": 1034,
+  "f1": 1073
+ },
+ {
+  "text": "There is no cancel.",
+  "t0": 36.217,
+  "t1": 37.953,
+  "f0": 1087,
+  "f1": 1139
+ },
+ {
+  "text": "It scrolls past your bike,",
+  "t0": 38.25,
+  "t1": 40.105,
+  "f0": 1148,
+  "f1": 1203
+ },
+ {
+  "text": "past your bed,",
+  "t0": 40.105,
+  "t1": 41.217,
+  "f0": 1203,
+  "f1": 1237
+ },
+ {
+  "text": "and then it stops.",
+  "t0": 42.09,
+  "t1": 42.861,
+  "f0": 1263,
+  "f1": 1286
+ },
+ {
+  "text": "On a photo of you.",
+  "t0": 43.17,
+  "t1": 44.669,
+  "f0": 1295,
+  "f1": 1340
+ }
+]
