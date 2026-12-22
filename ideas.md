@@ -1,6 +1,13 @@
 # Story ideas backlog (Nicole's format) — top = next
 Each card: title, hook (first spoken sentence), twist (last line), why it animates well, true / disputed / legend.
 Re-verify facts before using an idea. Move used ideas to "## Done" with date + slot. Keep ≥10 unused ideas here.
+### T55. The Santa Tracker Started With a Wrong Number
+- **Hook:** "Tonight you can watch Santa fly across a map on your phone. That only exists because a kid dialled the wrong number in nineteen fifty-five."
+- **Twist:** The kid didn't reach Santa. The kid reached a colonel whose whole job was watching the sky over North America. Instead of hanging up, he played along. Seventy-one years later, they're still answering, so go on, check where he is.
+- **Why it animates well:** You in bed on Christmas Eve, a Santa dot crossing a glowing map on your phone → 1955: a newspaper ad with a big phone number, a small kid on a rotary phone, a radar room with a giant wall map and blinking lights, a stern colonel picking up, his face melting into a grin, staff drawing a sleigh on the glass board → today: rooms full of volunteers on phones.
+- **True / Disputed:** Smithsonian Air and Space Museum: "On November 30, 1955, a phone rang on Col. Harry Shoup's desk at Continental Air Defense Command (CONAD)"; Sears ran an ad where Santa said "Call me direct on my telephone"; one caller didn't "be sure and dial the correct number"; in 1958 the new NORAD "continued—and grew—the tradition" (airandspace.si.edu/stories/editorial/why-norad-tracks-santa). Smithsonian Magazine says instead that one published number "contained a typo" and quotes the dialogue from a Mental Floss account (smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/) → Disputed details: say "a wrong number" (covers both), don't quote dialogue, don't say "red phone" or the child's gender. Dated figure only: "As of 2009 … more than 70,000 telephone calls from more than 200 countries" (Smithsonian Magazine). 1955 → 2026 = 71 years. Keep it absurd and warm: say "watching the sky", never attacks, missiles or the Cold War. No NORAD logo or uniforms drawn; Sears in words at most. Christmas seasonal. Post between 22–24 Dec (best 24 Dec, Christmas Eve).
+- used: 2026-12-24 slot2
+
 - T48 What If You Really Got the Twelve Days of Christmas? → 2026-12-23 slot2 (what-if)
 
 ## GEN Z TREND CARDS (Nicole, 1 Dec 2026) — use these first, one per day minimum
@@ -9,12 +16,6 @@ Order = most urgent first (scan of Mon 21 Dec 2026). slot4 is the daily SERIES (
 Each one rides something Gen Z is watching, playing or posting RIGHT NOW. The trend is the door, the true story is the
 video. Hook = YOU + the trend in the first breath. Never draw the show/game/meme itself (drawing rules in CLAUDE.md).
 Pairing limits: max ONE Christmas-seasonal video per day (T17, T29, T31, T37, T40, T48, T49, T50, T55, T58, T61, T62); T40 and T17 (both Dr. Seuss) at least 3 days apart; New Year cards T32, T51, T52, T57, T63, T65 on different days; Marvel-named T16 and T53 at least 3 days apart; gaming T39 not two days in a row with another gaming video.
-
-## T55. The Santa Tracker Started With a Wrong Number
-- **Hook:** "Tonight you can watch Santa fly across a map on your phone. That only exists because a kid dialled the wrong number in nineteen fifty-five."
-- **Twist:** The kid didn't reach Santa. The kid reached a colonel whose whole job was watching the sky over North America. Instead of hanging up, he played along. Seventy-one years later, they're still answering, so go on, check where he is.
-- **Why it animates well:** You in bed on Christmas Eve, a Santa dot crossing a glowing map on your phone → 1955: a newspaper ad with a big phone number, a small kid on a rotary phone, a radar room with a giant wall map and blinking lights, a stern colonel picking up, his face melting into a grin, staff drawing a sleigh on the glass board → today: rooms full of volunteers on phones.
-- **True / Disputed:** Smithsonian Air and Space Museum: "On November 30, 1955, a phone rang on Col. Harry Shoup's desk at Continental Air Defense Command (CONAD)"; Sears ran an ad where Santa said "Call me direct on my telephone"; one caller didn't "be sure and dial the correct number"; in 1958 the new NORAD "continued—and grew—the tradition" (airandspace.si.edu/stories/editorial/why-norad-tracks-santa). Smithsonian Magazine says instead that one published number "contained a typo" and quotes the dialogue from a Mental Floss account (smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/) → Disputed details: say "a wrong number" (covers both), don't quote dialogue, don't say "red phone" or the child's gender. Dated figure only: "As of 2009 … more than 70,000 telephone calls from more than 200 countries" (Smithsonian Magazine). 1955 → 2026 = 71 years. Keep it absurd and warm: say "watching the sky", never attacks, missiles or the Cold War. No NORAD logo or uniforms drawn; Sears in words at most. Christmas seasonal. Post between 22–24 Dec (best 24 Dec, Christmas Eve).
 
 ## T61. Reindeer Eyes Change Colour for Winter
 - **Hook:** "Look a reindeer in the eyes in summer, and they shine gold. Look again at Christmas. They shine blue."
