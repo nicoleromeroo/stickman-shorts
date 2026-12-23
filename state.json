@@ -1,5 +1,5 @@
 {
- "uploaded_count": 130,
+ "uploaded_count": 131,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1041,6 +1041,14 @@
    "mode": "scheduled 2026-12-23T15:00:00Z",
    "publish_at": "2026-12-23T16:00:00+01:00",
    "uploaded_at": "2026-12-22T20:17:17+00:00"
+  },
+  {
+   "tag": "video-20261224-slot4",
+   "video_id": "dKlCw1T6BF4",
+   "title": "RECENTLY DELETED (Part 2) \ud83d\udcf1 #shorts",
+   "mode": "scheduled 2026-12-24T10:30:00Z",
+   "publish_at": "2026-12-24T11:30:00+01:00",
+   "uploaded_at": "2026-12-23T15:16:58+00:00"
   }
  ]
 }
