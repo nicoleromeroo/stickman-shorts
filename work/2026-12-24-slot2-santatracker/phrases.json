@@ -1,0 +1,128 @@
+[
+ {
+  "text": "Tonight you can watch Santa fly across a map on your phone.",
+  "t0": 0.0,
+  "t1": 4.01,
+  "f0": 0,
+  "f1": 120
+ },
+ {
+  "text": "That only exists because of a wrong number in nineteen fifty-five.",
+  "t0": 5.214,
+  "t1": 9.641,
+  "f0": 156,
+  "f1": 289
+ },
+ {
+  "text": "You're a kid in Colorado,",
+  "t0": 11.399,
+  "t1": 13.595,
+  "f0": 342,
+  "f1": 408
+ },
+ {
+  "text": "and a newspaper ad says:",
+  "t0": 13.595,
+  "t1": 15.516,
+  "f0": 408,
+  "f1": 465
+ },
+ {
+  "text": "call Santa.",
+  "t0": 15.516,
+  "t1": 16.339,
+  "f0": 465,
+  "f1": 490
+ },
+ {
+  "text": "But the number in the ad is misprinted.",
+  "t0": 17.328,
+  "t1": 19.462,
+  "f0": 520,
+  "f1": 584
+ },
+ {
+  "text": "The phone rings on the desk of an air force colonel,",
+  "t0": 20.169,
+  "t1": 23.57,
+  "f0": 605,
+  "f1": 707
+ },
+ {
+  "text": "whose job is watching the sky.",
+  "t0": 23.57,
+  "t1": 25.402,
+  "f0": 707,
+  "f1": 762
+ },
+ {
+  "text": "Did he hang up?",
+  "t0": 26.517,
+  "t1": 27.294,
+  "f0": 796,
+  "f1": 819
+ },
+ {
+  "text": "Comment yes or no.",
+  "t0": 28.007,
+  "t1": 29.593,
+  "f0": 840,
+  "f1": 888
+ },
+ {
+  "text": "He didn't.",
+  "t0": 31.162,
+  "t1": 31.673,
+  "f0": 935,
+  "f1": 950
+ },
+ {
+  "text": "He played along,",
+  "t0": 32.229,
+  "t1": 33.297,
+  "f0": 967,
+  "f1": 999
+ },
+ {
+  "text": "and told you where Santa was.",
+  "t0": 33.41,
+  "t1": 35.234,
+  "f0": 1002,
+  "f1": 1057
+ },
+ {
+  "text": "His son says someone even drew a sleigh on the big wall map.",
+  "t0": 36.059,
+  "t1": 39.896,
+  "f0": 1082,
+  "f1": 1197
+ },
+ {
+  "text": "Seventy-one years later,",
+  "t0": 40.877,
+  "t1": 42.9,
+  "f0": 1226,
+  "f1": 1287
+ },
+ {
+  "text": "they're still answering.",
+  "t0": 42.9,
+  "t1": 44.585,
+  "f0": 1287,
+  "f1": 1338
+ },
+ {
+  "text": "So go on.",
+  "t0": 45.591,
+  "t1": 46.335,
+  "f0": 1368,
+  "f1": 1390
+ },
+ {
+  "text": "Check where he is.",
+  "t0": 47.172,
+  "t1": 48.588,
+  "f0": 1415,
+  "f1": 1458
+ }
+]
