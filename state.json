@@ -1,5 +1,5 @@
 {
- "uploaded_count": 131,
+ "uploaded_count": 132,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1049,6 +1049,14 @@
    "mode": "scheduled 2026-12-24T10:30:00Z",
    "publish_at": "2026-12-24T11:30:00+01:00",
    "uploaded_at": "2026-12-23T15:16:58+00:00"
+  },
+  {
+   "tag": "video-20261224-slot2",
+   "video_id": "Yvd9rYExkIg",
+   "title": "The Santa Tracker Started With a Wrong Number \ud83c\udf85 #shorts",
+   "mode": "scheduled 2026-12-24T15:00:00Z",
+   "publish_at": "2026-12-24T16:00:00+01:00",
+   "uploaded_at": "2026-12-23T20:12:02+00:00"
   }
  ]
 }
