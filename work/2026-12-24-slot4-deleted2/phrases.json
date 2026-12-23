@@ -1,0 +1,170 @@
+[
+ {
+  "text": "Your fingers are turning into little grey squares.",
+  "t0": 0.0,
+  "t1": 2.409,
+  "f0": 0,
+  "f1": 72
+ },
+ {
+  "text": "Last time,",
+  "t0": 3.063,
+  "t1": 3.64,
+  "f0": 92,
+  "f1": 109
+ },
+ {
+  "text": "your phone started deleting things,",
+  "t0": 4.024,
+  "t1": 5.708,
+  "f0": 121,
+  "f1": 171
+ },
+ {
+  "text": "and stopped on you.",
+  "t0": 5.892,
+  "t1": 6.863,
+  "f0": 177,
+  "f1": 206
+ },
+ {
+  "text": "You snap a photo of an empty pizza box.",
+  "t0": 7.923,
+  "t1": 10.151,
+  "f0": 238,
+  "f1": 305
+ },
+ {
+  "text": "You drag it to the front of the queue.",
+  "t0": 10.664,
+  "t1": 12.125,
+  "f0": 320,
+  "f1": 364
+ },
+ {
+  "text": "The box blinks,",
+  "t0": 12.78,
+  "t1": 13.571,
+  "f0": 383,
+  "f1": 407
+ },
+ {
+  "text": "and pops out of the world.",
+  "t0": 13.571,
+  "t1": 15.155,
+  "f0": 407,
+  "f1": 455
+ },
+ {
+  "text": "You're back.",
+  "t0": 16.006,
+  "t1": 16.513,
+  "f0": 480,
+  "f1": 495
+ },
+ {
+  "text": "For now.",
+  "t0": 17.093,
+  "t1": 17.525,
+  "f0": 513,
+  "f1": 526
+ },
+ {
+  "text": "Smart or lucky?",
+  "t0": 18.787,
+  "t1": 20.272,
+  "f0": 564,
+  "f1": 608
+ },
+ {
+  "text": "Comment one word.",
+  "t0": 20.785,
+  "t1": 21.758,
+  "f0": 624,
+  "f1": 653
+ },
+ {
+  "text": "Then you see a folder you never opened.",
+  "t0": 22.296,
+  "t1": 24.515,
+  "f0": 669,
+  "f1": 735
+ },
+ {
+  "text": "Recently Deleted.",
+  "t0": 24.927,
+  "t1": 25.925,
+  "f0": 748,
+  "f1": 778
+ },
+ {
+  "text": "There's your lamp.",
+  "t0": 26.729,
+  "t1": 27.436,
+  "f0": 802,
+  "f1": 823
+ },
+ {
+  "text": "You press restore.",
+  "t0": 27.977,
+  "t1": 29.264,
+  "f0": 839,
+  "f1": 878
+ },
+ {
+  "text": "It comes back.",
+  "t0": 29.689,
+  "t1": 30.385,
+  "f0": 891,
+  "f1": 912
+ },
+ {
+  "text": "Upside down.",
+  "t0": 30.733,
+  "t1": 31.501,
+  "f0": 922,
+  "f1": 945
+ },
+ {
+  "text": "At the very bottom,",
+  "t0": 32.312,
+  "t1": 33.66,
+  "f0": 969,
+  "f1": 1010
+ },
+ {
+  "text": "one more photo.",
+  "t0": 33.66,
+  "t1": 34.559,
+  "f0": 1010,
+  "f1": 1037
+ },
+ {
+  "text": "A girl in a pink jacket,",
+  "t0": 35.073,
+  "t1": 36.58,
+  "f0": 1052,
+  "f1": 1097
+ },
+ {
+  "text": "hugging you,",
+  "t0": 36.58,
+  "t1": 37.226,
+  "f0": 1097,
+  "f1": 1117
+ },
+ {
+  "text": "laughing.",
+  "t0": 37.525,
+  "t1": 38.002,
+  "f0": 1126,
+  "f1": 1140
+ },
+ {
+  "text": "You've never seen her in your life.",
+  "t0": 38.737,
+  "t1": 40.438,
+  "f0": 1162,
+  "f1": 1213
+ }
+]
