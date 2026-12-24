@@ -1,5 +1,5 @@
 {
- "uploaded_count": 133,
+ "uploaded_count": 134,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1065,6 +1065,14 @@
    "mode": "scheduled 2026-12-25T10:30:00Z",
    "publish_at": "2026-12-25T11:30:00+01:00",
    "uploaded_at": "2026-12-24T15:23:40+00:00"
+  },
+  {
+   "tag": "video-20261225-slot2",
+   "video_id": "9XjSo8E8hKQ",
+   "title": "Reindeer Eyes Turn Blue for Christmas \ud83e\udd8c #shorts",
+   "mode": "scheduled 2026-12-25T15:00:00Z",
+   "publish_at": "2026-12-25T16:00:00+01:00",
+   "uploaded_at": "2026-12-24T20:10:49+00:00"
   }
  ]
 }
