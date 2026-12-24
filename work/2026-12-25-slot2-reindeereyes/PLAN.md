@@ -9,3 +9,4 @@
 8. You singing with a song-sheet, a big red X over a nose icon.
 9. Twist: push-in on reindeer eyes glowing blue, music stops on "eyes". Last 45 frames "FOLLOW FOR DAILY LORE".
 Music: dreamy or festive (decided at build).
+Music (build): dreamy (Arctic night, nature awe; festive/cozy/synthwave/upbeat were in the last 4 videos), seed 2251, library track "Healing", stops at the twist line f1235. Shots: A/A2 summer forest (golden), B-E + H2-J tundra (polarblue), F-H eye cutaway (void).
