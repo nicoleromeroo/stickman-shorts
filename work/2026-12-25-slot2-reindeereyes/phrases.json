@@ -1,0 +1,121 @@
+[
+ {
+  "text": "Shine a torch at a reindeer in summer,",
+  "t0": 0.0,
+  "t1": 2.804,
+  "f0": 0,
+  "f1": 84
+ },
+ {
+  "text": "and its eyes glow gold.",
+  "t0": 2.804,
+  "t1": 4.206,
+  "f0": 84,
+  "f1": 126
+ },
+ {
+  "text": "At Christmas,",
+  "t0": 4.868,
+  "t1": 5.926,
+  "f0": 146,
+  "f1": 178
+ },
+ {
+  "text": "they glow a different colour.",
+  "t0": 5.926,
+  "t1": 8.748,
+  "f0": 178,
+  "f1": 262
+ },
+ {
+  "text": "Guess:",
+  "t0": 9.389,
+  "t1": 9.738,
+  "f0": 282,
+  "f1": 292
+ },
+ {
+  "text": "red or blue?",
+  "t0": 10.195,
+  "t1": 10.802,
+  "f0": 306,
+  "f1": 324
+ },
+ {
+  "text": "You're in the Arctic in December.",
+  "t0": 11.949,
+  "t1": 13.688,
+  "f0": 358,
+  "f1": 411
+ },
+ {
+  "text": "The sun doesn't rise all day.",
+  "t0": 14.225,
+  "t1": 16.163,
+  "f0": 427,
+  "f1": 485
+ },
+ {
+  "text": "Your torch finds the herd,",
+  "t0": 16.805,
+  "t1": 18.735,
+  "f0": 504,
+  "f1": 562
+ },
+ {
+  "text": "and their eyes shine back deep blue.",
+  "t0": 18.735,
+  "t1": 21.437,
+  "f0": 562,
+  "f1": 643
+ },
+ {
+  "text": "That shine is a mirror at the back of the eye.",
+  "t0": 22.296,
+  "t1": 25.32,
+  "f0": 669,
+  "f1": 760
+ },
+ {
+  "text": "Scientists think the long dark squeezes it tighter,",
+  "t0": 26.036,
+  "t1": 28.362,
+  "f0": 781,
+  "f1": 851
+ },
+ {
+  "text": "until it reflects blue.",
+  "t0": 28.362,
+  "t1": 29.631,
+  "f0": 851,
+  "f1": 889
+ },
+ {
+  "text": "Blue scatters the light around,",
+  "t0": 29.886,
+  "t1": 32.626,
+  "f0": 897,
+  "f1": 979
+ },
+ {
+  "text": "so they seem to see better in the dark.",
+  "t0": 32.626,
+  "t1": 36.539,
+  "f0": 979,
+  "f1": 1096
+ },
+ {
+  "text": "So you've been singing about the wrong body part.",
+  "t0": 37.67,
+  "t1": 40.582,
+  "f0": 1130,
+  "f1": 1217
+ },
+ {
+  "text": "The thing that changes at Christmas is the eyes.",
+  "t0": 41.183,
+  "t1": 44.356,
+  "f0": 1235,
+  "f1": 1331
+ }
+]
