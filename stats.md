@@ -1,4 +1,4 @@
-# Channel stats — 2026-12-25 13:43 UTC
+# Channel stats — 2026-12-25 13:57 UTC
 Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every run: see CLAUDE.md "GROWTH PLAN".
 
 **Subscribers: 90** · total views: 92,816 · videos: 142
@@ -70,3 +70,35 @@ Next goal: 100 subscribers (10 to go)
 | 0 | 78 | 110 % | 1 | 0 | 2026-11-28 | [The Messy Desk That Saved Millions 🧫 #shorts](https://youtu.be/hMCD1eXTCUA) |
 
 Subscribers per 1,000 views (28 days): 1.14
+
+## Newest Shorts (Growth Plan v2 scoreboard; targets: stay >= 60 %, watched >= 75 %)
+
+| published | public views | stay | watched | shares | subs | title |
+|---|---:|---:|---:|---:|---:|---|
+| 2026-12-25 | 178 | - | - | - | - | RECENTLY DELETED (Part 3) 📱 #shorts |
+| 2026-12-24 | 227 | - | - | - | - | The Santa Tracker Started With a Wrong Number 🎅 #shorts |
+| 2026-12-24 | 787 | - | - | - | - | RECENTLY DELETED (Part 2) 📱 #shorts |
+| 2026-12-23 | 1015 | - | - | - | - | The Twelve Days of Christmas, Delivered to YOU 🎁 #shorts |
+| 2026-12-23 | 1028 | - | - | - | - | RECENTLY DELETED (Part 1) 📱 #shorts |
+| 2026-12-22 | 898 | 55 % | 65 % | 0 | 0 | Christmas Dinner in Japan Is Fried Chicken 🍗 #shorts |
+| 2026-12-22 | 92 | 45 % | 56 % | 0 | 0 | NPC (Part 6, Finale) 🎮 #shorts |
+| 2026-12-21 | 1003 | 64 % | 52 % | 0 | 0 | The Shortest Day Doesn't Have the Earliest Sunset 🌅 #shorts |
+| 2026-12-21 | 487 | 47 % | 47 % | 0 | 2 | NPC (Part 5) 🎮 #shorts |
+| 2026-12-20 | 1058 | 59 % | 55 % | 1 | 1 | What If Your Night Lasted 65 Days? 🌙 #shorts |
+| 2026-12-20 | 423 | 53 % | 75 % | 0 | 0 | NPC (Part 4) 🎮 #shorts |
+| 2026-12-19 | 1027 | 54 % | 47 % | 0 | 1 | The Internet Crashed on Its First Word 💻 #shorts |
+| 2026-12-19 | 944 | 44 % | 49 % | 0 | 0 | NPC (Part 3) 🎮 #shorts |
+| 2026-12-18 | 972 | 57 % | 51 % | 0 | 2 | Popcorn Was Banned From Cinemas? 🍿 #shorts |
+| 2026-12-18 | 1035 | 59 % | 42 % | 1 | 1 | NPC (Part 2) 🎮 #shorts |
+| 2026-12-17 | 993 | 52 % | 47 % | 0 | 0 | What If You Got Santa's Job for One Night? 🎅 #shorts |
+| 2026-12-17 | 1009 | 60 % | 61 % | 0 | 1 | NPC (Part 1) 🎮 #shorts |
+| 2026-12-16 | 1072 | 56 % | 65 % | 0 | 0 | Fortnite's Free Mode Was Made in Two Months 🎮 #shorts |
+| 2026-12-16 | 245 | 20 % | 37 % | 0 | 0 | SNOW DAY (Part 6, Finale) ❄️ #shorts |
+| 2026-12-15 | 1048 | 48 % | 74 % | 0 | 6 | Santa's Reindeer Are Probably Girls 🦌 #shorts |
+| 2026-12-15 | 234 | 32 % | 57 % | 0 | 0 | SNOW DAY (Part 5) ❄️ #shorts |
+| 2026-12-14 | 984 | 50 % | 51 % | 0 | 3 | What If You Never Blinked Again? 👁️ #shorts |
+| 2026-12-14 | 178 | 22 % | 57 % | 0 | 1 | SNOW DAY (Part 4) ❄️ #shorts |
+| 2026-12-13 | 1018 | 52 % | 98 % | 0 | 0 | Pokémon Started With a Kid Called Doctor Bug 🪲 #shorts |
+| 2026-12-13 | 138 | 27 % | 28 % | 0 | 0 | SNOW DAY (Part 3) ❄️ #shorts |
+
+Shares per 1,000 views, last 10 videos with data: 0.27 (target 1)
