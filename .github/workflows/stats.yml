@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - "tools/stats.py"
+      - "tools/deep_stats.py"
       - ".github/workflows/stats.yml"
   workflow_dispatch: {}
 
@@ -33,10 +34,12 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python tools/stats.py
+        run: |
+          python tools/stats.py
+          python tools/deep_stats.py || echo "deep stats failed (stats.md is still fine)"
       - name: Commit stats.md
         run: |
           git config --global user.name "shorts-bot"
           git config --global user.email "shorts-bot@users.noreply.github.com"
-          git add stats.md
+          git add stats.md; git add stats_deep.json || true
           git diff --cached --quiet || (git commit -m "channel stats" && git pull --rebase origin main && git push origin HEAD:main)
