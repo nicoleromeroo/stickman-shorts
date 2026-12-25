@@ -161,6 +161,9 @@ const LIGHTS = {
   retro: { az: 32, el: 40, sun: "#ffe0a8", sunI: 1.9, sky: "#e8d8b8", ground: "#b08a60", hemiI: 0.85, amb: 0.34, top: "#8ab4b0", hor: "#f0dcae", fog: [50, 700], card: "#fff0d4", sat: 0.86, gain: 1.0, lift: [0.035, 0.022, 0.01], sunK: 0.2, cloud: P.CLOUD_GOLD },
   radar: { noCloud: true, az: -30, el: 44, sun: "#cfe0ff", sunI: 1.35, sky: "#8aa4d0", ground: "#2a3446", hemiI: 0.8, amb: 0.38, top: "#0a1424", hor: "#16263e", fog: [400, 3000], card: "#e2ecff", sat: 1.0, gain: 1.0, lift: [0.0, 0.012, 0.035], sunK: 0, cloud: P.CLOUD },
   homewarm: { noCloud: true, az: 24, el: 42, sun: "#ffe4bc", sunI: 1.6, sky: "#ffdcb4", ground: "#8a5a50", hemiI: 0.75, amb: 0.36, top: "#2a2440", hor: "#3a3050", fog: [400, 3000], card: "#fff4e6", sat: 1.1, gain: 1.0, lift: [0.02, 0.01, 0.01], sunK: 0, cloud: P.CLOUD },
+  // frostnight = deep blue frost night, bright snow (26 Dec strawberries); frostdawn = low pink-gold sunrise over frost
+  frostnight: { noCloud: true, az: -50, el: 42, sun: "#a8bcff", sunI: 1.05, sky: "#7088d0", ground: "#9aaee0", hemiI: 0.72, amb: 0.24, top: "#040a2c", hor: "#1c3478", fog: [45, 700], card: "#e8eeff", sat: 1.14, gain: 1.04, lift: [0.0, 0.01, 0.04], sunK: 0, cloud: P.CLOUD },
+  frostdawn: { az: 158, el: 8, sun: "#ffb878", sunI: 2.5, sky: "#f4b4c0", ground: "#ecd0c4", hemiI: 0.9, amb: 0.32, top: "#5878cc", hor: "#ffc894", fog: [60, 1000], card: "#fff0e0", sat: 1.16, gain: 1.0, lift: [0.03, 0.015, 0.03], sunK: 1.0, cloud: P.CLOUD_GOLD },
   spacenight: { noCloud: true, az: 70, el: 12, sun: "#fff4dc", sunI: 2.6, sky: "#3a4a8a", ground: "#101028", hemiI: 0.35, amb: 0.14, top: "#03030c", hor: "#070a22", fog: [3000, 6000], card: "#ffffff", sat: 1.1, gain: 1.0, lift: [0.0, 0.0, 0.012], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
 };
 let curLight = null;
@@ -281,6 +284,7 @@ inkMat.toneMapped = false; dofMat.toneMapped = false;
 const ndPass = () => {
   const saved = [];
   scene.traverse((o) => {
+    if (o.isPoints) { saved.push([o, o.material, o.visible]); o.visible = false; return; } // particles: colour pass only
     if (!o.isMesh) return;
     const k = o.userData.kind;
     if (k === "sky" || k === "soft") { saved.push([o, o.material, o.visible]); o.visible = false; return; }
