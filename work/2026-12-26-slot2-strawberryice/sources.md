@@ -1,0 +1,5 @@
+# Sources — frost protection with water (TRUE; characters and the bet are cartoon)
+- University of Minnesota Extension (opened 25 Dec): water freezing on the plants releases heat and keeps blossoms and leaves from dropping to damaging temperatures; must run continuously until temperatures rise above freezing; stopping early can do more damage than not irrigating at all; works down to about 20°F (−7°C). https://extension.umn.edu/agriculture/specialty-crops/commercial-fruit-production/strawberry-farming/protect-strawberries-from-spring-freeze-and-frost
+- UF/IFAS CH182 (search excerpt only, page did not load on 25 Dec — RE-OPEN before the build): heat of fusion; strawberry, fern and citrus nursery growers use sprinklers this way. https://ask.ifas.ufl.edu/publication/ch182
+- University of Georgia B1479 (search excerpt): overhead irrigation is commonly used for blueberry, strawberry and peaches. https://fieldreport.caes.uga.edu/publications/B1479/commercial-freeze-protection-for-fruits-and-vegetables/
+Say in the description: covers over the plants work too, if they stay on; the farmers are cartoon; wind makes sprinkling harder and growers then use more water.

@@ -170,7 +170,7 @@ with coloured roofs, round trees, box clouds. Dialogue = cream panel with dark b
 - Part 6 (FINALE) · 2026-12-22 · scripted 20 Dec (work/2026-12-22-slot4-npc6): cold open: his finger is over SKIP and he doesn't press it (recap: a player has to listen to the end). Pip almost grey; you walk up to him and talk, "Nice weather today." box after box (comment prompt: would you keep reading?); on the last box your words change: "Thank you for listening." You wake up at your desk with your own face; on the screen Pip's apron is orange again; Pip looks straight out of the screen: "Nice weather today." And this time, you don't press skip. End card: FOLLOW FOR THE NEXT SERIES. Next series starts 23 Dec (write its bible first). Video: built 21 Dec, queued as video-20261222-slot4.
 
 
-## Current series: RECENTLY DELETED (6 parts, 23–28 Dec 2026, slot4 11:30) — music preset: `synthwave` (all episodes, fixed for the series)
+## Last series: RECENTLY DELETED (ENDS with Part 4 on 26 Dec, rewritten as the finale; no new series, Growth Plan v2) (was 6 parts, 23–28 Dec 2026, slot4 11:30) — music preset: `synthwave` (all episodes, fixed for the series)
 **Premise:** You delete a photo on your phone, and the thing in it disappears from real life. Funny first ("bye, homework"),
 then the phone says STORAGE FULL and starts deleting by itself. Deleted things aren't gone: they wait in the "Recently
 Deleted" folder, a real place, and every item there has a countdown. PG, no gore; nobody gets hurt, things just turn into

@@ -9,6 +9,20 @@ from stats import creds, ROOT
 START = "2026-11-15"
 
 
+def scoreboard(vids):
+    """Appends the "Newest Shorts" table to stats.md (stay = engaged views / views; '-' = YouTube has no data yet, 2-3 days late)."""
+    rows = sorted(vids.values(), key=lambda v: v["published"], reverse=True)[:25]
+    L = ["", "## Newest Shorts (Growth Plan v2 scoreboard; targets: stay >= 60 %, watched >= 75 %)", "",
+         "| published | public views | stay | watched | shares | subs | title |", "|---|---:|---:|---:|---:|---:|---|"]
+    for v in rows:
+        ok = v.get("views") and v.get("engagedViews")
+        L.append(f"| {v['published'][:10]} | {v['public_views']} | " + (f"{100 * v['engagedViews'] / v['views']:.0f} % | {v['averageViewPercentage']:.0f} % | "
+                 f"{v['shares']} | {v['subscribersGained']}" if ok else "- | - | - | -") + f" | {v['title']} |")
+    last = [v for v in rows if v.get("views")][:10]; n = sum(v["views"] for v in last)
+    if n: L += ["", f"Shares per 1,000 views, last 10 videos with data: {1000 * sum(v['shares'] for v in last) / n:.2f} (target 1)"]
+    open(os.path.join(ROOT, "stats.md"), "a", encoding="utf-8").write("\n".join(L) + "\n")
+
+
 def main():
     from googleapiclient.discovery import build
     c = creds()
@@ -66,6 +80,7 @@ def main():
     out["subscribed"] = q(metrics="views,averageViewPercentage", dimensions="subscribedStatus")
     out["errors"] = errors[:20]
     json.dump(out, open(os.path.join(ROOT, "stats_deep.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+    scoreboard(vids)
     print("videos", len(vids), "errors", len(errors), errors[:3])
 
 

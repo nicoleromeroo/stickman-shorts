@@ -23,3 +23,5 @@ work/*/voice.mp3
 engine3d/node_modules/
 examples3d/*/frames/
 examples3d/*/stills/
+!work/*/frame0.jpg
+work/*/voice_raw.mp3

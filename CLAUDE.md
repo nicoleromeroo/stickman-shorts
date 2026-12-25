@@ -9,44 +9,71 @@ name instead; an existing file is never overwritten. The old 2D stickman engine 
 voice are retired: never make stickman videos or use any other voice. Work autonomously; nobody is watching. Quality and truth beat
 speed: queue fewer videos rather than a bad one.
 
-## GROWTH PLAN (Nicole, 8 Dec 2026) — this section wins over older rules below
-Goal: **100 subscribers (by ~15 Dec) → 500 → 1,000, and 100,000 views.** On 8 Dec the channel had 67 subscribers and 109
-Shorts; most videos stop at ~1K views and only ~1 in 300 viewers subscribes. Everything below is about turning viewers into
-subscribers. Organic growth only: never buy, trade or fake subscribers/views/comments (sub4sub, bots, comment spam).
-1. **Read `stats.md` at the start of every run** (written daily by the "Channel stats" Action). Sort your choice of the next
-   stories by what won *subscribers*, not only views. If one topic/format clearly wins (e.g. games, songs, pets), give it
-   more slots; if one keeps losing, stop it. Write a one-line "stats takeaway" in the run summary.
-2. **Known-thing rule (from the 8 Dec view counts):** videos about something the viewer already knows did ~10× better
-   (Mario's name 998, cat meow 1.1K, sad piano song 1K, zombie ants 1K, Christmas No. 1 1.1K, beard tax 1.1K) than
-   unknown history (warship 85, Australia's bird war 54, first chatbot 40, cat railway 4). The **title must name the known
-   thing in its first 4 words** (a game, song, film, animal, food, app, holiday, school, sleep, your body) and the hook
-   must reach it in the first sentence. A story with no known thing in it is not used, however good it is (the fiction series in point 5 is exempt).
-3. **Subscribe end card, every video:** HUD text on the last 45 frames (1.5 s), top third, replacing other HUD text:
-   `FOLLOW FOR DAILY LORE` (size like the hook words, yellow, box). Not spoken: the spoken last line stays the twist.
-4. **Description line 2, every video** (line 1 stays the comment question):
-   `New lore every day → https://www.youtube.com/@nuggetsofknowledgee?sub_confirmation=1`
-5. **Formats by subscriber data (stats.md, 28 days to 8 Dec)** — subscribers per video: **series episodes 3.2**
-   (RESPAWN 1–5 alone brought 20 of the channel's subscribers), what-if / pick-one 1.8, Nov facts/myths/gaming 1.0,
-   one-off story shorts since 28 Nov only 0.6 (also the fewest views). So from the first day that has no scripts yet (11 Dec; 9 + 10 Dec are already scripted, keep them):
-   - **slot4 (11:30) = the daily SERIES episode.** Step 1b ("SERIES slot") is active again with these changes: 3D engine and
-     Jarnathan voice as everywhere; 5–7 episodes, ~40–50 s; Ep 1 hook = YOU dropped into the situation in the first second
-     (RESPAWN/LOW BATTERY style: second person, survival/mystery/game-world, PG); every episode ends on a cliffhanger with
-     HUD `PART <N+1> TOMORROW`, the final one with `FOLLOW FOR THE NEXT SERIES`. Description line 2 of every episode from 2 on:
-     `Part 1: https://youtu.be/<id>` (id from `state.json`). Write the bible in `series.md` before Ep 1, and start the next
-     series the day after a finale. THE LAST BUS stays closed; start a new one. If a series' Ep 2–3 get less than half of
-     Ep 1's views in stats.md, wrap it up in the next 1–2 episodes.
-   - **slot2 (16:00) = YOU-video rotating: what-if / pick-one → myth-flip → known-thing story** (one per day in that order).
-     The known-thing rule (point 2) applies to all three; what-ifs follow the paused-format rules for real numbers.
-   - Trend cards from `ideas.md` still feed slot2 when one fits; they no longer have to fill both slots.
-6. **Weekly check (Monday runs):** compare subscribers in `stats.md` with the goal. Behind plan → say so in the summary
-   with the 2 changes you'll make. 500 reached → the next stage needs ~3M Shorts views in 90 days for the Partner
-   Program, so shift weight to the formats with the best views per video.
+## GROWTH PLAN v2 (25 Dec 2026) — this section wins over EVERY older rule below
+Goal: break the ~1,000-view ceiling first (one Short > 3,000, then > 10,000), then 100 → 500 → 1,000 subscribers.
+Organic growth only: never buy, trade or fake subscribers/views/comments.
+
+**What our own 123 Shorts showed (15 Nov–22 Dec, `stats_deep.json` + Studio):**
+- YouTube shows almost every Short to ~1,000 strangers, then stops. Best ever 2,091 views. Studio: 53.8 % stayed, 46.2 % swiped away (28 days).
+- The audience is NOT Gen Z: 13–24 is about a third, **25–44 more than half**; 28 % of watch time is on TV, 97 % are new viewers, US first.
+- Part 1 of a series ≈ 1,000 views, Part 3 and later ≈ 240. Shares: 0.2 per 1,000 views.
+- Almost every first frame was the same: a calm kid standing with a phone and big yellow text on top.
+- Viewers leave fastest from second 4 to 20 (setup). "Comment… / guess…" lines lose them ~1.5–2× faster than other lines.
+- 2.2 words per second with 24 % silence; the winning channels speak at ~2.8 words per second without gaps.
+
+**What works in almost our exact cartoon style (checked 25 Dec, Nicole's examples):** Segment Zero (56 Shorts, median ~317K views, 22 above 1M) and
+What If history. The second one is a natural experiment: its second-person cliffhanger series and what-ifs got ~3K views each; after it switched to
+"why is this thing built so strangely" stories the median went to ~29K, with five above 2M. So: no more YOU videos, no series, no trivia.
+
+1. **One lane: "It looks stupid. Then it works."** One person builds, drives or does something that looks wrong; someone laughs; then the weather, the
+   hill, the weight or the night shows why it was right. Real engineering, machines, roads, buildings, ships, farms, rescue work: big things
+   people pass in real life. Third person, present tense ("She sprays…", "He cuts…"). Take the **LANE CARDS** at the top of `ideas.md`, top first.
+   No series, no what-ifs, no celebrity / film / game / song facts, no Gen Z trend hooks, no seasonal trivia (winter as a setting is great).
+2. **Story shape (every video):**
+   a) Line 1: the strange act, happening right now, on purpose. No name, no year, no question. b) What it costs or risks. c) The rival laughs, with ONE quotable joke.
+   d) The rival's normal way wins first. e) Conditions get worse in steps (three gusts, three hills, midnight → 3 AM → sunrise). f) One kitchen-table
+   comparison that explains it ("ever carried an umbrella in a storm?"), max two sentences. g) The strange thing works on screen, the normal one fails.
+   h) **Last line = the rival's joke turned back on him.** Video ends on that word.
+3. **One question stays open until the last third.** Never explain the trick early. Every line is something you can SEE happening; a line that only informs is deleted.
+4. **Frame 0 = the strange act itself, big and moving, in a rich, bright, wide place** (machine or object fills the frame, person small or busy beside it).
+   NO hook text on top, NO character posing, NO phone. A stranger must think "why would anyone do that?" with the sound off. Save it as `work/<dir>/frame0.jpg`,
+   run `python3 tools/first_frames.py work/<dir>` and look: if it resembles a neighbour or isn't strange, redo the shot. Commit frame0.jpg.
+5. **Spend the effort on the world:** the machine/object is the star and must be built in detail and really work (parts turn, bend, slide, freeze). Foreground,
+   middle and background in every wide shot, saturated daylight or a strong night light, particles (snow, dust, sparks, spray). New set and new main colour every video.
+   A cut or clear camera change at least every ~2.5 s, something moving in every shot.
+6. **Word captions, every video:** `python3 tools/captions.py work/<dir>` after timing.py, then in story.js `import { capAt } from "./captions.js"` and return
+   `capAt(f)` from hudAt. White, 1–3 words, centre of the frame. No other HUD text except a rare number or label, and the end card.
+7. **No comment question, no "guess", no "comment", no recap, no "you see, scientists…".**
+8. **Voice pace:** after copying the mp3 run `python3 tools/tighten_voice.py work/<dir>/voice.mp3` (pauses ≤ 0.22 s and 6 % faster, same pitch), THEN timing.py.
+   This replaces "never edit or re-time the voice".
+9. **Length 40–60 s, 110–150 words.**
+10. **End card** `FOLLOW FOR DAILY LORE` only on the last 24 frames, smaller (size 90), top third, never over the final gag. Not spoken.
+11. **Our own stories:** never use a topic, title pattern or line from Segment Zero, What If history or any other channel (list of taken topics in `ideas.md`). Study
+    shape and craft only. YouTube refuses to monetise channels whose videos feel interchangeable: vary hero (women and men, ages, jobs), place, century, kind of
+    test and kind of ending; titles without a fixed formula, never two in a row starting with the same word.
+12. **Titles** 4–8 words naming the strange act ("She Watered Her Strawberries in a Freeze"). Description: line 1 what happens and why it works (unique, concrete), line 2
+    `New lore every day → https://www.youtube.com/@nuggetsofknowledgee?sub_confirmation=1`, then what is cartoon and what is real, sources, music credit.
+13. **Truth:** the mechanism must be real and sourced from pages you opened; the characters and the bet are cartoon and the description says so. Nobody gets hurt.
+    If the rival's way works too in real life, say so in the description. Never invent a real person, date, number or quote.
+
+**From 27 Dec: ONE video a day (slot2, 16:00), twice the work in it.** More uploads did not bring more views; one great video can. Two runs share it:
+- **15:40 run = make it:** script for the day after tomorrow (research + voice), then tomorrow's video: set, machine, all shots, stills sheet, first-frame check. Commit `web/`, PLAN.md and frame0.jpg.
+  Do not queue. Note at the end of PLAN.md what still looks weak.
+- **20:40 run = make it better, then ship:** look at the stills as a bored stranger with a thumb on the screen; list the 3 weakest moments, fix them, then sound, full render, QA, queue, upload.
+  If the 15:40 run left nothing, build the whole video.
+- Exception 25 Dec: the 15:40 run builds and queues 26 Dec slot4 (RECENTLY DELETED finale), the 20:40 run builds and queues 26 Dec slot2 (strawberries). slot4 is retired afterwards.
+
+**Scoreboard:** read `stats.md` → "Newest Shorts" every run (numbers arrive 2–3 days late). Target per video: stay ≥ 60 %, watched ≥ 75 %.
+- stay < 55 % → frame 0 / line 1 failed: say why, change that next time. · stay fine, watched < 65 % → the middle explains too much or shows too little.
+- any Short > 3,000 → note frame 0, line 1 and the joke under "What worked" at the top of `topics_log.md`.
+**Decision point: 10 Jan 2027** (about 14 lane videos). If no Short has passed 3,000 views and the median stay rate is not above 57 %, tell Nicole plainly that this test
+failed, what the numbers say, and propose the next one instead of carrying on.
 
 ## Schedule (Europe/Berlin) — 2 STORY slots per day (Nicole, 1 Dec 2026)
 | slot tag | time  | format | priority |
 |---|---|---|---|
-| slot4 | 11:30 | STORY — one surprising true story (history / science / animals / inventions), twist ending | 1 |
-| slot2 | 16:00 | STORY — same format, different era and theme than slot4 | 2 |
+| slot2 | 16:00 | LANE video (Growth Plan v2), the only video of the day | 1 |
+| slot4 | 11:30 | retired from 27 Dec 2026 on | – |
 - slot3 (20:00) is retired from 2 Dec 2026 on: don't write scripts or build videos for slot3 any more. Scripts already
   written for 2 Dec slot3 stay unused (their idea can go back into `ideas.md`).
 - **Nicole, 28 Nov:** every video is a "story short" like `ideas.md` and `examples3d/eiffel/` ("The Man Who Sold the Eiffel
@@ -55,7 +82,7 @@ subscribers. Organic growth only: never buy, trade or fake subscribers/views/com
 - `publish_at` is ISO 8601 with the Berlin offset (`+01:00`, summer `+02:00`).
 - Before pushing anything, `git pull --rebase` (the other run may have pushed in between).
 
-## Gen Z first (Nicole, 1 Dec 2026 — views dropped after the switch to old history stories)
+## Gen Z first (REPLACED by Growth Plan v2, reference only) (Nicole, 1 Dec 2026 — views dropped after the switch to old history stories)
 - **Both daily videos come from the "GEN Z TREND CARDS" at the top of `ideas.md`** (most urgent first, respect each
   card's "post between" window). Those cards are refreshed every Mon/Wed/Fri by the scheduled "Gen Z trend scan", which
   also writes `trends.md` (the ranked worldwide Gen Z trends with sources). Read `trends.md` at the start of every run.
@@ -68,7 +95,7 @@ subscribers. Organic growth only: never buy, trade or fake subscribers/views/com
 - Still off-limits: politics (conscription, elections, protests, wars), mental-health advice, anything about real living
   private people. The show/game/meme is named in words only, never drawn.
 
-## Every video is a YOU video (Nicole, 2 Dec 2026 — "the logic of YOU videos, not fact videos")
+## Every video is a YOU video (REPLACED by Growth Plan v2, reference only) (Nicole, 2 Dec 2026 — "the logic of YOU videos, not fact videos")
 - **The viewer is the main character from the first line to the last.** Second person all the way ("you", "your"), present
   tense, inside a situation from the viewer's life (phone, class, bed at 2 AM, a song stuck in your head, laughing in class).
   Not a narrator reading out a fact story with "you" only in the hook.
@@ -86,7 +113,7 @@ subscribers. Organic growth only: never buy, trade or fake subscribers/views/com
 - Example rewrite (4 Dec slot2): `work/2026-12-04-slot2-laughter/script.txt`.
 
 ## How a run works (in this order)
-1. **Scripts (Stage A):** make sure scripts exist for **tomorrow and the day after** (Berlin dates). For each missing slot of
+1. **Scripts (Stage A):** make sure scripts exist for **tomorrow and the day after** (Berlin dates; from 27 Dec only slot2). For each missing slot of
    those days: pick the story (Step 1), research + fact-check (Step 2), write the script (Step 3), and create
    `work/<YYYY-MM-DD>-<slot>-<slug>/` with `script.txt` (exactly the words to speak, one sentence per line, nothing else),
    `sources.md` (URLs, the facts used, True / Disputed / Legend) and a short `PLAN.md` (visual idea per sentence).
@@ -97,8 +124,8 @@ subscribers. Organic growth only: never buy, trade or fake subscribers/views/com
    ("NOT ENOUGH CREDITS", "voice not found", 401) and report it to Nicole; never fall back to another voice.
 3. **Build (Stage B):** a slot is buildable when its `script.txt` and its mp3 in `voice_inbox/` exist (also accept .wav/.m4a
    and names like `20261129_slot3`) and `video-<YYYYMMDD>-slot<N>` is neither on the `queue` branch nor in `state.json`.
-   Build **tomorrow's slots first, then the day after's**, in priority order, **exactly 1 video per run** (the 15:40 run and the 20:40 run each build one → 2 per day); don't start a new video
-   after the run has been going ~2.5 hours. Copy the mp3 to `work/<dir>/voice.mp3`. Never edit or re-time the voice.
+   Build **tomorrow's slots first, then the day after's**, in priority order, **1 video per day, shared by the two runs as described in Growth Plan v2**; don't start a new video
+   after the run has been going ~2.5 hours. Copy the mp3 to `work/<dir>/voice.mp3`, then run `python3 tools/tighten_voice.py work/<dir>/voice.mp3` (Growth Plan v2, point 8).
 4. **Missing videos:** if a slot of tomorrow still has no video at the end of the 20:40 run, say so clearly in the summary
    ("29 Nov slot3 not made: …") with the reason.
 - Credits: model `eleven_v3` (Nicole picked it from test clips, 28 Nov; ~1 credit per character, ~600 per video). Nicole is on the
@@ -246,7 +273,7 @@ bash engine3d/setup.sh    # three.js + Playwright for the 3D engine
 - **Gen Z / Gen Alpha interests first:** phones, social media, gaming, school, sleep, creators/YouTube,
   AI, money for things *they* buy (phones, sneakers, games, food), "what if" scenarios, gross/awe facts.
   Adult topics (heating bills, pensions, taxes) only with a teen angle.
-- **Length 30–45 s** (up to 50 s). 9–14 short sentences. Open a loop early, pay it off at the end.
+- **Length 40–60 s, 110–150 words (Growth Plan v2).** Open a loop early, pay it off at the end.
 - The ElevenLabs voice (eleven_v3) speaks only ~2.0 words/s incl. the pauses between lines (measured 28 Nov: 124 words = 62 s): 45 s ≈ 90 words, 50 s ≈ 100 words max.
   Plain text, one sentence per line, no stage directions, no emoji, no brackets.
 - **Story structure (every video, told to YOU in second person, see "Every video is a YOU video"):** 1) Hook: the absurd fact about you or your world, sentence 1, no setup. 2) Setting in 1–2 lines: when, where,
@@ -255,7 +282,7 @@ bash engine3d/setup.sh    # three.js + Playwright for the 3D engine
   the last words of the video. Never describe what the viewer already sees.
 - Numbers written as words in script.txt so the voice says them right; spell acronyms "P O V".
 - Good references: `examples3d/eiffel/script.txt` (hook → setting → escalation → pivot → ironic twist as the last words).
-- **Comment prompt (Nicole, 16 Nov), every video:** one honest question answerable in one word: A or B, a number
+- **Comment prompt — RETIRED 25 Dec by Growth Plan v2 point 7 (cost retention, brought almost no comments). Old rule:** one honest question answerable in one word: A or B, a number
   guess, yes/no, "comment 1, 2 or 3". Guess-type questions go early, before the reveal ("Guess before the end"); opinion
   questions ("Agree or disagree?", "Would you?") go in the last line. Show it as HUD text too (`hudAt`, Step 4), and make it the
   first line of the description. Mild controversy only if it is true ("most people get this wrong" must be a fact);
@@ -293,7 +320,7 @@ of a run. Copy the example's `index.html` unchanged; write `world.js`, `story.js
    d·tan(v/2)·0.5625 (4 m at fov 40 → ±0.8 m), so stage characters in depth, not side by side.
 6. **HUD text (`hudAt(f)`):** `[{text, y, size, color, alpha, box}]` drawn in Luckiest Guy with a dark outline. Use it for
    the ≤5 big hook words on frame 0 (they stay ~2 s), the comment question, finance footnotes/assumptions and the series
-   end card ("PART <N+1> TOMORROW" / "THE END"). No running captions. Keep text in the top third, never over faces.
+   end card ("PART <N+1> TOMORROW" / "THE END"). (Growth Plan v2: running word captions are now required, hook words are gone.)
 7. **Look check (mandatory):** render stills at each shot's middle plus key beats:
    `node engine3d/render.mjs work/<dir>/web work/<dir>/stills "5,60,..." 1` then
    `python3 engine3d/sheet.py work/<dir>/stills work/<dir>/stills/sheet.jpg 6` and look at it with Read. Fix: characters cut by
@@ -336,11 +363,11 @@ of a run. Copy the example's `index.html` unchanged; write `world.js`, `story.js
   Never use the same preset twice in a row, and use a new seed every video. Write the chosen preset and why in PLAN.md and
   add `| music: <preset>` at the end of the video's topics_log line. The series keeps its fixed preset.
 - Levels are fixed by `engine3d/mix.py` (Nicole, 2 Dec: music at **5 %** of the voice level, −26 dB gated RMS (was 10 %); SFX ~15 % with
-  peaks capped at 0.35× the voice peak — the voice must be easy to follow). Never raise them. Never edit or re-time Nicole's voice.
+  peaks capped at 0.35× the voice peak — the voice must be easy to follow). Never raise them. The voice is only changed by `tools/tighten_voice.py` (shorter pauses).
 - `bash engine3d/build.sh work/<dir>` renders all frames (resumable), mixes, masters to ~−14 LUFS and writes
   `work/<dir>/final.mp4` + `qa_sheet.jpg`. Look at the QA sheet; frozen spans ≥0.4 s or black frames need a fix.
   Run the render with Bash `run_in_background` and poll it (it takes ~30–45 min for 40 s); don't run other heavy jobs meanwhile.
-- Check: duration 28–55 s, 1080×1920, audio present.
+- Check: duration 35–62 s, 1080×1920, audio present.
 
 ## Step 6 — metadata (`work/<dir>/meta.json`)
 ```json

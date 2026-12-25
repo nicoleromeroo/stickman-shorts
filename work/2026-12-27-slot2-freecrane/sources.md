@@ -1,0 +1,4 @@
+# Sources — tower cranes left in free slew (TRUE; characters and the bet are cartoon)
+- UK HSE safety bulletin, Feb 2014 (opened 25 Dec): luffing jib cranes left unattended must be in free slew so they can weathervane; with the slew brake engaged they may not turn freely in high wind, which can put very high loadings on the crane and lead to collapse of the jib or the whole crane. https://www.hse.gov.uk/safetybulletins/luffing-jib-tower-cranes.htm
+- UK HSE RR1172 (search excerpt, RE-OPEN before the build): out of service, the slewing brake must be released so the jib lines up with the wind. https://www.hse.gov.uk/research/rrhtm/rr1172.htm
+Say in the description: on real sites leaving the crane free to turn is a safety rule; never mention real accidents. Nobody is in the garden or on the street when it falls.
