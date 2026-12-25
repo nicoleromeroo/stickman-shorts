@@ -1,5 +1,5 @@
 {
- "uploaded_count": 135,
+ "uploaded_count": 136,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1081,6 +1081,14 @@
    "mode": "scheduled 2026-12-26T10:30:00Z",
    "publish_at": "2026-12-26T11:30:00+01:00",
    "uploaded_at": "2026-12-25T15:17:11+00:00"
+  },
+  {
+   "tag": "video-20261226-slot2",
+   "video_id": "fTEXXhFO-8E",
+   "title": "She Watered Her Strawberries in a Freeze \ud83c\udf53 #shorts",
+   "mode": "scheduled 2026-12-26T15:00:00Z",
+   "publish_at": "2026-12-26T16:00:00+01:00",
+   "uploaded_at": "2026-12-25T20:36:09+00:00"
   }
  ]
 }
