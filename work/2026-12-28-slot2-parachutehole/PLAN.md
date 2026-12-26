@@ -1,0 +1,8 @@
+# She Cut a Hole in Her Parachute — 28 Dec slot2, LANE video (N4)
+Suggested title: `She Cut a Hole in Her Parachute 🪂 #shorts` (previous title starts "He Took…" → different first word ✔)
+Hero: woman ~60, silver bob, orange jumpsuit, round goggles. Rival: man ~30, beard, teal jumpsuit, takeaway coffee.
+World: bright summer morning, hot-air balloon (striped red/yellow) high over a turquoise lake, green fields, a wooden dock, a little rowing boat. Main colour: turquoise + orange (new; crane = storm purple, strawberries = frost blue).
+Star: two round canopies that really move: hers (orange) with a visible vent hole and a stream of air particles through it; his (teal, solid) swinging as a pendulum with growing amplitude, air puffs spilling from alternating edges.
+Frame 0: close on big scissors cutting through the orange canopy spread on the basket floor, the hole opening, fabric flapping, balloon burner flame above, clouds and lake far below. No text.
+Per line: 1 scissors cut · 2 straps on, climbs into the basket (wide: balloon over lake) · 3 rival's coffee slips · 4 rival laughs (the joke) · 5 both jump from the basket, wide · 6 his bursts open big · 7 hers: look up through the hole at the sky · 8 his swings L/R · 9 big pendulum, fairground swing insert · 10 soup bowl insert slopping · 11 side view, air puffs spilling from his edges · 12 hers: particle column through the vent · 13 she descends straight · 14 he swings out over water · 15 she lands on the dock · 16 SPLASH · 17 he floats, looks at her rowing boat; she rows over.
+Music: check rotation (quirky / upbeat). SFX: scissors snip, burner roar, whoosh, canopy whump, creak of swing, slosh, splash, birds.
