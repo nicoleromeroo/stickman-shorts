@@ -164,6 +164,10 @@ const LIGHTS = {
   // frostnight = deep blue frost night, bright snow (26 Dec strawberries); frostdawn = low pink-gold sunrise over frost
   frostnight: { noCloud: true, az: -50, el: 42, sun: "#a8bcff", sunI: 1.05, sky: "#7088d0", ground: "#9aaee0", hemiI: 0.72, amb: 0.24, top: "#040a2c", hor: "#1c3478", fog: [45, 700], card: "#e8eeff", sat: 1.14, gain: 1.04, lift: [0.0, 0.01, 0.04], sunK: 0, cloud: P.CLOUD },
   frostdawn: { az: 158, el: 8, sun: "#ffb878", sunI: 2.5, sky: "#f4b4c0", ground: "#ecd0c4", hemiI: 0.9, amb: 0.32, top: "#5878cc", hor: "#ffc894", fog: [60, 1000], card: "#fff0e0", sat: 1.16, gain: 1.0, lift: [0.03, 0.015, 0.03], sunK: 1.0, cloud: P.CLOUD_GOLD },
+  // storm = purple-green storm afternoon (27 Dec free-slew crane); stormdark = the night peak; washed = clear blue morning after the storm
+  storm: { az: 75, el: 38, sun: "#e4dcff", sunI: 1.45, sky: "#9a8ec8", ground: "#5a6a4a", hemiI: 0.9, amb: 0.34, top: "#2c1f5a", hor: "#8aa088", fog: [60, 900], card: "#f2eeff", sat: 1.12, gain: 1.0, lift: [0.01, 0.01, 0.035], sunK: 0, cloud: { lit: "#8a7ab0", mid: "#5e4f8a", shade: "#3a2e66" } },
+  stormdark: { az: 70, el: 42, sun: "#c8c4ff", sunI: 1.2, sky: "#6a62a8", ground: "#3a4434", hemiI: 0.85, amb: 0.32, top: "#120a30", hor: "#4a5a66", fog: [45, 700], card: "#dedcff", sat: 1.08, gain: 1.0, lift: [0.0, 0.01, 0.045], sunK: 0, cloud: { lit: "#5a4e8a", mid: "#3e3470", shade: "#261e50" } },
+  washed: { az: 120, el: 24, sun: "#fff0d0", sunI: 2.3, sky: "#c4dcff", ground: "#a8b878", hemiI: 0.9, amb: 0.3, top: "#3a86e0", hor: "#d8ecff", fog: [80, 1300], card: "#fffaf0", sat: 1.14, gain: 1.0, lift: [0.01, 0.012, 0.025], sunK: 0.8, cloud: P.CLOUD },
   spacenight: { noCloud: true, az: 70, el: 12, sun: "#fff4dc", sunI: 2.6, sky: "#3a4a8a", ground: "#101028", hemiI: 0.35, amb: 0.14, top: "#03030c", hor: "#070a22", fog: [3000, 6000], card: "#ffffff", sat: 1.1, gain: 1.0, lift: [0.0, 0.0, 0.012], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
 };
 let curLight = null;

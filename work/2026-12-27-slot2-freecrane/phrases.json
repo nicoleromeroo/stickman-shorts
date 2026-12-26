@@ -1,0 +1,191 @@
+[
+ {
+  "text": "A storm is coming,",
+  "t0": 0.0,
+  "t1": 1.15,
+  "f0": 0,
+  "f1": 34
+ },
+ {
+  "text": "and he just took the brakes off his giant crane.",
+  "t0": 1.503,
+  "t1": 4.587,
+  "f0": 45,
+  "f1": 138
+ },
+ {
+  "text": "Then he climbs down,",
+  "t0": 4.803,
+  "t1": 5.733,
+  "f0": 144,
+  "f1": 172
+ },
+ {
+  "text": "and goes home for dinner.",
+  "t0": 5.733,
+  "t1": 7.129,
+  "f0": 172,
+  "f1": 214
+ },
+ {
+  "text": "The builder across the street locks his crane so tight,",
+  "t0": 7.372,
+  "t1": 10.367,
+  "f0": 221,
+  "f1": 311
+ },
+ {
+  "text": "it couldn't turn if it wanted to.",
+  "t0": 10.367,
+  "t1": 12.364,
+  "f0": 311,
+  "f1": 371
+ },
+ {
+  "text": "That thing will be in my garden by morning,",
+  "t0": 12.583,
+  "t1": 15.396,
+  "f0": 377,
+  "f1": 462
+ },
+ {
+  "text": "he yells.",
+  "t0": 15.396,
+  "t1": 15.907,
+  "f0": 462,
+  "f1": 477
+ },
+ {
+  "text": "The first gust hits.",
+  "t0": 16.11,
+  "t1": 17.661,
+  "f0": 483,
+  "f1": 530
+ },
+ {
+  "text": "The locked crane doesn't move an inch.",
+  "t0": 17.853,
+  "t1": 19.852,
+  "f0": 536,
+  "f1": 596
+ },
+ {
+  "text": "The loose one swings around like a confused giraffe.",
+  "t0": 19.965,
+  "t1": 23.301,
+  "f0": 599,
+  "f1": 699
+ },
+ {
+  "text": "The second gust is harder.",
+  "t0": 23.301,
+  "t1": 25.098,
+  "f0": 699,
+  "f1": 753
+ },
+ {
+  "text": "But the loose one has already turned its back to the wind.",
+  "t0": 25.236,
+  "t1": 28.616,
+  "f0": 757,
+  "f1": 858
+ },
+ {
+  "text": "Ever carried an umbrella in a storm?",
+  "t0": 28.616,
+  "t1": 31.095,
+  "f0": 858,
+  "f1": 933
+ },
+ {
+  "text": "Sideways,",
+  "t0": 31.543,
+  "t1": 32.254,
+  "f0": 946,
+  "f1": 968
+ },
+ {
+  "text": "it drags you down the road.",
+  "t0": 32.254,
+  "t1": 33.677,
+  "f0": 968,
+  "f1": 1010
+ },
+ {
+  "text": "Point it with the wind,",
+  "t0": 33.892,
+  "t1": 35.361,
+  "f0": 1017,
+  "f1": 1061
+ },
+ {
+  "text": "and it almost disappears.",
+  "t0": 35.361,
+  "t1": 37.417,
+  "f0": 1061,
+  "f1": 1123
+ },
+ {
+  "text": "Then the third gust.",
+  "t0": 37.538,
+  "t1": 38.63,
+  "f0": 1126,
+  "f1": 1159
+ },
+ {
+  "text": "The loose arm just follows it.",
+  "t0": 38.885,
+  "t1": 40.788,
+  "f0": 1167,
+  "f1": 1224
+ },
+ {
+  "text": "The locked one takes the whole storm from the side.",
+  "t0": 40.979,
+  "t1": 43.962,
+  "f0": 1229,
+  "f1": 1319
+ },
+ {
+  "text": "And it starts to bend.",
+  "t0": 44.385,
+  "t1": 45.661,
+  "f0": 1332,
+  "f1": 1370
+ },
+ {
+  "text": "In the morning,",
+  "t0": 45.871,
+  "t1": 46.715,
+  "f0": 1376,
+  "f1": 1401
+ },
+ {
+  "text": "the builder opens his curtains.",
+  "t0": 46.715,
+  "t1": 48.402,
+  "f0": 1401,
+  "f1": 1452
+ },
+ {
+  "text": "He was right.",
+  "t0": 48.62,
+  "t1": 49.379,
+  "f0": 1459,
+  "f1": 1481
+ },
+ {
+  "text": "There is a crane in his garden.",
+  "t0": 49.589,
+  "t1": 51.413,
+  "f0": 1488,
+  "f1": 1542
+ },
+ {
+  "text": "It's his.",
+  "t0": 51.674,
+  "t1": 52.741,
+  "f0": 1550,
+  "f1": 1582
+ }
+]
