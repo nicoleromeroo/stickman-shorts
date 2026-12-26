@@ -1,5 +1,5 @@
 {
- "uploaded_count": 136,
+ "uploaded_count": 137,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1089,6 +1089,14 @@
    "mode": "scheduled 2026-12-26T15:00:00Z",
    "publish_at": "2026-12-26T16:00:00+01:00",
    "uploaded_at": "2026-12-25T20:36:09+00:00"
+  },
+  {
+   "tag": "video-20261227-slot2",
+   "video_id": "_fx_jxwEnPU",
+   "title": "He Took the Brakes Off His Crane Before a Storm \ud83c\udfd7\ufe0f #shorts",
+   "mode": "scheduled 2026-12-27T15:00:00Z",
+   "publish_at": "2026-12-27T16:00:00+01:00",
+   "uploaded_at": "2026-12-26T20:13:31+00:00"
   }
  ]
 }
