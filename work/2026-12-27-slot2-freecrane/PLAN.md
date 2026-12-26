@@ -52,3 +52,12 @@ Music plan: tense (ticking clock, storm countdown); epic as second choice — mu
 4. The topple from O3 (9° lean) to the morning (lying flat) happens off-screen — OK as a cartoon cut, but a sound sting on the black frames is needed.
 5. Rain dots read as snow/stars in some dark wides (K1/N); laundry/leaf cards are flat. Warm hero-house windows look stuck on (C).
 6. Not done: audio.py, full render, QA, meta.json, queue (20:40 run).
+
+## 20:40 run (26 Dec) — the 3 weakest moments as a bored stranger, and what changed
+1. **Frame 0 / shot A**: man was tiny and a dark deck chunk filled the corner. Now a close shot on the slewing deck: he fills the upper third yanking the big red-knob BRAKE lever,
+   the yellow jib runs away behind him over the rooftops far below. (frame0.jpg re-rendered.)
+2. **F2 (431–482, inside seconds 4–20)**: yellow crane only peeked over his roof. Now a low wide-angle from his garden: he laughs among his flowerbeds and the yellow jib towers right over his house.
+3. **T (last shot)**: cluttered close-up, builder cut at the edge. Now a wide low shot: the fallen red crane with chains + padlock across the frame, him with the key in front, and the
+   yellow crane still standing behind in the blue morning sky. Caption back in the centre. Also **M** (third gust) is now a low street shot up the yellow mast with lightning instead of a far, tiny street.
+Sound: tense ("Hitman", Kevin MacLeod), seed 2712, music stops on the black frames (f1371) where a deep thunk + crash sting lands; birds in the morning.
+Still weak: rain dots read as snow in the dark wides; the topple itself happens off-screen.
