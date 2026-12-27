@@ -1,0 +1,7 @@
+# Painting Railway Tracks White in a Heatwave — 29 Dec slot2, LANE video (N6)
+Title idea: `Painting Railway Tracks White in a Heatwave 🚆 #shorts` (28 Dec starts "She…" → different first word ✔)
+Hero: woman ~45, dark skin, short grey afro, white overalls splashed with paint, long roller. Rival: older man ~65, red face, orange hi-vis, flat cap, shovel.
+World: two parallel tracks through golden wheat fields and dry hills, heat shimmer, a red signal, a small country station far away, big sun. Main colour: hot yellow + white (new).
+Star: the rails: hers turn white stripe by stripe under the roller; his get a red-orange heat glow, a thermometer on a post climbs 25 → 32 → 38, then his rail bows sideways in a slow S (the "snake").
+Per line: 1 roller on rail, wet white paint, wide fields · 2 long track to the horizon, tiny her · 3 rival leaning on shovel · 4 laughs (the joke) · 5 clock/thermometer 25 · 6 his train whooshes past · 7 thermometer 32, her paint glistening · 8 thermometer 38, heat shimmer · 9 heat-glow insert on his rail · 10 rail stretching insert · 11 black car / white car with hand · 12 her white rail, calm · 13 his rail strains, sleepers creak · 14 rail bends into S · 15 his train brakes, stops before the bend · 16 her train glides by · 17 him under the bent track, her wave from the train.
+Music: check rotation. SFX: roller squish, train whoosh, creak, metal groan, brake squeal, bell.
