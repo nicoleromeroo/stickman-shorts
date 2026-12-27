@@ -1,5 +1,5 @@
 {
- "uploaded_count": 137,
+ "uploaded_count": 138,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1097,6 +1097,14 @@
    "mode": "scheduled 2026-12-27T15:00:00Z",
    "publish_at": "2026-12-27T16:00:00+01:00",
    "uploaded_at": "2026-12-26T20:13:31+00:00"
+  },
+  {
+   "tag": "video-20261228-slot2",
+   "video_id": "_Ig8RT2pIGA",
+   "title": "She Cut a Hole in Her Parachute \ud83e\ude82 #shorts",
+   "mode": "scheduled 2026-12-28T15:00:00Z",
+   "publish_at": "2026-12-28T16:00:00+01:00",
+   "uploaded_at": "2026-12-27T20:13:22+00:00"
   }
  ]
 }
