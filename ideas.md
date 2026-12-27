@@ -8,7 +8,7 @@ Taken by others, never use: train sand, trains idling / hoses / hills / water tr
 sidewalks, train wheels, tunnels, tyres, bridges, pillars, seawalls, fences, chimneys, soda cans, pencils, plane windows; paper folding, golf dents, wind turbines stopping, washing-machine concrete, sailboat lead, hydrants, snowball cold, bridge ice.
 - **N1 Strawberries in ice** — built + queued 26 Dec slot2. **N2 Crane without brakes** — scripted, 27 Dec slot2.
 - **N3 He cut a hole in the roof of a burning house.** Rival firefighter: "You're helping the fire?" · smoke fills room, hall, stairs · hot smoke and gas leave upwards, the crew inside can see and get in (vertical ventilation, coordinated with water; check fire-service sources) · "Next time I'll bring the saw." **(skipped 26 Dec: modern fire research shows venting without water at the same moment can make a fire grow; only use with fire-service sources that show coordinated venting, and keep it clearly coordinated)**
-- **N4 Parachute hole** — scripted 26 Dec for 28 Dec slot2 (N3 skipped, see note).
+- **N4 Parachute hole** — built + queued 28 Dec slot2 (N3 skipped, see note).
 - **N5 He hung a giant steel ball inside his skyscraper.** Rival: "Christmas is over." · breeze, storm, typhoon; soup in the top-floor restaurant · tuned mass damper swings against the building · rival, seasick in his tower: "Do you have a smaller one?"
 - **N6 White rails** — scripted 27 Dec for 29 Dec slot2 (taken before N5 so the test changes: wind/air twice in a row → heat; N5 kept).
 - ~~N6~~ **She painted the railway tracks white.** Rival: "Are the trains getting married?" · 25, 32, 38 °C · steel expands in heat and can buckle; white rails stay cooler · his track bends like spaghetti: "Got a bucket left? I do."

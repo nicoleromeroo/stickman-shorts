@@ -58,12 +58,12 @@ const add = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
 const follow = (T) => ({ follow: T });
 const B = [BAL_G[0], 0, BAL_G[2]], BA = BAL_A;
 const CAMS = {
-  A: [C(0, [-0.6, 3.1, 154.0], [0.15, 0.95, 149.5], 50, -3), C(60, [-0.5, 2.9, 153.4], [0.15, 1.0, 149.5], 48, -1, ss)],
-  A2: [C(61, [2.5, 1.9, 150.9], [0.0, 0.25, 149.9], 42, 2), C(117, [2.2, 1.7, 150.8], [0.0, 0.3, 149.9], 40, -1, ss)],
+  A: [C(0, [0.8, 2.3, 153.4], [0.2, 0.75, 149.7], 50, -3), C(60, [0.7, 2.15, 153.0], [0.2, 0.8, 149.7], 48, -1, ss)],
+  A2: [C(61, [1.7, 0.55, 151.4], [0.3, 0.95, 149.3], 46, 3), C(117, [1.5, 0.6, 151.1], [0.3, 1.0, 149.3], 44, -1, ss)],
   B: [C(118, [B[0] + 4.8, 2.6, B[2] + 7.4], [B[0], 2.6, B[2]], 50, 0), C(189, [B[0] + 3.4, 2.2, B[2] + 6.2], [B[0], 3.2, B[2]], 52, 2, ss)],
   C: [C(190, [BA[0] + 1.8, BA[1] + 2.9, BA[2] + 4.6], [BA[0], BA[1] + 1.4, BA[2]], 46, 0), C(262, [BA[0] + 1.4, BA[1] + 2.6, BA[2] + 3.9], [BA[0] - 0.2, BA[1] + 1.5, BA[2]], 44, 2, ss)],
   D: [C(263, [BA[0] - 0.9, BA[1] + 2.2, BA[2] + 2.7], [BA[0] - 0.5, BA[1] + 1.9, BA[2]], 40, 0), C(334, [BA[0] - 0.85, BA[1] + 2.15, BA[2] + 2.2], [BA[0] - 0.5, BA[1] + 1.9, BA[2]], 38, -3, ss)],
-  E: [C(335, [BA[0] + 3, BA[1] + 1.8, BA[2] + 6.5], [BA[0], BA[1] + 0.8, BA[2]], 52, 0), C(393, [BA[0] + 3, BA[1] - 0.5, BA[2] + 7.5], [BA[0], BA[1] - 2.0, BA[2]], 58, -3, ss)],
+  E: [C(335, [BA[0] + 4.5, BA[1] + 4.0, BA[2] + 5.5], [BA[0], BA[1] + 0.2, BA[2]], 56, 0), C(393, [BA[0] + 4.0, BA[1] + 2.5, BA[2] + 6.0], [BA[0] + 0.2, BA[1] - 3.5, BA[2] + 0.3], 66, -4, ss)],
   F: { T: (f) => hisH(f), keys: [C(394, [5, -6, 9], [0, 3, 0], 56, 0), C(466, [4, -5, 8], [0, 5, 0], 56, 3, ss)] },
   G: { T: (f) => hisC(f), keys: [C(467, [10, 1.5, 9], [0, -1.5, 0], 48, 0), C(534, [-4, 3, 13], [0, -2, 0], 48, -2, ss, [[4, 2.5, 12.5]])] },
   H: { T: (f) => herH(f), keys: [C(535, [0.7, 1.6, 1.4], [0, 8, -0.2], 64, 0), C(599, [0.5, 1.8, 1.1], [0, 8, -0.2], 60, 4, ss)] },
@@ -78,15 +78,15 @@ const CAMS = {
   N: [C(1152, [4.5, 2.2, 112], [0, 30, 97], 52, 0), C(1231, [4.0, 2.2, 111], [0, 18, 97], 52, -2, ss)],
   O: { look: (f) => hisC(f), keys: [C(1232, [12, 26, 68], [0, -3, 0], 46, 0), C(1293, [11, 20, 64], [0, -3, 0], 44, 1, ss)] },
   P: [C(1294, [4.4, 1.5, 104.0], [0, 2.3, 97.6], 44, 0), C(1354, [4.0, 1.45, 103.2], [0, 1.7, 97.6], 44, 2, ss)],
-  Q: [C(1355, [SPLASH[0] + 9, 3.2, SPLASH[2] + 15], [SPLASH[0], 7, SPLASH[2]], 50, 0), C(1417, [SPLASH[0] + 8, 2.6, SPLASH[2] + 13], [SPLASH[0], 1.5, SPLASH[2]], 48, -3, ss)],
-  R1: [C(1418, [SPLASH[0] + 1.3, 0.75, SPLASH[2] + 3.6], [SPLASH[0], 0.85, SPLASH[2]], 40, 0), C(1478, [SPLASH[0] + 1.1, 0.72, SPLASH[2] + 3.1], [SPLASH[0], 0.85, SPLASH[2]], 38, 2, ss)],
-  R2: [C(1479, [SPLASH[0] - 4.4, 1.3, SPLASH[2] - 7.0], [DOCK[0] + 0.8, 1.2, DOCK[2] + 1], 17, 0), C(1531, [SPLASH[0] - 4.2, 1.3, SPLASH[2] - 6.6], [DOCK[0] + 0.8, 1.3, DOCK[2] + 1], 14, 1, ss)],
+  Q: [C(1355, [SPLASH[0] + 6, 2.6, SPLASH[2] + 10], [SPLASH[0], 7, SPLASH[2]], 50, 0), C(1417, [SPLASH[0] + 5, 2.0, SPLASH[2] + 8.5], [SPLASH[0], 1.6, SPLASH[2]], 48, -3, ss)],
+  R1: [C(1418, [SPLASH[0] + 1.3, 0.75, SPLASH[2] + 3.6], [SPLASH[0], 0.5, SPLASH[2]], 40, 0), C(1478, [SPLASH[0] + 1.1, 0.72, SPLASH[2] + 3.1], [SPLASH[0], 0.5, SPLASH[2]], 38, 2, ss)],
+  R2: [C(1479, [DOCK[0] + 2.2, 1.7, DOCK[2] - 4.0], [DOCK[0] + 1.0, 2.0, DOCK[2] + 1.2], 44, 0), C(1531, [DOCK[0] + 1.9, 1.75, DOCK[2] - 3.4], [DOCK[0] + 1.0, 2.05, DOCK[2] + 1.2], 42, 2, ss)],
 };
 export const camAt = (f) => { const s = shotAt(f), c = CAMS[s.id], kicks = KICKS.filter((k) => k.f >= s.a && k.f <= s.b);
   if (Array.isArray(c)) return camFromKeys(c, f, { kicks });
   if (c.look) { const r = camFromKeys(c.keys, f, { kicks }); return { ...r, look: add(c.look(f), r.look) }; }
   const T = c.T(f), r = camFromKeys(c.keys, f, { kicks }); return { ...r, pos: add(T, r.pos), look: add(T, r.look) }; };
-const DOF = { A: [11, 5], A2: [3.4, 10], B: [6, 7], C: [4.6, 9], D: [2.6, 12], H: [0, 0], K1: [2.9, 9], K2: [1.5, 12], P: [5.6, 8], R1: [4.6, 10], R2: [66, 5] };
+const DOF = { A: [11, 5], A2: [3.4, 10], B: [6, 7], C: [4.6, 9], D: [2.6, 12], H: [0, 0], K1: [2.9, 9], K2: [1.5, 12], P: [5.6, 8], R1: [4.6, 10], R2: [5.6, 8] };
 export const dofAt = (f) => { const k = DOF[shotAt(f).id] || [0, 0]; return { focus: k[0], cInf: k[1] }; };
 
 // ---------- cast ----------
@@ -137,7 +137,7 @@ export const actorsAt = (f) => {
   if (s === "N" || s === "O") { const c = hisC(f); if (c) { out.push(hang("him", f, hisH(f), thAt(f), { expr: "shock" })); if (s === "O") puffs(out, f); } }
   if (s === "P") { if (f < HER_LAND) out.push(hang("her", f, herH(f), 0, { expr: "smile_closed" })); else out.push(her(f, [DOCK[0] + 0.2, DOCK[1], DOCK[2] + 0.6], { expr: f < 1330 ? "relief" : "smile", armL: "hip", armR: f < 1330 ? "out" : "raise" })); }
   if (s === "Q") { if (f < HIS_SPLASH) out.push(hang("him", f, hisH(f), thAt(f), { expr: "shock" }));
-    else { const t = (f - HIS_SPLASH) / 22; if (t < 1) out.push(fx("sp", "sp" + q(t, 0.05), K.splash(t), [SPLASH[0], 0.1, SPLASH[2]], 7, 600, 600)); out.push(him(f, [SPLASH[0], -1.15, SPLASH[2]], { expr: "dazed", blob: false, ground: -9, armL: "up", armR: "up" })); } }
+    else { const t = (f - HIS_SPLASH) / 22; if (t < 1) out.push(fx("sp", "sp" + q(t, 0.05), K.splash(t), [SPLASH[0], 0.1, SPLASH[2]], 10, 600, 600)); out.push(him(f, [SPLASH[0], -1.15, SPLASH[2]], { expr: "dazed", blob: false, ground: -9, armL: "up", armR: "up" })); } }
   if (s === "R1") { out.push(him(f, [SPLASH[0], -0.95, SPLASH[2]], { expr: f < 1445 ? "dazed" : "pained", look: -0.5, armL: "out", armR: "out", blob: false, ground: -9 }));
     for (let i = 0; i < 3; i++) { const t = ((f - 1418) / 40 + i / 3) % 1; out.push(fx("rp" + i, "rp" + q(t, 0.1), K.sparkle(t), [SPLASH[0] - 1.5 + i * 1.4, 0.2, SPLASH[2] + 1 - i * 0.6], 0.3, 200, 200)); } }
   if (s === "R2") { out.push(him(f, [SPLASH[0], -0.95, SPLASH[2]], { expr: "pained", blob: false, ground: -9, armL: "out" }));

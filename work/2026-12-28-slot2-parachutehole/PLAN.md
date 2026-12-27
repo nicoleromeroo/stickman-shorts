@@ -47,3 +47,10 @@ Air: white puff cards from the rising edge of HIS canopy at every swing extreme;
    needs her clearly holding up the boat / oar, and his face reacting. Consider she rows over in the red boat.
 5. N/O: her and his canopies small in big empty sky; I–L have little ground below (mostly sky + a few trees). Lines cross her face in P.
 6. Not done: audio.py (music rotation check, SFX: snip, burner roar, whoosh, canopy whump, creak, slosh, splash, birds), full render, QA, meta.json, queue.
+
+## 20:40 run (27 Dec) — 3 weakest moments fixed, then shipped
+1. Frame 0: camera closer and lower; she and the scissors are bigger, the green hole sits mid-frame, fabric bits fly.
+2. A2 (61–117): was an empty green insert; now a low angle on her mid-cut with bits flying past the lens.
+3. E (335–393): was a small jump half hidden by the basket; now a high wide, both leap out with the turquoise lake far below.
+Also: Q splash closer + bigger, R1 face centred, R2 a medium of her on the dock with the oar (was tiny at 70 m).
+Music: quirky ("Pixel Peeker Polka - faster", seed 2812), stops on the splash (f1386). Queued as video-20261228-slot2, scheduled 16:00.
