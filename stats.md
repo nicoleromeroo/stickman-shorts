@@ -1,10 +1,10 @@
-# Channel stats — 2026-12-26 11:45 UTC
+# Channel stats — 2026-12-27 11:52 UTC
 Written daily by the "Channel stats" Action (`tools/stats.py`). Used by every run: see CLAUDE.md "GROWTH PLAN".
 
-**Subscribers: 90** · total views: 93,240 · videos: 144
-Next goal: 100 subscribers (10 to go)
+**Subscribers: 91** · total views: 93,578 · videos: 145
+Next goal: 100 subscribers (9 to go)
 
-## Per video, 2026-11-28 to 2026-12-26 (sorted by subscribers gained, then views)
+## Per video, 2026-11-29 to 2026-12-27 (sorted by subscribers gained, then views)
 
 | subs gained | views | avg % watched | likes | comments | published | title |
 |---:|---:|---:|---:|---:|---|---|
@@ -23,9 +23,9 @@ Next goal: 100 subscribers (10 to go)
 | 1 | 1032 | 89 % | 12 | 0 | 2026-12-01 | [The Boy Who Invented the Ice Pop by Accident 🍡 #shorts](https://youtu.be/Gr-ngArPBQo) |
 | 1 | 1027 | 47 % | 10 | 0 | 2026-12-19 | [The Internet Crashed on Its First Word 💻 #shorts](https://youtu.be/sJuxmlIzr2Q) |
 | 1 | 1024 | 62 % | 15 | 0 | 2026-12-05 | [Real Zombies Exist. They're Ants. 🐜 #shorts](https://youtu.be/OIqmTeI9EWg) |
+| 1 | 1020 | 50 % | 12 | 3 | 2026-12-23 | [The Twelve Days of Christmas, Delivered to YOU 🎁 #shorts](https://youtu.be/55wiYzuODn4) |
 | 1 | 1019 | 45 % | 22 | 0 | 2026-12-07 | [That Sad Piano Song's Writer: His Heart Is in a Jar 🎹 #shorts](https://youtu.be/BaOL2bsXitI) |
 | 1 | 1009 | 61 % | 13 | 2 | 2026-12-17 | [NPC (Part 1) 🎮 #shorts](https://youtu.be/7-RfNm780V8) |
-| 1 | 914 | 51 % | 11 | 3 | 2026-12-23 | [The Twelve Days of Christmas, Delivered to YOU 🎁 #shorts](https://youtu.be/55wiYzuODn4) |
 | 1 | 828 | 62 % | 14 | 1 | 2026-12-10 | [Dune Started With a Patch of Grass 🏜️ #shorts](https://youtu.be/ofd6-Z1teVU) |
 | 1 | 718 | 41 % | 5 | 0 | 2026-12-03 | [The Night New York Ran for Something That Isn't Real 📱 #shorts](https://youtu.be/LAEK-NFIS2k) |
 | 1 | 710 | 55 % | 16 | 0 | 2026-12-04 | [The School That Couldn't Stop Laughing 😂 #shorts](https://youtu.be/wuTLgLDXDp0) |
@@ -34,8 +34,8 @@ Next goal: 100 subscribers (10 to go)
 | 1 | 320 | 66 % | 6 | 0 | 2026-11-30 | [The Day It Rained Meat in Kentucky 🥩 #shorts](https://youtu.be/luWTCuoYhHo) |
 | 1 | 303 | 51 % | 6 | 1 | 2026-12-02 | [The Burr That Became Velcro 🐾 #shorts](https://youtu.be/B3MATT-w_v8) |
 | 1 | 198 | 33 % | 4 | 0 | 2026-12-02 | [The Dog Who Rode the Mail Trains 🐕 #shorts](https://youtu.be/fh3eITPTuxU) |
-| 1 | 179 | 54 % | 1 | 0 | 2026-11-27 | [THE LAST BUS (Part 1) #shorts](https://youtu.be/c4QED8505DY) |
 | 1 | 178 | 57 % | 1 | 0 | 2026-12-14 | [SNOW DAY (Part 4) ❄️ #shorts](https://youtu.be/25xcDO2adSs) |
+| 1 | 77 | 57 % | 1 | 0 | 2026-11-27 | [THE LAST BUS (Part 1) #shorts](https://youtu.be/c4QED8505DY) |
 | 0 | 1168 | 56 % | 33 | 2 | 2026-12-04 | [The Christmas Song That Took 25 Years to Hit No. 1 🎄 #shorts](https://youtu.be/-0-Xuoz02qM) |
 | 0 | 1167 | 44 % | 11 | 0 | 2026-12-02 | [The King Who Taxed Beards 🧔 #shorts](https://youtu.be/rx6orpAwhp0) |
 | 0 | 1141 | 54 % | 29 | 1 | 2026-12-09 | [The Christmas Cartoon Its Makers Thought They Ruined 🎄 #shorts](https://youtu.be/BoHWyRlVVwE) |
@@ -43,50 +43,51 @@ Next goal: 100 subscribers (10 to go)
 | 0 | 1072 | 65 % | 9 | 3 | 2026-12-16 | [Fortnite's Free Mode Was Made in Two Months 🎮 #shorts](https://youtu.be/2xrFjPi1NC8) |
 | 0 | 1058 | 51 % | 17 | 1 | 2026-12-06 | [The First Song Ever Recorded Waited 148 Years 🎙️ #shorts](https://youtu.be/AwsOYfnRhEs) |
 | 0 | 1052 | 64 % | 21 | 0 | 2026-12-12 | [Snowflakes Are All Different? Two Weren't ❄️ #shorts](https://youtu.be/Cwqe7qAPBFY) |
-| 0 | 1031 | 48 % | 4 | 1 | 2026-12-23 | [RECENTLY DELETED (Part 1) 📱 #shorts](https://youtu.be/TGFwavazwGE) |
+| 0 | 1033 | 48 % | 5 | 1 | 2026-12-23 | [RECENTLY DELETED (Part 1) 📱 #shorts](https://youtu.be/TGFwavazwGE) |
 | 0 | 1018 | 98 % | 20 | 1 | 2026-12-13 | [Pokémon Started With a Kid Called Doctor Bug 🪲 #shorts](https://youtu.be/-hot_OZlWpc) |
 | 0 | 1017 | 53 % | 9 | 0 | 2026-12-08 | [Christmas Trees Used to Be Lit With Real Fire 🎄 #shorts](https://youtu.be/vGxdAV6D210) |
 | 0 | 1013 | 53 % | 19 | 0 | 2026-12-07 | [Mario Was Named After a Total Stranger 🎮 #shorts](https://youtu.be/uLmUhTwupug) |
-| 0 | 1002 | 52 % | 6 | 1 | 2026-12-21 | [The Shortest Day Doesn't Have the Earliest Sunset 🌅 #shorts](https://youtu.be/77nnYNvwyGc) |
+| 0 | 1003 | 52 % | 6 | 1 | 2026-12-21 | [The Shortest Day Doesn't Have the Earliest Sunset 🌅 #shorts](https://youtu.be/77nnYNvwyGc) |
 | 0 | 993 | 47 % | 14 | 1 | 2026-12-17 | [What If You Got Santa's Job for One Night? 🎅 #shorts](https://youtu.be/dK2aW3d_pF4) |
 | 0 | 944 | 49 % | 8 | 0 | 2026-12-19 | [NPC (Part 3) 🎮 #shorts](https://youtu.be/7dfe6hKuh0g) |
-| 0 | 857 | 64 % | 10 | 1 | 2026-11-28 | [What If You Only Slept 4 Hours a Night? 😴 #shorts](https://youtu.be/SdFITu0cc10) |
-| 0 | 842 | 66 % | 13 | 0 | 2026-12-22 | [Christmas Dinner in Japan Is Fried Chicken 🍗 #shorts](https://youtu.be/wCwBw70YNEU) |
-| 0 | 471 | 42 % | 5 | 0 | 2026-11-28 | [Why Your Phone Buzzes When It Didn't 📳 #shorts](https://youtu.be/FVcg_TTcnKs) |
+| 0 | 900 | 64 % | 13 | 0 | 2026-12-22 | [Christmas Dinner in Japan Is Fried Chicken 🍗 #shorts](https://youtu.be/wCwBw70YNEU) |
+| 0 | 783 | 45 % | 5 | 0 | 2026-12-24 | [RECENTLY DELETED (Part 2) 📱 #shorts](https://youtu.be/dKlCw1T6BF4) |
 | 0 | 423 | 75 % | 1 | 2 | 2026-12-20 | [NPC (Part 4) 🎮 #shorts](https://youtu.be/iwWOqzWjQxk) |
 | 0 | 272 | 44 % | 2 | 0 | 2026-12-08 | [The First Video Game Queue Was at a Science Lab 🎮 #shorts](https://youtu.be/RYRvTBVUjGI) |
 | 0 | 271 | 106 % | 2 | 0 | 2026-12-01 | [The War Where the Only Victim Was a Pig 🐷 #shorts](https://youtu.be/Le1A5IAH2fs) |
 | 0 | 245 | 37 % | 0 | 0 | 2026-12-16 | [SNOW DAY (Part 6, Finale) ❄️ #shorts](https://youtu.be/nhTnMe7HeyA) |
 | 0 | 234 | 57 % | 2 | 0 | 2026-12-15 | [SNOW DAY (Part 5) ❄️ #shorts](https://youtu.be/qi6ZGnUeyQQ) |
-| 0 | 223 | 38 % | 5 | 0 | 2026-11-29 | [The Bath That Caught a Thief 🛁 #shorts](https://youtu.be/KrBVUj8wSvQ) |
-| 0 | 181 | 42 % | 2 | 0 | 2026-11-28 | [THE LAST BUS (Part 2) #shorts](https://youtu.be/x8Ul4vxAeIw) |
-| 0 | 164 | 46 % | 3 | 0 | 2026-11-27 | [Lightning Never Strikes Twice? It Does ⚡ #shorts](https://youtu.be/9Bitk5edijE) |
-| 0 | 162 | 28 % | 2 | 1 | 2026-11-28 | [The Bear Who Became a Corporal 🐻 #shorts](https://youtu.be/6OCRwzuaweI) |
+| 0 | 222 | 38 % | 5 | 0 | 2026-11-29 | [The Bath That Caught a Thief 🛁 #shorts](https://youtu.be/KrBVUj8wSvQ) |
+| 0 | 213 | 65 % | 3 | 1 | 2026-12-24 | [The Santa Tracker Started With a Wrong Number 🎅 #shorts](https://youtu.be/Yvd9rYExkIg) |
 | 0 | 138 | 28 % | 0 | 0 | 2026-12-13 | [SNOW DAY (Part 3) ❄️ #shorts](https://youtu.be/qrgCcRFZpNo) |
-| 0 | 124 | 58 % | 1 | 0 | 2026-11-27 | [Dune or Avengers? They Open the SAME Day 🎬 #shorts](https://youtu.be/PL-CeY5ROg4) |
-| 0 | 118 | 42 % | 6 | 0 | 2026-11-28 | [Guess What GTA 6 Made in ONE Day 💰 #shorts](https://youtu.be/MkDIwQAS5D4) |
-| 0 | 107 | 44 % | 1 | 0 | 2026-11-28 | [The Man Who Sold the Eiffel Tower… Twice 🗼 #shorts](https://youtu.be/-hZnNUX4Lh8) |
-| 0 | 90 | 49 % | 1 | 0 | 2026-12-22 | [NPC (Part 6, Finale) 🎮 #shorts](https://youtu.be/mL6SFek-7ig) |
-| 0 | 85 | 40 % | 1 | 0 | 2026-11-29 | [The Warship That Sank in Minutes ⚓ #shorts](https://youtu.be/ZVeps3o9wt8) |
+| 0 | 119 | 65 % | 1 | 0 | 2026-11-28 | [What If You Only Slept 4 Hours a Night? 😴 #shorts](https://youtu.be/SdFITu0cc10) |
+| 0 | 92 | 48 % | 1 | 0 | 2026-12-22 | [NPC (Part 6, Finale) 🎮 #shorts](https://youtu.be/mL6SFek-7ig) |
+| 0 | 84 | 41 % | 1 | 0 | 2026-11-29 | [The Warship That Sank in Minutes ⚓ #shorts](https://youtu.be/ZVeps3o9wt8) |
+| 0 | 71 | 44 % | 0 | 0 | 2026-11-28 | [THE LAST BUS (Part 2) #shorts](https://youtu.be/x8Ul4vxAeIw) |
+| 0 | 57 | 136 % | 1 | 0 | 2026-11-28 | [The Messy Desk That Saved Millions 🧫 #shorts](https://youtu.be/hMCD1eXTCUA) |
+| 0 | 54 | 42 % | 1 | 0 | 2026-11-29 | [The War Australia Lost to Birds 🐦 #shorts](https://youtu.be/wa4fdtaIgk8) |
+| 0 | 53 | 33 % | 1 | 0 | 2026-11-28 | [Why Your Phone Buzzes When It Didn't 📳 #shorts](https://youtu.be/FVcg_TTcnKs) |
+| 0 | 41 | 34 % | 0 | 0 | 2026-11-28 | [The Man Who Sold the Eiffel Tower… Twice 🗼 #shorts](https://youtu.be/-hZnNUX4Lh8) |
 
-Subscribers per 1,000 views (28 days): 1.07
+Subscribers per 1,000 views (28 days): 1.09
 
 ## Newest Shorts (Growth Plan v2 scoreboard; targets: stay >= 60 %, watched >= 75 %)
 
 | published | public views | stay | watched | shares | subs | title |
 |---|---:|---:|---:|---:|---:|---|
-| 2026-12-26 | 90 | - | - | - | - | RECENTLY DELETED (Part 4, Finale) 📱 #shorts |
+| 2026-12-26 | 277 | - | - | - | - | She Watered Her Strawberries in a Freeze 🍓 #shorts |
+| 2026-12-26 | 135 | - | - | - | - | RECENTLY DELETED (Part 4, Finale) 📱 #shorts |
 | 2026-12-25 | 0 | - | - | - | - | Reindeer Eyes Turn Blue for Christmas 🦌 #shorts |
-| 2026-12-25 | 212 | - | - | - | - | RECENTLY DELETED (Part 3) 📱 #shorts |
-| 2026-12-24 | 268 | - | - | - | - | The Santa Tracker Started With a Wrong Number 🎅 #shorts |
-| 2026-12-24 | 804 | - | - | - | - | RECENTLY DELETED (Part 2) 📱 #shorts |
-| 2026-12-23 | 1017 | 64 % | 51 % | 0 | 1 | The Twelve Days of Christmas, Delivered to YOU 🎁 #shorts |
+| 2026-12-25 | 237 | - | - | - | - | RECENTLY DELETED (Part 3) 📱 #shorts |
+| 2026-12-24 | 281 | 58 % | 65 % | 0 | 0 | The Santa Tracker Started With a Wrong Number 🎅 #shorts |
+| 2026-12-24 | 804 | 66 % | 45 % | 0 | 0 | RECENTLY DELETED (Part 2) 📱 #shorts |
+| 2026-12-23 | 1016 | 64 % | 50 % | 0 | 1 | The Twelve Days of Christmas, Delivered to YOU 🎁 #shorts |
 | 2026-12-23 | 1028 | 65 % | 48 % | 0 | 0 | RECENTLY DELETED (Part 1) 📱 #shorts |
-| 2026-12-22 | 908 | 54 % | 66 % | 0 | 0 | Christmas Dinner in Japan Is Fried Chicken 🍗 #shorts |
-| 2026-12-22 | 92 | 53 % | 49 % | 0 | 0 | NPC (Part 6, Finale) 🎮 #shorts |
+| 2026-12-22 | 910 | 55 % | 64 % | 0 | 0 | Christmas Dinner in Japan Is Fried Chicken 🍗 #shorts |
+| 2026-12-22 | 92 | 53 % | 48 % | 0 | 0 | NPC (Part 6, Finale) 🎮 #shorts |
 | 2026-12-21 | 1003 | 64 % | 52 % | 0 | 0 | The Shortest Day Doesn't Have the Earliest Sunset 🌅 #shorts |
 | 2026-12-21 | 487 | 47 % | 47 % | 0 | 2 | NPC (Part 5) 🎮 #shorts |
-| 2026-12-20 | 1058 | 59 % | 55 % | 1 | 1 | What If Your Night Lasted 65 Days? 🌙 #shorts |
+| 2026-12-20 | 1059 | 59 % | 55 % | 1 | 1 | What If Your Night Lasted 65 Days? 🌙 #shorts |
 | 2026-12-20 | 423 | 53 % | 75 % | 0 | 0 | NPC (Part 4) 🎮 #shorts |
 | 2026-12-19 | 1027 | 54 % | 47 % | 0 | 1 | The Internet Crashed on Its First Word 💻 #shorts |
 | 2026-12-19 | 944 | 44 % | 49 % | 0 | 0 | NPC (Part 3) 🎮 #shorts |
@@ -99,6 +100,5 @@ Subscribers per 1,000 views (28 days): 1.07
 | 2026-12-15 | 1048 | 48 % | 74 % | 0 | 6 | Santa's Reindeer Are Probably Girls 🦌 #shorts |
 | 2026-12-15 | 234 | 32 % | 57 % | 0 | 0 | SNOW DAY (Part 5) ❄️ #shorts |
 | 2026-12-14 | 984 | 50 % | 51 % | 0 | 3 | What If You Never Blinked Again? 👁️ #shorts |
-| 2026-12-14 | 178 | 22 % | 57 % | 0 | 1 | SNOW DAY (Part 4) ❄️ #shorts |
 
-Shares per 1,000 views, last 10 videos with data: 0.13 (target 1)
+Shares per 1,000 views, last 10 videos with data: 0.14 (target 1)
