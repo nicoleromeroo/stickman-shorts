@@ -52,3 +52,11 @@ SFX: roller squish, train whoosh (G2), creak/groan (N), metal snap + thud (f1372
 5. Minor: P1 his train small far away; O1 the S is in the right half of the frame; him stands close to where the S swings out (check he isn't inside it).
 6. Not done: audio.py (music rotation + SFX), full render, QA, meta.json (title idea "Painting Railway Tracks White in a Heatwave 🚆 #shorts"; description must say
    Network Rail paints only certain parts of the rail, teams not one person, and that normal tracks are stressed when laid + railways slow trains in heat), queue.
+
+## 20:40 run (28 Dec): fixed, sound, queued
+Weakest moments (bored-stranger pass): 1) frame 0: posing woman beside big grey sleepers, roller tiny, caption over the roller → higher camera looking down the rail:
+dark steel → roller → white rail to the horizon, her full figure, caption lowered (y 1560) in A1/A2/B2. 2) B2 (6–7 s): unreadable white roller blob → three-quarter
+view down onto the rail, dark rail / roller / white rail in one line. 3) Q1: her yellow train seemed to ride over his orange buckled rail → camera moved to her side,
+white rails + train in front, his bent track behind. Plus R2: closer on him, a petal drops onto his cap on "wedding".
+Still weak (not fixed): K "hot steel grows" macro is abstract; F "both tracks look the same" is empty.
+Music: upbeat ("Wholesome", Kevin MacLeod), seed 2912, stops at f1623 "Turns out". Final 58.1 s, −15.1 LUFS, no freezes.
