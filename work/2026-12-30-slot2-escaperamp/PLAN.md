@@ -55,3 +55,8 @@ whoosh (L), gravel crunch rolling (N/O), thud (1378), chain clank (Q), small din
 6. Mesas are box-like stacked frustums (OK but simple); ramp embankment shows a hard dark edge line at the far end in A1.
 7. Not done: audio.py, full render, QA, meta.json (title idea "He Built a Road That Ends in Gravel 🚚 #shorts"; description must say ramps are built by highway
    departments, most trucks get down mountains safely with low gears / engine brakes, the ramp is an emergency backup; sources ADOT, Wikipedia, Mental Floss), queue.
+
+## 20:40 run (29 Dec) — improved, rendered, queued
+Weakest 3 fixed: (1) frame 0 / A1: camera moved low behind the end of the lane, the dozer pushing its gravel wave is now big, with the lane running back to the highway;
+(2) B2: abstract yellow boxes → front-on low shot of the blade pushing stones uphill; (3) J2: unreadable orange octagon macro → wider wheel shot, glowing drums + sparks + smoke under the logs.
+Music: tense ("Unholy Knight"), stops at "He swings in" (f1041). Final 55.98 s, −15.1 LUFS, no freezes. Queued video-20261230-slot2 for 30 Dec 16:00.
