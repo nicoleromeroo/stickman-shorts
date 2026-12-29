@@ -1,0 +1,6 @@
+# Escape ramp — 30 Dec slot2, LANE video (N15)
+Title idea: `He Built a Road That Ends in Gravel 🚚 #shorts` (29 Dec was "Painting…" → different first word ✔)
+Hero: road builder ~60, East-Asian man, grey moustache, yellow hard hat, green work jacket, bulldozer. Rival: trucker ~35, ginger beard, red cap, checked shirt, big blue truck with a timber/steel load.
+World: dry red-rock mountain pass (desert canyon, pine trees, snow on far peaks), two-lane highway winding down, the escape lane branching off uphill into a long bed of pale round gravel with yellow/red signs "RUNAWAY TRUCK RAMP"-style (generic text "ESCAPE RAMP"), barrels at the end. Main colour: red rock + turquoise sky (new).
+Star: the gravel bed (particles spray like water, wheels sink in steps) and the truck's brake drums (glow dull red → orange, smoke).
+Per line: 1 bulldozer pushing gravel up a lane that ends nowhere · 2 aerial: highway vs lane · 3 empty lane, sign · 4 truck passes, window · 5 joke · 6 truck cruising down · 7 full trailer, suspension squats · 8–10 mile markers 1/3/5, drum glow and smoke grow · 11 brake drum insert glowing · 12 bend + ramp · 13 swing in · 14 beach feet in sand · 15–16 wheels sink, gravel spray · 17 driver climbs out · 18 tow truck · 19 builder + rival, "nowhere".
