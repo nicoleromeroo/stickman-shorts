@@ -171,6 +171,7 @@ const LIGHTS = {
   heatam: { az: 115, el: 30, sun: "#fff0d0", sunI: 2.3, sky: "#d4e4ff", ground: "#c8a868", hemiI: 0.9, amb: 0.3, top: "#2a7ae0", hor: "#cfe2f8", fog: [90, 1400], card: "#ffffff", sat: 1.14, gain: 1.0, lift: [0.01, 0.012, 0.02], sunK: 0.9, cloud: P.CLOUD },
   heat: { az: 150, el: 62, sun: "#fff4d0", sunI: 2.5, sky: "#ffeec4", ground: "#d0a860", hemiI: 0.9, amb: 0.32, top: "#1f86e8", hor: "#fff0c4", fog: [80, 1200], card: "#fffaf0", sat: 1.16, gain: 1.0, lift: [0.02, 0.015, 0.0], sunK: 1.0, cloud: P.CLOUD },
   heatpm: { az: -150, el: 44, sun: "#ffe4b8", sunI: 2.5, sky: "#e8dcc8", ground: "#b8a080", hemiI: 0.9, amb: 0.3, top: "#2a72d8", hor: "#ffe6b8", fog: [70, 1000], card: "#fff4e8", sat: 1.12, gain: 1.0, lift: [0.015, 0.008, 0.0], sunK: 1.2, cloud: P.CLOUD_GOLD },
+  canyon: { az: 55, el: 40, sun: "#fff0d6", sunI: 2.3, sky: "#c8ecf4", ground: "#c87a4e", hemiI: 0.9, amb: 0.3, top: "#1792d2", hor: "#c4ecf2", fog: [140, 1700], card: "#ffffff", sat: 1.16, gain: 1.0, lift: [0.012, 0.01, 0.02], sunK: 0.8, cloud: P.CLOUD },
   spacenight: { noCloud: true, az: 70, el: 12, sun: "#fff4dc", sunI: 2.6, sky: "#3a4a8a", ground: "#101028", hemiI: 0.35, amb: 0.14, top: "#03030c", hor: "#070a22", fog: [3000, 6000], card: "#ffffff", sat: 1.1, gain: 1.0, lift: [0.0, 0.0, 0.012], sunK: 0, cloud: { lit: "#05061a", mid: "#04051a", shade: "#030414" } },
 };
 let curLight = null;
