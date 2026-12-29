@@ -1,5 +1,5 @@
 {
- "uploaded_count": 139,
+ "uploaded_count": 140,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1113,6 +1113,14 @@
    "mode": "scheduled 2026-12-29T15:00:00Z",
    "publish_at": "2026-12-29T16:00:00+01:00",
    "uploaded_at": "2026-12-28T20:12:31+00:00"
+  },
+  {
+   "tag": "video-20261230-slot2",
+   "video_id": "RA59NJBrlUY",
+   "title": "He Built a Road That Ends in Gravel \ud83d\ude9a #shorts",
+   "mode": "scheduled 2026-12-30T15:00:00Z",
+   "publish_at": "2026-12-30T16:00:00+01:00",
+   "uploaded_at": "2026-12-29T20:11:40+00:00"
   }
  ]
 }
