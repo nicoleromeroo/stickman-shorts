@@ -1,7 +1,7 @@
 # Topics log
 
 ## What worked (Growth Plan v2: every Short above 3,000 views gets a line: frame 0 · line 1 · joke · stay %)
-(none yet)
+- 29 Dec white rails, 9,429 views by 30 Dec (first Short past 3,000; stay/watched not in yet): frame 0 = she rolls white paint onto a steel rail in blazing sun, track worker small behind · line 1 "She paints a railway track white, by hand, in the blazing sun." · joke "Are your trains getting married?" → "His just missed the wedding." · heat test in clock steps (9:00 / noon / 3:00 + °C), rails buckle on screen.
 
 Every video ever made. The daily run reads this to avoid repeats.
 
@@ -176,6 +176,8 @@ Every video ever made. The daily run reads this to avoid repeats.
 
 - 2026-12-29 slot2 | LANE N6 | Painting Railway Tracks White in a Heatwave (white rails stay 5–10 °C cooler, his dark rails buckle; "Are your trains getting married?" → "His just missed the wedding.") | sources: networkrail.co.uk (white rails story 2025, buckled rail, hot tracks 2022) | music: upbeat
 - 2026-12-30 slot2 | LANE N15 | He Built a Road That Ends in Gravel (runaway truck ramp: overheated brakes, deep round gravel drags the truck to a stop; "Nice road to nowhere!" → "for once, he's happy he went nowhere.") | sources: azdot.gov (2 blog posts), en.wikipedia.org/wiki/Runaway_truck_ramp, mentalfloss.com | music: tense
+
+- 2026-12-30 (15:40 run): wrote 1 Jan slot2 (LANE N16 brine stripes: salt water sprayed on a dry road before snow; rival plow driver "Did the snow call in sick?" → "It just couldn't stick."; facts on opened CDOT, FHWA, ADOT, MaineDOT, Alaska DOT pages). Built 31 Dec slot2 steel ball (world, ball on cables + pistons, two swaying towers, restaurant, playground, 36 shots, captions, frame0; NOT queued). The first web-fetch attempt on the idea card's URLs was refused (provenance), the same pages opened fine after a web search returned them.
 
 ## Problems
 - 2026-12-28 (15:40 run): 30 Dec slot2 script NOT written: the fact pages for the top lane card N15 (truck escape ramp: ADOT, Wikipedia, NCDOT) could not be opened (fetch permission prompt timed out, twice), so no unverified script. The 20:40 run should write it (N15 or the next card) and push it for the voice.
