@@ -135,6 +135,7 @@ export default function buildWorld(api) {
     const gW = tbox(0.2, RH, RW, roseG, [8, 8], rest); gW.position.set(-RW / 2, RH / 2, 0); const gN = tbox(RW, RH, 0.2, roseG, [8, 8], rest); gN.position.set(0, RH / 2, -RW / 2); }
   { const m = []; for (let k = -RW / 2; k <= RW / 2; k += 3) { m.push(bx([RW / 2, RH / 2, k], [0.3, RH, 0.3])); m.push(bx([k, RH / 2, RW / 2], [0.3, RH, 0.3])); }
     m.push(bx([RW / 2, 0.9, 0], [0.25, 0.25, RW])); m.push(bx([0, 0.9, RW / 2], [RW, 0.25, 0.25])); meshOf(m, toon("mullH", { color: "#ffffff" }), rest); }
+  { const warm = new THREE.PointLight("#ffd6a0", 1.3, 30, 1); warm.position.set(4, RH - 1.2, 3); rest.add(warm); }
   // roof: flag + antenna
   const flagPole = cyl(0.12, 0.12, 9, steelM, 8, rest); flagPole.position.set(10, RH + 5.7, 10);
   const flag = grp(10, RH + 9.2, 10, rest); const flagM = toon("flagM", { color: "#ff4a7a", side: THREE.DoubleSide });
@@ -165,7 +166,7 @@ export default function buildWorld(api) {
   for (const [x, z] of [[-6, 4], [7, 5]]) { box(toon("bench", { color: "#8a5a34" }), park, [2.4, 0.1, 0.6], [x, 0.5, z]); box(darkM, park, [0.1, 0.5, 0.5], [x - 1, 0.25, z]); box(darkM, park, [0.1, 0.5, 0.5], [x + 1, 0.25, z]); }
 
   const pistUpdate = (bl) => { for (const p of PIS) { const on = [bl[0] + p.on[0], bl[1] - TOP + p.on[1], bl[2] + p.on[2]], A = V(p.floor), B = V(on), d = B.clone().sub(A), L = d.length(), n = d.clone().normalize();
-    const mid = A.clone().addScaledVector(n, 2.0); p.body.userData.setAB(p.floor, mid.toArray(), 0.55); p.rod.userData.setAB(mid.toArray(), on, 0.22); } };
+    const mid = A.clone().addScaledVector(n, 0.55 * 9.0); p.body.userData.setAB(p.floor, mid.toArray(), 0.75); p.rod.userData.setAB(A.clone().addScaledVector(n, 0.55 * 9.0 - 0.3).toArray(), on, 0.3); } };
 
   return {
     update(st, f, shot) {

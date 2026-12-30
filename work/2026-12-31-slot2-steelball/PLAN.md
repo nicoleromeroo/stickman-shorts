@@ -55,3 +55,12 @@ glass clink/slide (J3), plate rattle (L1), playground creak (N), hydraulic hiss 
 6. Not done: audio.py, full render, QA, meta.json (title idea `She Hung a Steel Ball in Her Skyscraper 🏙️ #shorts`; description must say the tower and
    people are cartoon, the ball is modelled on Taipei 101's real 660-tonne tuned mass damper; many tall towers without a ball are safe too (stiff cores,
    shapes, other dampers); sources Guinness, Business Insider, Cambridge), queue.
+
+## 20:40 run (30 Dec) — the 3 weakest moments, fixed
+1. **Frame 0 / A1**: the crown grid filled the frame and the ball looked small. New camera low over the crown corner at fov 74: the gold ball on the crane
+   fills the top third, the open crown, her with the radio and the damper ring below, city at the edges (first_frames check: unlike its neighbours).
+2. **P1/P2 pistons**: abstract red blocks. Pistons rebuilt (body 55 % of the rest length, thicker, a chrome rod that visibly slides in and out with the ball),
+   both shots now look up a piston into the ball from opposite sides, with an oil-hiss puff at the rod; DOF eased.
+3. **His restaurant (F2, L1, S1/S2)**: grey and far. Warm point light in his restaurant, F2/L1 camera at table height close to the bowls and glasses,
+   S1/S2 track the sliding waiter so he is never cut at the edge.
+Music: epic (Clash Defiant), seed 3112, stops at f1084 "Her ball starts to swing".
