@@ -1,5 +1,5 @@
 {
- "uploaded_count": 141,
+ "uploaded_count": 142,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1129,6 +1129,14 @@
    "mode": "scheduled 2026-12-31T15:00:00Z",
    "publish_at": "2026-12-31T16:00:00+01:00",
    "uploaded_at": "2026-12-30T20:07:42+00:00"
+  },
+  {
+   "tag": "video-20270101-slot2",
+   "video_id": "bU6HEGRTeFo",
+   "title": "He Sprayed Salt on a Road With No Snow \u2744\ufe0f #shorts",
+   "mode": "scheduled 2027-01-01T15:00:00Z",
+   "publish_at": "2027-01-01T16:00:00+01:00",
+   "uploaded_at": "2026-12-31T20:11:07+00:00"
   }
  ]
 }
