@@ -1,0 +1,5 @@
+# Water tower — 2 Jan 2027 slot2, LANE video (N21)
+Title idea: `She Pumped Her Town's Water Into the Sky 💧 #shorts` (1 Jan starts "He…" ✔)
+Hero: water engineer ~45, South Asian woman, navy work jacket, yellow hard hat, clipboard. Rival: water boss of the town across the river, ~55, stout, white moustache, tweed waistcoat, flat cap.
+World: two small towns facing each other over a river; hers with a big shiny silver spherical tower on legs (ladder, catwalk, riser pipe, level gauge), his with a red pump house and roaring pumps. Midnight blue → bright morning → noon → dusk.
+Per line: 1 night, pump hums, water rising inside the cutaway ball · 2 dark windows · 3–4 rival laughs across the river · 5 his pump house, gauge high · 6 7 AM all showers on (insert bathrooms) · 7 his gauge drops, shower sputters · 8 her shower strong, ball level dips · 9 hydrant opens, then lights out · 10 his taps dry · 11 water cooler insert · 12 cutaway: water falls from ball into pipes to houses · 13 her showers run · 14 rival, last word.
