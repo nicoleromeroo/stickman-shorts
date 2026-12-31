@@ -10,7 +10,7 @@ sidewalks, train wheels, tunnels, tyres, bridges, pillars, seawalls, fences, chi
 - **N4 Parachute hole** — built + queued 28 Dec slot2 (N3 skipped, see note).
 - **N6 White rails** — scripted 27 Dec for 29 Dec slot2 (taken before N5 so the test changes: wind/air twice in a row → heat; N5 kept).
 - ~~N6~~ **She painted the railway tracks white.** Rival: "Are the trains getting married?" · 25, 32, 38 °C · steel expands in heat and can buckle; white rails stay cooler · his track bends like spaghetti: "Got a bucket left? I do."
-- **N16 Brine stripes** — scripted 30 Dec for 1 Jan slot2 (rival is a woman plow driver).
+- **N16 Brine stripes** — scripted 30 Dec, built + queued 31 Dec for 1 Jan slot2 (rival is a woman plow driver).
 - **N21 Water tower** — scripted 31 Dec for 2 Jan slot2 (hero a woman engineer, rival a moustached water boss).
 - **N15 Escape ramp** — scripted 29 Dec for 30 Dec slot2. **N5 Steel ball** — scripted 29 Dec for 31 Dec slot2 (hero changed to a woman).
 **Unused, strongest first (re-ordered 30 Dec by the idea scout; N12 deleted: ballast vs slab track has no clear loser):**

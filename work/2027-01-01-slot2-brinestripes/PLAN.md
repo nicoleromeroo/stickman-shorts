@@ -52,3 +52,12 @@ car whoosh (L2), brush swish + tray clink + cake slide (M), scrape (O1), long pe
 5. Not done: audio.py, full render, QA, meta.json (title idea `He Sprayed Salt on a Road With No Snow ❄️ #shorts`; description: road, people and the bet are
    cartoon; brine anti-icing is real (CDOT 8–10 h before snow, white stripes, stops snow bonding; FHWA/Iowa test; MaineDOT; Alaska DOT "bond breaker");
    plowing alone works too and is the normal way, brine is less effective in deep cold), queue.
+
+## 20:40 run (31 Dec) — make it better, then ship
+Stills sheet judged as a bored stranger. Frame 0 (blue sky, seven spray fans on dry asphalt) already works; the 3 weakest moments, fixed:
+1. **J1 "Eight hours later"** was an empty purple sky → now low on his lane: white dried stripes leading into the night, the sodium lamps flick on (lampOn flicker, f 609–620), first flakes.
+2. **L1 "Three AM"** cars were specks → camera on her shoulder, a car rolls up big in the frame over the snow.
+3. **Q2 "His lane is bare"** was a low shot full of lamp shadows → raised over the median: his dark lane beside her white one, the payoff readable at a glance.
+Also: **P1 her plow** now a low front shot with a visible gap between blade and packed snow (blade riding on top); stray puff dots removed.
+Music: festive (last 4: quirky, upbeat, tense, epic; library "Jingle Bells"), seed 4171, stops at "His plow scrapes" (f 1150).
+tools/music_check.py now also reads `pick_music(D, "<preset>")` (it had been listing only old Dec 5–8 videos).

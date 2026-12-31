@@ -186,7 +186,7 @@ export default function buildWorld(api) {
       // windrow on his left shoulder behind the plow
       const wz = st.hisPlowZ ?? Z0; windrow.visible = vis && wz < Z0 - 0.5 || !!st.hisBare && vis; const wl = Math.max(0.01, Z0 - wz); windrow.scale.set(1, st.hisBare ? Z0 - ZEND : wl, 1); windrow.position.set(-5.3, 0.4, st.hisBare ? ZC : wz + wl / 2);
       // lamps
-      poolMat.opacity = 0.28 * night; lampM.emissive.set(night > 0.5 ? 0xffa030 : 0x302010);
+      const lon = st.lampOn ?? night; poolMat.opacity = 0.28 * lon; lampM.emissive.set(lon > 0.5 ? 0xffa030 : 0x302010);
       const blink = Math.floor(f / 6) % 2; [...tankB, ...hisPlow.bc, ...herPlow.bc].forEach((b, i) => (b.material.emissive.set((blink + i) % 2 ? 0xffa000 : 0x301800)));
       // tanker
       const T = st.tanker; tanker.visible = !!T; if (T) { setPos(tanker, { x: HXL, z: T.z }); spin(tankW, T.z, 0.55); }

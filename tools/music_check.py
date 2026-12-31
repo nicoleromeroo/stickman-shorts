@@ -12,7 +12,7 @@ rows = []
 for f in sorted(glob.glob("work/20*/audio.py")):
     d = os.path.dirname(f)
     if me and os.path.normpath(d) == me: continue
-    m = re.search(r'preset\s*=\s*"(\w+)"', open(f).read()) or re.search(r'music\("(\w+)"', open(f).read())
+    m = re.search(r'pick_music\(D, "(\w+)"', open(f).read()) or re.search(r'preset\s*=\s*"(\w+)"', open(f).read()) or re.search(r'music\("(\w+)"', open(f).read())
     if m: rows.append((d, "chip" if m.group(1) == "chiptune" else m.group(1)))
 last = rows[-8:]
 print("last videos (oldest first):")
