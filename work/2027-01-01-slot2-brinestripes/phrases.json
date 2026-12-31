@@ -1,0 +1,233 @@
+[
+ {
+  "text": "He's spraying salt water on a dry road,",
+  "t0": 0.0,
+  "t1": 2.411,
+  "f0": 0,
+  "f1": 72
+ },
+ {
+  "text": "under a blue sky.",
+  "t0": 2.411,
+  "t1": 3.75,
+  "f0": 72,
+  "f1": 112
+ },
+ {
+  "text": "Not a cloud anywhere.",
+  "t0": 3.986,
+  "t1": 5.361,
+  "f0": 120,
+  "f1": 161
+ },
+ {
+  "text": "His tanker crawls down the empty highway,",
+  "t0": 5.643,
+  "t1": 8.237,
+  "f0": 169,
+  "f1": 247
+ },
+ {
+  "text": "leaving thin wet lines.",
+  "t0": 8.237,
+  "t1": 9.793,
+  "f0": 247,
+  "f1": 294
+ },
+ {
+  "text": "At the depot,",
+  "t0": 9.999,
+  "t1": 10.882,
+  "f0": 300,
+  "f1": 326
+ },
+ {
+  "text": "the plow driver laughs.",
+  "t0": 10.882,
+  "t1": 11.986,
+  "f0": 326,
+  "f1": 360
+ },
+ {
+  "text": "Did the snow call in sick?",
+  "t0": 12.21,
+  "t1": 13.493,
+  "f0": 366,
+  "f1": 405
+ },
+ {
+  "text": "Her lane gets nothing.",
+  "t0": 13.729,
+  "t1": 14.83,
+  "f0": 412,
+  "f1": 445
+ },
+ {
+  "text": "It costs nothing.",
+  "t0": 15.039,
+  "t1": 16.38,
+  "f0": 451,
+  "f1": 491
+ },
+ {
+  "text": "Her coffee is still hot.",
+  "t0": 16.617,
+  "t1": 17.794,
+  "f0": 499,
+  "f1": 534
+ },
+ {
+  "text": "His lines dry into white stripes.",
+  "t0": 18.003,
+  "t1": 20.063,
+  "f0": 540,
+  "f1": 602
+ },
+ {
+  "text": "Eight hours later,",
+  "t0": 20.311,
+  "t1": 21.305,
+  "f0": 609,
+  "f1": 639
+ },
+ {
+  "text": "the first flakes.",
+  "t0": 21.305,
+  "t1": 22.299,
+  "f0": 639,
+  "f1": 669
+ },
+ {
+  "text": "Midnight.",
+  "t0": 22.516,
+  "t1": 23.019,
+  "f0": 675,
+  "f1": 691
+ },
+ {
+  "text": "Ten centimetres.",
+  "t0": 23.224,
+  "t1": 24.25,
+  "f0": 697,
+  "f1": 728
+ },
+ {
+  "text": "Both roads are white.",
+  "t0": 24.447,
+  "t1": 25.6,
+  "f0": 733,
+  "f1": 768
+ },
+ {
+  "text": "Three AM.",
+  "t0": 25.836,
+  "t1": 26.646,
+  "f0": 775,
+  "f1": 799
+ },
+ {
+  "text": "Cars press her snow down hard,",
+  "t0": 26.84,
+  "t1": 28.027,
+  "f0": 805,
+  "f1": 841
+ },
+ {
+  "text": "glued to the road.",
+  "t0": 28.027,
+  "t1": 28.818,
+  "f0": 841,
+  "f1": 865
+ },
+ {
+  "text": "Ever greased a baking tray before the cake goes in?",
+  "t0": 28.947,
+  "t1": 32.478,
+  "f0": 868,
+  "f1": 974
+ },
+ {
+  "text": "Nothing sticks.",
+  "t0": 32.693,
+  "t1": 33.806,
+  "f0": 981,
+  "f1": 1014
+ },
+ {
+  "text": "His dried salt sits between road and snow,",
+  "t0": 34.308,
+  "t1": 36.963,
+  "f0": 1029,
+  "f1": 1109
+ },
+ {
+  "text": "like that grease.",
+  "t0": 37.169,
+  "t1": 38.125,
+  "f0": 1115,
+  "f1": 1144
+ },
+ {
+  "text": "His plow scrapes,",
+  "t0": 38.326,
+  "t1": 39.461,
+  "f0": 1150,
+  "f1": 1184
+ },
+ {
+  "text": "and the snow peels off in one long sheet.",
+  "t0": 39.632,
+  "t1": 42.05,
+  "f0": 1189,
+  "f1": 1262
+ },
+ {
+  "text": "Black road.",
+  "t0": 42.258,
+  "t1": 43.157,
+  "f0": 1268,
+  "f1": 1295
+ },
+ {
+  "text": "Her plow rides right over the packed snow.",
+  "t0": 43.677,
+  "t1": 46.005,
+  "f0": 1310,
+  "f1": 1380
+ },
+ {
+  "text": "Sunrise.",
+  "t0": 46.227,
+  "t1": 46.951,
+  "f0": 1387,
+  "f1": 1409
+ },
+ {
+  "text": "His lane is bare.",
+  "t0": 47.175,
+  "t1": 48.233,
+  "f0": 1415,
+  "f1": 1447
+ },
+ {
+  "text": "Hers is still white.",
+  "t0": 48.473,
+  "t1": 49.623,
+  "f0": 1454,
+  "f1": 1489
+ },
+ {
+  "text": "The snow didn't call in sick.",
+  "t0": 49.84,
+  "t1": 51.396,
+  "f0": 1495,
+  "f1": 1542
+ },
+ {
+  "text": "It just couldn't stick.",
+  "t0": 51.68,
+  "t1": 52.898,
+  "f0": 1550,
+  "f1": 1587
+ }
+]
