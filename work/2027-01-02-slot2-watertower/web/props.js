@@ -53,9 +53,10 @@ export const gush = (t) => (p) => { const g = p.g; g.globalAlpha = 0.92;
   p.ell(200, 150, 48, 26, "#ffffff", 0); g.globalAlpha = 1; };
 /** hydrant arc across the street (800x300, nozzle at left middle) */
 export const arc = (t) => (p) => { const g = p.g; g.globalAlpha = 0.9;
-  for (let w = 0; w < 3; w++) { const pts = []; for (let i = 0; i <= 20; i++) { const x = 20 + i * 38, y = 150 - 110 * Math.sin(Math.PI * i / 22) + w * 10; pts.push([x, y]); } p.band(pts, w === 1 ? "#ffffff" : "#aee0ff", 18 - w * 4, 0, "round"); }
-  for (let i = 0; i < 16; i++) { const k = (t + i / 16) % 1, x = 20 + 760 * k, y = 150 - 110 * Math.sin(Math.PI * k * 20 / 22) + 18 * Math.sin(i * 3); p.ell(x, y, 8, 8, "#ffffff", 0); }
-  p.ell(770, 250, 60, 30, "#d8f0ff", 0); g.globalAlpha = 1; };
+  for (let w = 0; w < 3; w++) { const pts = []; for (let i = 0; i <= 20; i++) { const x = 20 + i * 38, y = 150 - 110 * Math.sin(Math.PI * i / 22) + w * 10; pts.push([x, y]); } p.band(pts, w === 1 ? "#ffffff" : "#8fd0ff", 44 - w * 10, 0, "round"); }
+  for (let i = 0; i < 16; i++) { const k = (t + i / 16) % 1, x = 20 + 760 * k, y = 150 - 110 * Math.sin(Math.PI * k * 20 / 22) + 18 * Math.sin(i * 3); p.ell(x, y, 14, 14, "#ffffff", 0); }
+  for (let i = 0; i < 9; i++) { const k = (t + i / 9) % 1; p.ell(740 + 50 * Math.sin(i * 2.1), 240 - 80 * k, 30 - 18 * k, 24 - 14 * k, i % 2 ? "#ffffff" : "#cfeeff", 0); }
+  p.ell(760, 262, 70, 30, "#d8f0ff", 0); g.globalAlpha = 1; };
 /** thin tap stream (100x400) k: 1 steady, 0.5 coughing spurts, 0 drip */
 export const tap = (t, k = 1) => (p) => { if (k >= 0.9) { p.band([[50, 0], [50, 400]], "#9ad8ff", 16, 0); p.band([[46, 0], [46, 400]], "#ffffff", 4, 0); p.ell(50, 392, 30, 8, "#cfeeff", 0); return; }
   if (k > 0.3) { for (let i = 0; i < 3; i++) { const y = ((t * 400) + i * 140) % 400; p.ell(50, y, 18, 26, "#9ad8ff", 3); } p.ell(44, 10, 20, 12, "#e8f8ff", 3); return; }

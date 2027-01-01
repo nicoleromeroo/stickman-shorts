@@ -7,6 +7,7 @@
 //  bath (x = BX): tiled bathroom, shower head, sink + tap, mirror; tile colour swaps his (mint) / hers (coral).
 //  cooler (x = QX): office corner with a water cooler (blue bottle on top), an unplugged cable on the floor.
 //  dio (x = DX): cutaway diorama: small tower, riser, pipe under the street, three cut houses with taps; flowing water in the pipes.
+export const CHIMS = [];
 export const TX = -36, TZ = 0, BY = 31, BR = 7;            // tower ball centre
 export const PHX = 30, PHZ = -8;                           // his pump station
 export const PUMPS = [[22.5, -15], [22.5, -8], [22.5, -1]];  // his pumps (x, z)
@@ -78,6 +79,7 @@ export default function buildWorld(api) {
     box(toon("hb" + body, { color: body }), g, [w, h, d], [0, h / 2, 0]);
     frustum([0, 0], [w + 0.6, d + 0.6], h, [0, 0], [w + 0.6, 0.15], h + 2.2, toon("hr" + roof, { color: roof }), [3, 3], g);
     box(toon("hchim", { color: "#8a5a4a" }), g, [0.6, 1.4, 0.6], [w * 0.28, h + 1.6, 0.9]);
+    if (side === "her" && z > 15 && z < 30) CHIMS.push([x + Math.cos(ry) * w * 0.28 + Math.sin(ry) * 0.9, h + 2.3, z - Math.sin(ry) * w * 0.28 + Math.cos(ry) * 0.9]);
     const wm = winMats[side];
     for (const fx of [-w * 0.27, w * 0.27]) for (let fl = 0; fl < (h > 4 ? 2 : 1); fl++) { const m = box(wm[(k + fl + (fx > 0 ? 1 : 0)) % 3], g, [1.0, 1.1, 0.06], [fx, 1.6 + fl * 2.6, d / 2 + 0.03]); m.castShadow = false; }
     box(toon("hdoor", { color: "#4a2a1a" }), g, [0.9, 1.9, 0.08], [0, 0.95, d / 2 + 0.04]); return g; };
@@ -91,9 +93,9 @@ export default function buildWorld(api) {
     const hy = grp(HYX, 0, HYZ, town); cyl(0.32, 0.36, 1.0, redM, 12, hy).position.y = 0.5; sph(0.34, redM, hy, 10).position.y = 1.02; cyl(0.12, 0.12, 0.16, yelM, 8, hy).position.y = 1.38;
     const n = cyl(0.14, 0.14, 0.34, redM, 8, hy); n.rotation.x = Math.PI / 2; n.position.set(0, 0.7, 0.4); const n2 = cyl(0.11, 0.11, 0.3, redM, 8, hy); n2.rotation.z = Math.PI / 2; n2.position.set(0.38, 0.7, 0); }
   // power poles along both banks
-  const poles = [];
+  const poles = [], WIRES = [];
   for (const [x, z] of [[18, -30], [18, 6], [18, 24], [-18, -30], [-18, -12], [-18, 6], [-18, 24]]) { const p = grp(x, 0, z, town); cyl(0.16, 0.2, 9, woodM, 8, p).position.y = 4.5; box(woodM, p, [2.4, 0.2, 0.2], [0, 8.4, 0]); poles.push(p); }
-  for (const x of [18, -18]) for (const dx of [-1, 1]) { const w = rod(darkM, town, [x + dx, 8.55, -30], [x + dx, 8.55, 24], 0.03, 4); w.castShadow = false; }
+  for (const x of [18, -18]) for (const dx of [-1, 1]) { const w = rod(darkM, town, [x + dx, 8.55, -30], [x + dx, 8.55, 24], 0.03, 4); w.castShadow = false; if (x < 0) WIRES.push(w); }
 
   // ---- HER water tower ----
   const tower = grp(TX, 0, TZ, town);
@@ -242,11 +244,12 @@ export default function buildWorld(api) {
   let pumpAng = 0, lastF = null;
   return {
     update(st, f, shot) {
+      WIRES.forEach((m) => { m.visible = !(shot && shot.id === "A1"); });
       const set = shot.set; town.visible = set === "town"; bath.visible = set === "bath"; cool.visible = set === "cool"; dio.visible = set === "dio";
       const night = !!st.night; stars.visible = night && set === "town"; moon.visible = night && set === "town";
       herLampL.intensity = night ? 40 : 0; yardL.intensity = night ? 70 : 0; hisLampL.intensity = night ? 40 : 0; floodL.intensity = night ? 160 : 0;
       // windows
-      ["her", "his"].forEach((s) => winMats[s].forEach((m, i) => { const on = (st.winOn ?? 0) > i / 3 + 0.01 && !(st.outage && s === "his" && false); m.color.set(on ? "#ffe08a" : night ? "#1a2240" : "#5a7aa0"); m.emissive.set(on ? 0x806020 : 0x000000); }));
+      ["her", "his"].forEach((s) => winMats[s].forEach((m, i) => { const on = (st.winOn ?? 0) > i / 3 + 0.01 && !(st.outage && s === "his" && false); m.color.set(on ? "#ffd24a" : night ? "#1a2240" : "#2e3e60"); m.emissive.set(on ? 0xc07000 : 0x000000); }));
       hpWin.material.emissive.set(st.outage ? 0x000000 : 0xa07020); hpWin.material.color.set(st.outage ? "#3a4050" : "#ffd890");
       psWins.forEach((w) => { w.material.emissive.set(st.outage ? 0x000000 : 0xa07020); w.material.color.set(st.outage ? "#3a4050" : "#ffd890"); });
       panLamps.forEach((l, i) => { l.material.emissive.set(st.outage ? 0x000000 : i % 3 === 2 ? 0x802010 : 0x108030); l.material.color.set(st.outage ? "#2a2a30" : i % 3 === 2 ? "#ff5a2a" : "#2aff6a"); });

@@ -7,7 +7,7 @@
 // "Scared of the ground? No. Just above it."
 import { camFromKeys, ss, easeOut, clamp, lerp, idle, blinkAt, q, ramp } from "/engine3d/motion.js";
 import * as K from "./props.js";
-import { TX, TZ, BY, BR, PUMPS, GX, GZ, HYX, HYZ, HPX, HPZ, CTX, CTZ, BX, QX, DX } from "./world.js";
+import { CHIMS, TX, TZ, BY, BR, PUMPS, GX, GZ, HYX, HYZ, HPX, HPZ, CTX, CTZ, BX, QX, DX } from "./world.js";
 import { capAt } from "./captions.js";
 export const FRAMES = 1670;
 const S = (id, a, b, set, light, shadowR = 30) => ({ id, a, b, set, light, shadowR });
@@ -51,7 +51,7 @@ export const worldAt = (f) => {
 const C = (f, pos, look, fov, roll = 0, ease, via) => ({ f, pos, look, fov, roll, ease, via });
 const CLK = [CTX, 16.5, CTZ + 2.25];
 const CAMS = {
-  A1: [C(0, [-12, 6, 21], [-35, 24, 1], 50, -3), C(75, [-13, 8.5, 19], [-35.5, 25.5, 1], 48, 0)],
+  A1: [C(0, [-14, 1.3, 22.5], [-36, 14, 0], 64, -3), C(75, [-14.5, 1.35, 21.6], [-36, 14.5, 0], 64, 0)],
   A2: [C(76, [-15, 27, 17], [-36, 30, 0], 46, 2), C(142, [-17, 28.5, 15], [-36, 30.2, 0], 44, -1)],
   A3: [C(143, [-46.5, 11.5, 12], [CTX, 17.5, CTZ], 44, 0), C(173, [-47, 12.5, 10], [CTX, 17.5, CTZ], 40, 2)],
   B: [C(174, [HPX + 3.0, 1.5, HPZ + 5.6], [HPX + 0.8, 1.2, HPZ + 0.4], 46, 0), C(206, [HPX + 2.8, 1.45, HPZ + 5.0], [HPX + 0.8, 1.2, HPZ + 0.4], 42, -2)],
@@ -63,7 +63,7 @@ const CAMS = {
   F2: [C(489, [12.2, 1.6, 17.5], [28, 5, 6], 50, 0), C(515, [12.6, 1.7, 17.0], [28, 5.5, 6], 48, -1)],
   F3: [C(516, [GX - 3.6, 2.4, GZ + 0.9], [GX - 0.15, 2.5, GZ], 40, 0), C(549, [GX - 3.1, 2.45, GZ + 0.8], [GX - 0.15, 2.55, GZ], 38, 3)],
   G1: [C(550, [-46.5, 11.5, 12], [CTX, 17.5, CTZ], 44, 0), C(579, [-47, 12.5, 10], [CTX, 17.5, CTZ], 40, -2)],
-  G2: [C(580, [-11, 7, 50], [-28, 5, 26], 50, 0), C(630, [-12, 10, 48], [-31, 12, 14], 50, 1)],
+  G2: [C(580, [-27, 2.6, 31.5], [-50, 3.2, 24.5], 50, 0), C(630, [-27.5, 3.2, 31.2], [-50, 5.5, 23.5], 48, 1)],
   G3: [C(631, [BX - 0.5, 1.55, 1.7], [BX - 1.65, 1.45, -0.9], 46, 0), C(683, [BX - 0.6, 1.5, 1.4], [BX - 1.65, 1.45, -0.9], 42, -2)],
   H1: [C(684, [15.6, 2.3, -13], [21.5, 1.5, -6.5], 46, 0), C(711, [16.2, 2.1, -12.2], [21.5, 1.5, -6.5], 42, 3)],
   H2a: [C(712, [BX - 1.1, 1.75, 0.4], [BX - 1.65, 2.15, -0.9], 42, 0), C(750, [BX - 1.2, 1.8, 0.2], [BX - 1.65, 2.2, -0.9], 38, 2)],
@@ -116,8 +116,8 @@ export const actorsAt = (f, cp) => {
   const camPos = cp && cp.isVector3 ? [cp.x, cp.y, cp.z] : cp;
   const s = shotAt(f).id, out = [];
   // ---- midnight: the ball fills ----
-  if (s === "A1" || s === "A2") out.push(fx("gush", "g" + ph(f, 7, 0), K.gush(ph(f, 7, 0)), [TX, BY - 0.2, TZ - 0.9], s === "A1" ? 5 : 4.4, 400, 400, { tint: "#ffffff" }));
-  if (s === "A1") out.push(her(f, [HPX + 1.6, 0, HPZ + 1.6], { expr: "smile_closed", armR: "hold", heldR: K.clipboard, look: -0.5 }));
+  if (s === "A1" || s === "A2") out.push(fx("gush", "g" + ph(f, 7, 0), K.gush(ph(f, 7, 0)), [TX, BY - 0.2, TZ - 0.9], s === "A1" ? 9 : 5.5, 400, 400, { tint: "#ffffff" }));
+  if (s === "A1") out.push(her(f, [HPX + 5.2, 0, HPZ + 5.0], { expr: "smile_closed", armR: "hold", heldR: K.clipboard, armL: Math.floor(f / 18) % 2 ? "raise" : "hip", look: -0.5 }));
   if (s === "B") out.push(her(f, [HPX + 1.7, 0, HPZ + 1.2], { expr: f < 190 ? "smile_closed" : "smile", armR: "hold", heldR: K.clipboard, armL: "hip", look: -0.5, headTilt: 2 * Math.sin(f * 0.2) }));
   // ---- him across the river ----
   if (s === "D1" && f > 272) out.push(him(f, [19.5, 0, 10.5], { expr: "grin", armL: "hip", armR: "hip" }));
@@ -134,7 +134,7 @@ export const actorsAt = (f, cp) => {
   // ---- noon: hydrant drill ----
   if (s === "J2") out.push(person("ff", K.FIRE, [HYX - 0.2, 0, HYZ + 1.2], { seed: 5, blink: blinkAt(f, 5), tilt: br(f, 5), after: K.fireLook, h: 1.95, expr: f < 940 ? "neutral" : "smile_closed", armR: Math.floor(f / 7) % 2 ? "out" : "hold", heldR: K.wrench, look: -0.5 }));
   if (s === "J3") { out.push(person("ff", K.FIRE, [HYX - 1.2, 0, HYZ + 1.0], { seed: 5, blink: blinkAt(f, 5), tilt: br(f, 5), after: K.fireLook, h: 1.95, expr: "smile", armL: "hip", armR: "raise", heldR: K.wrench }));
-    const t = ph(f, 10, 0); out.push(fx("arc", "arc" + t, K.arc(t), sideOf(camPos, [HYX + 0.2, -0.75, HYZ + 0.5], 3.7), 3.0, 800, 300, { tint: "#ffffff" })); }
+    const t = ph(f, 10, 0); out.push(fx("arc", "arc" + t, K.arc(t), sideOf(camPos, [HYX + 0.2, -1.3, HYZ + 0.5], 4.6), 4.4, 800, 300, { tint: "#ffffff" })); }
   // ---- power goes out ----
   if (s === "K1" && f >= 1030 && f < 1044) { const t = q((f - 1030) / 14, 0.1); out.push(fx("spk", "spk" + t, K.sparks(t), [25.0, 5.6, -0.6], 1.8, 300, 300, { tint: "#ffffff" })); }
   if (s === "K3") { const k = f < 1106 ? 0.5 : f < 1126 ? 0.1 : -1; if (k >= 0) out.push(fx("tp", "tp" + ph(f, 6, 0) + k, K.tap(ph(f, 6, 0), k), [BX + 1.1, 0.99, -1.26], 0.23, 100, 400, { tint: "#ffffff" }));
