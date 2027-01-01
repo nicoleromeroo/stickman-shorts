@@ -1,7 +1,7 @@
 # Topics log
 
 ## What worked (Growth Plan v2: every Short above 3,000 views gets a line: frame 0 · line 1 · joke · stay %)
-- 29 Dec white rails, 21,159 views by 31 Dec (first Short past 3,000 and past 10,000; stay/watched not in yet): frame 0 = she rolls white paint onto a steel rail in blazing sun, track worker small behind · line 1 "She paints a railway track white, by hand, in the blazing sun." · joke "Are your trains getting married?" → "His just missed the wedding." · heat test in clock steps (9:00 / noon / 3:00 + °C), rails buckle on screen.
+- 29 Dec white rails, 21,159 views by 31 Dec (first Short past 3,000 and past 10,000; 1 Jan: 21,479 views, stay 54 %, watched 98 %, second 10 at 112 %; 0 comments/shares/subs in the first 4,277 views; full analysis in CLAUDE.md "v2.1 FUNNIER"): frame 0 = she rolls white paint onto a steel rail in blazing sun, track worker small behind · line 1 "She paints a railway track white, by hand, in the blazing sun." · joke "Are your trains getting married?" → "His just missed the wedding." · heat test in clock steps (9:00 / noon / 3:00 + °C), rails buckle on screen.
 
 Every video ever made. The daily run reads this to avoid repeats.
 

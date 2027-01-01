@@ -13,6 +13,32 @@ speed: queue fewer videos rather than a bad one.
 Goal: break the ~1,000-view ceiling first (one Short > 3,000, then > 10,000), then 100 → 500 → 1,000 subscribers.
 Organic growth only: never buy, trade or fake subscribers/views/comments.
 
+### v2.1 FUNNIER (Nicole, 1 Jan 2027) — wins over the numbered points below where they differ
+Nicole wants the videos to make people laugh and think "this is SO stupid… wait, why does that work?". Same lane, same truth rules, more comedy.
+
+**Why white rails (29 Dec) got 21k when its neighbours got 1–1.8k** (`stats_deep.json`, first 4,277 views; one video, so a strong hint, not proof):
+- The hook was NOT better: stay 54 %, normal for us. The difference is that people who stayed did not leave: watched 98 % (median 57 %).
+  Retention at second 10: 112 % (median 75 %, crane 91 %, strawberries ~93 %). Halfway: 96 % (median 50 %). Over 100 % = replays.
+- It stayed on ONE satisfying, silly, instantly readable action (roller, white paint, rail) for almost 8 seconds. The others cut to the rival or the next step at
+  second 4–7 and lost 10–20 points right there ("Her neighbour is tucking…" −17, "She straps it on…" −20, "goes home for dinner" −10).
+- Familiar object, no explaining needed, very short lines (Noon. / Thirty-two degrees.), only one comparison, and the joke (wedding) was ALSO visible: ribbon on the train, petals.
+- Weak spot: 0 comments, 0 shares and 0 subscribers in that data. People watched, nobody reacted. That is what the comedy has to fix.
+- Counter-example: the Pokémon video (13 Dec) was also watched 98 % and stopped at 1,018 views. Watching to the end is needed, not a guarantee.
+
+**Rules from the 4 Jan video on:**
+a) **Seconds 0–8 stay on the stupid act.** No cut to the rival, no new place, no backstory. It gets sillier inside those 8 s (another stroke, a second one, a bystander staring).
+   The act must be satisfying to watch: painting, pouring, rolling, stamping, filling, marching.
+b) **The narrator and hero are deadpan.** The hero never explains, never reacts, just carries on. The narrator says absurd things in a flat voice. No "haha", no "crazy", no puns that need explaining.
+c) **The joke is a running gag, three times:** rival says it → it shows up as a picture in the middle → it comes back as the last line. At least 3 laughs per video, one before second 12,
+   and at least 2 of them work with the sound off (an animal's stare, a prop, a face falling).
+d) **Let the viewer think it's stupid:** hold the "why?" until about 60 %. Explain in max two short lines, using a picture from home.
+e) The rival loses pride, never health. We laugh at a situation, never at a group, a country, a body or a job.
+f) Still no "comment below" and no question to the audience. The last line should be one people want to quote or send to a friend.
+g) Order of stories: go by the "FUNNY ORDER" in `ideas.md`. Animals are welcome (reindeer brought the most subscribers of any video in the 28-day table: 6).
+h) Scoreboard: main target is now **watched ≥ 85 %** and retention at second 10 ≥ 100 %; stay ≥ 55 % is enough. Also log comments and shares per 1,000 views.
+i) Scripts for 2 and 3 Jan are already voiced: keep them, don't re-voice. Only apply (a) and add silent visual gags.
+**Decision point:** the "one Short above 3,000 / 10,000" test is passed. On 10 Jan compare the funny ones (4 Jan on) with 26 Dec–3 Jan and tell Nicole honestly if funnier did better, worse or the same.
+
 **What our own 123 Shorts showed (15 Nov–22 Dec, `stats_deep.json` + Studio):**
 - YouTube shows almost every Short to ~1,000 strangers, then stops. Best ever 2,091 views. Studio: 53.8 % stayed, 46.2 % swiped away (28 days).
 - The audience is NOT Gen Z: 13–24 is about a third, **25–44 more than half**; 28 % of watch time is on TV, 97 % are new viewers, US first.
