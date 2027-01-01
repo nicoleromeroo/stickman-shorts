@@ -46,3 +46,9 @@ Meta (for 20:40): title `She Pumped Her Town's Water Into the Sky 💧 #shorts`;
 3. **G2 "every shower turns on"**: windows lighting up are small on the roofs shot; no shower-steam from the houses. Consider puffs from every chimney/vent, or cut to a grid of lit bathroom windows.
 4. Smaller: H1 and K2 reuse the same flywheel framing; F2 "No tower" is a medium on him with little skyline; O1 telephoto of him is readable but flat (no her in the foreground, removed because she fell out of frame); the cutaway ball's inside is plain grey; the steam cards were removed from her shower (they read as blobs).
 5. Not done: audio.py, full render, QA, meta.json, add_credit, queue.
+
+## 20:40 run (1 Jan) — fixed and shipped
+1. Frame 0 / A1: low wide from her side of the pump house, her (hard hat, clipboard, waving arm) in front of the humming pump, the tower with the cutaway ball above; the power wires that crossed the ball are hidden in A1.
+2. G2 "every shower": camera between the house rows looking at the fronts; lit windows are now strong orange on dark blue instead of yellow on cream (they were invisible).
+3. J3 hydrant arc: twice as thick, bigger card, spray splash at the far end.
+Music: quirky ("Carefree", Kevin MacLeod), stops at "so gravity alone" (f1359). Queued as video-20270102-slot2, state.json: scheduled 2027-01-02T16:00+01:00.
