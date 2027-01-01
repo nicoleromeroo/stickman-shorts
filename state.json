@@ -1,5 +1,5 @@
 {
- "uploaded_count": 142,
+ "uploaded_count": 143,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1137,6 +1137,14 @@
    "mode": "scheduled 2027-01-01T15:00:00Z",
    "publish_at": "2027-01-01T16:00:00+01:00",
    "uploaded_at": "2026-12-31T20:11:07+00:00"
+  },
+  {
+   "tag": "video-20270102-slot2",
+   "video_id": "imOYFCuJ9hY",
+   "title": "She Pumped Her Town's Water Into the Sky \ud83d\udca7 #shorts",
+   "mode": "scheduled 2027-01-02T15:00:00Z",
+   "publish_at": "2027-01-02T16:00:00+01:00",
+   "uploaded_at": "2027-01-01T20:10:05+00:00"
   }
  ]
 }
