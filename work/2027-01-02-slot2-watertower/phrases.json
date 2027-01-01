@@ -1,0 +1,233 @@
+[
+ {
+  "text": "She's pumping her whole town's water up into a steel ball on stilts,",
+  "t0": 0.0,
+  "t1": 4.758,
+  "f0": 0,
+  "f1": 143
+ },
+ {
+  "text": "at midnight.",
+  "t0": 4.758,
+  "t1": 5.598,
+  "f0": 143,
+  "f1": 168
+ },
+ {
+  "text": "The pump hums.",
+  "t0": 5.799,
+  "t1": 6.694,
+  "f0": 174,
+  "f1": 201
+ },
+ {
+  "text": "Every window is dark.",
+  "t0": 6.898,
+  "t1": 8.105,
+  "f0": 207,
+  "f1": 243
+ },
+ {
+  "text": "Across the river,",
+  "t0": 8.323,
+  "t1": 9.537,
+  "f0": 250,
+  "f1": 286
+ },
+ {
+  "text": "the other town's water boss laughs.",
+  "t0": 9.537,
+  "t1": 11.48,
+  "f0": 286,
+  "f1": 344
+ },
+ {
+  "text": "Is your water scared of the ground?",
+  "t0": 11.677,
+  "t1": 13.354,
+  "f0": 350,
+  "f1": 401
+ },
+ {
+  "text": "His pumps push water straight into the pipes.",
+  "t0": 13.589,
+  "t1": 16.122,
+  "f0": 408,
+  "f1": 484
+ },
+ {
+  "text": "No tower.",
+  "t0": 16.315,
+  "t1": 16.967,
+  "f0": 489,
+  "f1": 509
+ },
+ {
+  "text": "Great pressure.",
+  "t0": 17.191,
+  "t1": 18.084,
+  "f0": 516,
+  "f1": 543
+ },
+ {
+  "text": "Seven AM.",
+  "t0": 18.334,
+  "t1": 19.145,
+  "f0": 550,
+  "f1": 574
+ },
+ {
+  "text": "Every shower in both towns turns on at once.",
+  "t0": 19.35,
+  "t1": 22.594,
+  "f0": 580,
+  "f1": 678
+ },
+ {
+  "text": "His pumps roar,",
+  "t0": 22.805,
+  "t1": 23.724,
+  "f0": 684,
+  "f1": 712
+ },
+ {
+  "text": "and his showers start to sputter.",
+  "t0": 23.724,
+  "t1": 26.175,
+  "f0": 712,
+  "f1": 785
+ },
+ {
+  "text": "Hers keep pouring.",
+  "t0": 26.439,
+  "t1": 27.58,
+  "f0": 793,
+  "f1": 827
+ },
+ {
+  "text": "Her ball just drains a little.",
+  "t0": 27.823,
+  "t1": 29.665,
+  "f0": 835,
+  "f1": 890
+ },
+ {
+  "text": "Noon.",
+  "t0": 29.898,
+  "t1": 30.334,
+  "f0": 897,
+  "f1": 910
+ },
+ {
+  "text": "Firefighters open a hydrant on his street for a drill.",
+  "t0": 30.554,
+  "t1": 33.543,
+  "f0": 917,
+  "f1": 1006
+ },
+ {
+  "text": "Then the power goes out.",
+  "t0": 33.756,
+  "t1": 34.939,
+  "f0": 1013,
+  "f1": 1048
+ },
+ {
+  "text": "His pumps stop.",
+  "t0": 35.173,
+  "t1": 35.801,
+  "f0": 1055,
+  "f1": 1074
+ },
+ {
+  "text": "His taps cough,",
+  "t0": 35.969,
+  "t1": 36.926,
+  "f0": 1079,
+  "f1": 1108
+ },
+ {
+  "text": "and go dry.",
+  "t0": 36.926,
+  "t1": 37.882,
+  "f0": 1108,
+  "f1": 1136
+ },
+ {
+  "text": "Ever filled a cup at a water cooler?",
+  "t0": 38.035,
+  "t1": 40.842,
+  "f0": 1141,
+  "f1": 1225
+ },
+ {
+  "text": "The bottle sits on top.",
+  "t0": 41.048,
+  "t1": 42.267,
+  "f0": 1231,
+  "f1": 1268
+ },
+ {
+  "text": "No pump.",
+  "t0": 42.482,
+  "t1": 43.143,
+  "f0": 1274,
+  "f1": 1294
+ },
+ {
+  "text": "Her ball sits above every roof,",
+  "t0": 43.373,
+  "t1": 45.301,
+  "f0": 1301,
+  "f1": 1359
+ },
+ {
+  "text": "so gravity alone pushes water into every pipe.",
+  "t0": 45.301,
+  "t1": 48.73,
+  "f0": 1359,
+  "f1": 1462
+ },
+ {
+  "text": "No power.",
+  "t0": 48.966,
+  "t1": 49.712,
+  "f0": 1469,
+  "f1": 1491
+ },
+ {
+  "text": "Her showers still run,",
+  "t0": 49.937,
+  "t1": 51.312,
+  "f0": 1498,
+  "f1": 1539
+ },
+ {
+  "text": "for hours.",
+  "t0": 51.534,
+  "t1": 52.533,
+  "f0": 1546,
+  "f1": 1576
+ },
+ {
+  "text": "Scared of the ground?",
+  "t0": 52.73,
+  "t1": 53.691,
+  "f0": 1582,
+  "f1": 1611
+ },
+ {
+  "text": "No.",
+  "t0": 53.892,
+  "t1": 54.301,
+  "f0": 1617,
+  "f1": 1629
+ },
+ {
+  "text": "Just above it.",
+  "t0": 54.517,
+  "t1": 55.667,
+  "f0": 1636,
+  "f1": 1670
+ }
+]
