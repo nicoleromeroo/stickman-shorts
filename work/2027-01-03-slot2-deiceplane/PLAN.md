@@ -43,3 +43,9 @@ Meta (for 20:40): title `He Gave His Plane a Hot Bath in the Snow ✈️ #shorts
 3. **N1/N2 "her wings turn white"**: white snow layer on a white wing barely reads. Add lumps/blobs on the snow layer, or make the wing slightly grey so the snow pops; N2 has her face at the window too small to see.
 4. Smaller: C clock background (terminal windows) is bright orange stripes; B passengers are only 2 faces; R stop bar are plain red cubes (no glow); J is a lamp against dark sky (few flakes visible); U plane is small in frame; K/L look similar (both queue); queue planes have no snow except a thin layer.
 5. Not done: audio.py, full render, QA, meta.json, add_credit, queue.
+
+## 20:40 run (2 Jan) — 3 weakest moments as a bored stranger, fixed
+1. **Frame 0 / A1**: pale, thin fan half behind the wing. Fan painter now deep orange, 9 thick bands + streaks + 40 drops; camera moved outboard (−40, 2.4, 4) so the truck boom, the orange blast onto the plane (windows, stripe) and the deadpan captain are all in one frame.
+2. **E1/E2 frost**: frost was invisible and the puff a flat oval. Now a blue frost sheet with white crystals lies on her wing and is swept away strip by strip; E2 is a high shot over her shoulder; the puff throws star-shaped ice sparkles.
+3. **N1/N2/Q "her wings turn white"**: white layer on a white wing did not read. Her wing now grows outlined snow lumps with the snow amount; N2 camera raised so the lumpy wing shows behind her nose.
+Also: more/bigger flakes in J. Music: sly ("Scheming Weasel faster", MacLeod), stop at f925.

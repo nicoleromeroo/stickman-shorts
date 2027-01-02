@@ -13,6 +13,7 @@ export const TRX = -27.5, TRZ = -7;                  // de-icing truck
 export const BASK = [-21.5, 8.6, -3.2];              // basket (world, at his gate)
 export const HOMEX = 3000, DX = 5000;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const hsh = (n) => { const x = Math.sin(n * 91.345 + 3.1) * 47453.5453; return x - Math.floor(x); };
 
 export default function buildWorld(api) {
   const { THREE, P, scene, toon, add, tbox, cyl, sph, R } = api;
@@ -45,7 +46,7 @@ export default function buildWorld(api) {
   const lampM = toon("diLamp", { color: "#ffe0a0", emissive: 0xffa030, ink: false });
   const em = (key, c) => toon(key, { color: c, emissive: c, ink: false });
   const blueL = em("diBlueL", "#3a7aff"), greenL = em("diGreenL", "#3aff7a"), redL = em("diRedL", "#ff2a2a"), whiteL = em("diWhiteL", "#ffffff"), amberL = em("diAmberL", "#ffb030");
-  const snowM = toon("diSnowM", { map: snowT }), snowLayerM = toon("diSnowL", { color: "#f4f8ff" });
+  const snowM = toon("diSnowM", { map: snowT }), snowLayerM = toon("diSnowL", { map: snowT }), lumpM = toon("diLump", { color: "#f7fbff" });
   const fluidM = new THREE.MeshToonMaterial({ color: "#ff9a1a", emissive: 0x7a3600, transparent: true, opacity: 0.85, gradientMap: null }); fluidM.userData.ink = false;
 
   // ================= AIRPORT =================
@@ -103,6 +104,9 @@ export default function buildWorld(api) {
     const wingG = grp(0, 3.9, -1, body);
     const wing = box(whiteM, wingG, [27, 0.36, 2.7], [0, 0, 0]);
     const snowL = box(snowLayerM, wingG, [27, 1, 2.75], [0, 0.2, 0]); snowL.visible = false;
+    const lumps = grp(0, 0, 0, wingG); lumps.visible = false;
+    for (let i = 0; i < 46; i++) { const lx = -13 + 26 * hsh(i * 3 + 1), lz = -1.2 + 2.4 * hsh(i * 7 + 2), r = 0.18 + 0.22 * hsh(i * 11 + 3); if (Math.abs(lx) < 1.6) continue;
+      const b = sph(r * 1.3, lumpM, lumps, 8); b.position.set(lx, 0, lz); }
     const snowS = box(snowLayerM, body, [8.6, 1, 1.9], [0, 7.95, 15.6]); snowS.visible = false;
     const fluid = add(new THREE.Mesh(BOX, fluidM), wingG); fluid.scale.set(27.2, 0.1, 2.9); fluid.position.set(0, 0.2, 0); fluid.castShadow = false; fluid.visible = false;
     const lights = { red: sph(0.2, redL, wingG, 8), green: sph(0.2, greenL, wingG, 8), beacon: sph(0.22, toon("diBcn" + stripe + full, { color: "#ff2a2a", emissive: 0xff0000, ink: false }), body, 8) };
@@ -116,7 +120,7 @@ export default function buildWorld(api) {
       box(darkM, body, [0.08, 1.7, 0.9], [-1.34, 2.0, -8.4]);   // door
       for (const [x, z] of [[0, -8.5], [-1.6, 0.5], [1.6, 0.5]]) { rod(greyM, body, [x, 1.0, z], [x, 0.5, z], 0.1); const w = cyl(0.5, 0.5, 0.4, darkM, 12, body); w.rotation.z = Math.PI / 2; w.position.set(x, 0.5, z); } }
     else for (const [x, z] of [[0, -8.5], [-1.6, 0.5], [1.6, 0.5]]) { const w = cyl(0.5, 0.5, 0.4, darkM, 10, body); w.rotation.z = Math.PI / 2; w.position.set(x, 0.5, z); rod(greyM, body, [x, 1.0, z], [x, 0.5, z], 0.1); }
-    return { g, body, wingG, snowL, snowS, fluid, props, lights };
+    return { g, body, wingG, snowL, snowS, fluid, props, lights, lumps };
   };
   const planes = { his: mkPlane("#1aa85a"), her: mkPlane("#e0362a") };
   const QCOL = ["#2a6ad8", "#e0a020", "#8a4ac8", "#1aa8a0", "#d85a2a", "#5a5a6a", "#2a6ad8", "#c83a6a", "#1a8a3a", "#e0a020", "#3a5ad8"];
@@ -148,7 +152,6 @@ export default function buildWorld(api) {
   const dotTex = P.ctex("diDot", 64, 64, (g) => { const gr = g.createRadialGradient(32, 32, 2, 32, 32, 30); gr.addColorStop(0, "rgba(255,255,255,1)"); gr.addColorStop(0.5, "rgba(235,242,255,0.9)"); gr.addColorStop(1, "rgba(220,235,255,0)"); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); }, { repeat: false });
   const NS = 3200, sGeo = new THREE.BufferGeometry(), sPos = new Float32Array(NS * 3); sGeo.setAttribute("position", new THREE.BufferAttribute(sPos, 3));
   const snow = new THREE.Points(sGeo, new THREE.PointsMaterial({ size: 0.12, map: dotTex, transparent: true, depthWrite: false, color: "#ffffff", sizeAttenuation: true, fog: false })); snow.frustumCulled = false; scene.add(snow);
-  const hsh = (n) => { const x = Math.sin(n * 91.345 + 3.1) * 47453.5453; return x - Math.floor(x); };
 
   // ================= HOME (sandpaper) =================
   const home = grp(HOMEX, 0, 0);
@@ -199,7 +202,7 @@ export default function buildWorld(api) {
       for (const k of ["his", "her"]) { const s = st.planes?.[k] || {}, p = planes[k]; p.g.visible = s.show !== false;
         p.g.position.set(s.x ?? (k === "his" ? HX : SX), s.y ?? 0, s.z ?? GZ); p.g.rotation.set(0, s.ry ?? 0, 0); p.body.rotation.x = s.pitch ?? 0;
         p.props.forEach((pg, i) => (pg.rotation.z = s.prop ? propAng * (i ? 1 : -1) : 0.3 * i));
-        const sn = s.snow ?? 0; p.snowL.visible = sn > 0.01; p.snowL.scale.y = 0.04 + 0.32 * sn; p.snowL.position.y = 0.18 + 0.16 * sn; p.snowS.visible = sn > 0.2; p.snowS.scale.y = 0.04 + 0.2 * sn;
+        const sn = s.snow ?? 0; p.snowL.visible = sn > 0.01; p.snowL.scale.y = 0.04 + 0.32 * sn; p.snowL.position.y = 0.18 + 0.16 * sn; p.snowS.visible = sn > 0.2; p.snowS.scale.y = 0.04 + 0.2 * sn; p.lumps.visible = sn > 0.12; { const k = clamp((sn - 0.1) * 2.5); p.lumps.children.forEach((b) => b.scale.set(1.5 * k, 0.6 * k, 1.2 * k)); p.lumps.position.y = 0.2 + 0.32 * sn; }
         p.fluid.visible = !!s.fluid; p.lights.beacon.material.emissive.set(Math.floor(f / 14) % 2 ? 0xff0000 : 0x300000); }
       queue.forEach((p, i) => { p.g.visible = set === "apt"; p.props.forEach((pg) => (pg.rotation.z = propAng + i)); p.snowL.visible = (st.snow ?? 0) > 0.5; p.snowL.scale.y = 0.06; });
       stopBar.forEach((b) => { b.material.emissive.set(st.stopbar ? 0xff1010 : 0x000000); b.material.color.set(st.stopbar ? "#ff3a3a" : "#5a1a1a"); });

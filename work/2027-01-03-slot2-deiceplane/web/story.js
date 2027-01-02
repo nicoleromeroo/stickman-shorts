@@ -33,7 +33,7 @@ export const worldAt = (f) => {
   const his = { x: HX, z: GZ, ry: 0, prop: false, fluid: true }, her = { x: SX, z: GZ, ry: 0, prop: false, snow: 0 };
   if (f < 700) st.spray = ["A1", "A2", "B", "C", "D", "G", "H"].includes(s);
   // her: frost swept, pushback, line
-  if (f < 382) her.snow = 0.03 * (1 - ramp(f, 270, 375, (t) => t));
+  
   if (s === "H") { her.z = GZ + 16 * ramp(f, 475, 520); her.prop = f > 500; }
   if (f >= 523) { Object.assign(her, { x: HOLDX, z: TWZ, ry: E, prop: true }); }
   if (f >= 846) her.snow = lerp(0.08, 0.55, ramp(f, 846, 924, (t) => t));
@@ -48,7 +48,7 @@ export const worldAt = (f) => {
   if (s === "Q2" || s === "Q1") st.herSpot = 0;
   st.planes = { his, her };
   // snow
-  st.snow = f < 573 ? 0 : f < 639 ? 0.18 : 1; st.snowSize = f < 639 ? 0.1 : 0.16; st.gSnow = f < 639 ? 0 : lerp(0.1, 0.75, ramp(f, 639, 1100, (t) => t));
+  st.snow = f < 573 ? 0 : f < 639 ? 0.45 : 1; st.snowSize = f < 639 ? 0.14 : 0.16; st.gSnow = f < 639 ? 0 : lerp(0.1, 0.75, ramp(f, 639, 1100, (t) => t));
   if (s === "V") { st.snow = 0.8; st.gSnow = 0.75; }
   st.snowC = SNOWC[s] || [0, 0, 0]; st.snowR = s === "L" || s === "K" || s === "U" || s === "Sx" ? 60 : 30;
   if (["L", "U", "K"].includes(s)) st.snowSize = 0.35;
@@ -63,13 +63,13 @@ const SNOWC = { J: [1, 6, -8], K: [HOLDX - 35, 0, TWZ + 6], L: [Q0 + 20, 0, TWZ]
 const C = (f, pos, look, fov, roll = 0, ease, via) => ({ f, pos, look, fov, roll, ease, via });
 const WGX = HX - 7;   // his left wing, mid-span
 const CAMS = {
-  A1: [C(0, [-29, 1.5, 11], [-17.5, 5.2, -1], 60, -3), C(85, [-28.3, 1.55, 10.2], [-17.5, 5.4, -1], 56, 0)],
+  A1: [C(0, [-40, 2.4, 4], [-18, 5.0, -2.5], 62, -3), C(85, [-39, 2.5, 3.6], [-18, 5.2, -2.5], 58, 0)],
   A2: [C(86, [-6.4, 1.75, -14.4], [-8.5, 1.7, -11], 40, 0), C(133, [-6.6, 1.72, -14.0], [-8.5, 1.7, -11], 36, 2)],
   B: [C(134, [-22.5, 2.7, 2.2], [-15.3, 2.6, 2.6], 44, 0), C(172, [-22.2, 2.7, 2.6], [-15.3, 2.6, 3.0], 42, -2)],
   C: [C(173, [HX + 3, 6.2, -9], [HX + 3, 7.6, -16.8], 44, 0), C(217, [HX + 3, 6.3, -10], [HX + 3, 7.6, -16.8], 38, 2)],
   D: [C(218, [-36, 6.5, -10], [5, 3, 1], 32, 0), C(258, [-35, 6.8, -9.5], [5, 3.2, 1], 28, 1)],
   E1: [C(259, [5.6, 2.6, -5.6], [5.2, 3.4, 1.4], 48, 0), C(320, [5.8, 2.9, -5.0], [5.2, 3.5, 1.4], 44, -2)],
-  E2: [C(321, [7.0, 2.9, -3.4], [5.2, 3.8, 1.2], 46, 0), C(381, [6.9, 2.9, -3.1], [5.2, 3.8, 1.2], 42, 2)],
+  E2: [C(321, [1.2, 7.0, -3.2], [7.0, 3.6, 2.8], 50, 0), C(381, [1.5, 6.8, -2.9], [7.0, 3.6, 2.8], 46, 2)],
   F: [C(382, [6.8, 3.35, -2.6], [5.1, 3.2, 0.4], 40, 0), C(414, [6.7, 3.3, -2.3], [5.1, 3.2, 0.4], 36, -3)],
   G: [C(415, [8.6, 3.0, -1.2], [-10, 4, -1.8], 44, 0), C(470, [8.4, 3.0, -1.1], [-10, 4, -1.8], 40, 2)],
   H: [C(471, [SX + 6, 8, -13], [SX, 2.5, 12], 50, 0), C(522, [SX + 4, 9, -12], [SX, 2.5, 18], 48, -1)],
@@ -80,7 +80,7 @@ const CAMS = {
   M1: [C(740, [Q0 - 2.2, 5.6, TWZ - 2.6], [Q0 + 1, 4.1, TWZ - 9], 46, 0), C(790, [Q0 - 2.0, 5.4, TWZ - 3.0], [Q0 + 1, 4.1, TWZ - 9.5], 42, 2)],
   M2: [C(791, [Q0 - 0.4, 4.9, TWZ - 6.6], [Q0 + 1.0, 4.1, TWZ - 9.4], 38, 0), C(845, [Q0 - 0.3, 4.8, TWZ - 7.0], [Q0 + 1.0, 4.1, TWZ - 9.4], 34, -2)],
   N1: [C(846, [HOLDX - 2.2, 5.6, TWZ - 2.6], [HOLDX + 1, 4.1, TWZ - 9], 46, 0), C(896, [HOLDX - 2.0, 5.4, TWZ - 3.0], [HOLDX + 1, 4.1, TWZ - 9.5], 42, -2)],
-  N2: [C(897, [HOLDX + 16, 3.6, TWZ - 9], [HOLDX + 9, 3.2, TWZ - 1], 48, 0), C(924, [HOLDX + 15.5, 3.7, TWZ - 8.5], [HOLDX + 9, 3.2, TWZ - 1], 46, 2)],
+  N2: [C(897, [HOLDX + 15, 7.5, TWZ - 10], [HOLDX + 4, 3.6, TWZ - 2], 50, 0), C(924, [HOLDX + 14.5, 7.4, TWZ - 9.5], [HOLDX + 4, 3.6, TWZ - 2], 48, 2)],
   O: [C(925, [HOMEX + 0.35, 1.3, 0.2], [HOMEX + 0.05, 0.95, -0.5], 40, 0), C(1011, [HOMEX + 0.3, 1.25, 0.05], [HOMEX + 0.05, 0.95, -0.5], 36, 2)],
   P1: [C(1012, [DX - 1, 4.2, 12], [DX, 3.8, 0], 52, 0), C(1060, [DX - 0.5, 4.2, 11.5], [DX, 3.8, 0], 50, 1)],
   P2: [C(1061, [DX + 1.5, 4.0, 9], [DX + 1, 3.6, 0], 50, 0), C(1100, [DX + 1.8, 4.0, 8.5], [DX + 1, 3.6, 0], 48, -2)],
@@ -120,7 +120,7 @@ export const actorsAt = (f, cp) => {
   if (["A1", "D", "V", "G", "H"].includes(s)) spray(out, f, camPos, s === "A1" || s === "V" ? 8.5 : 6.5);
   if (["A1", "D", "V"].includes(s)) out.push(person("wkr", K.WORKER, [BASK[0] - 0.2, BASK[1] - 0.2, BASK[2] - 0.1], { seed: 5, blink: blinkAt(f, 5), tilt: br(f, 5), after: K.workerLook, h: 1.2, bust: 420, expr: "neutral", look: 0.5 }));
   // the captain: deadpan
-  if (s === "A1") out.push(him(f, [-24.2, 0, 7.2], { expr: "neutral", armL: "hip", armR: "hip", look: 0.5 }));
+  if (s === "A1") out.push(him(f, [-33.5, 0, 1.2], { expr: "neutral", armL: "hip", armR: "hip", look: 0.5 }));
   if (s === "A2") out.push(him(f, [-8.5, 0, -11], { expr: "neutral", armL: "hip", armR: "hold", heldR: K.flashlight, look: 0.5 }),
     fx("st9", "st9" + ph(f, 30, 0), K.steamCloud(ph(f, 30, 0)), [-9.8, 0.4 + 0.6 * ph(f, 30, 0), -9.8], 2.0, 400, 400));
   // passengers
@@ -132,9 +132,15 @@ export const actorsAt = (f, cp) => {
   const sweep = Math.floor(f / 9) % 2;
   if (s === "D") out.push(her(f, [5, 1.6, 0.4], { expr: "smile_closed", armR: sweep ? "raise" : "up", heldR: K.broom, armL: "hip" }));
   if (s === "E1" || s === "E2") { out.push(her(f, [5, 1.6, 0.4], { expr: f < 300 ? "smile_closed" : "smile", armR: sweep ? "raise" : "up", heldR: K.broom, armL: sweep ? "hip" : "raise", look: 0.25 }));
-    const t = ph(f, 9, 0); out.push(fx("fp", "fp" + t, K.frostPuff(t), [5.6 + (sweep ? 0.5 : -0.2), 3.3 + 0.4 * t, 1.2], 1.8, 300, 300)); }
+    const t = ph(f, 9, 0); out.push(fx("fp", "fp" + t, K.frostPuff(t), s === "E2" ? [5.4 + (sweep ? 0.4 : -0.1), 4.3 + 0.4 * t, 2.2] : [5.6 + (sweep ? 0.5 : -0.2), 3.3 + 0.4 * t, 1.2], 1.8, 300, 300)); }
   if (s === "F") out.push(her(f, [5, 1.6, 0.4], { expr: "laugh", armR: "hold", heldR: K.broom, armL: "face", look: -0.75, headTilt: 4 * Math.sin(f * 0.6) }));
   if (s === "G") out.push(her(f, [5, 1.6, 0.4], { expr: f < 440 ? "grin" : "laugh", armR: "out", heldR: K.broom, armL: "hip", look: -0.75, headTilt: 3 * Math.sin(f * 0.4) }));
+  // frost on her wing, swept away from the tip inwards
+  if (["D", "E1", "E2", "F", "G"].includes(s)) { const c = q(0.3 * ramp(f, 265, 378, (t) => t), 0.02);
+    out.push(fx("frost", "frost" + c, (p) => { const W = 940, H = 260, x0 = c * W; p.g.fillStyle = "rgba(150,200,255,0.95)"; p.g.fillRect(x0, 0, W - x0, H);
+      for (let i = 0; i < 140; i++) { const x = x0 + ((i * 97) % 1000) / 1000 * (W - x0), y = ((i * 61) % 260); const k = 5 + (i % 4) * 2;
+        p.stroke([[x - k, y], [x + k, y]], 2, "#ffffff"); p.stroke([[x, y - k], [x, y + k]], 2, "#ffffff"); }
+      if (c > 0) for (let i = 0; i < 10; i++) p.ell(x0 + 6 * Math.sin(i), 20 + i * 24, 14, 10, "#ffffff", 0); }, [2.6 + 4.7, 4.16, 3.0], 2.6, 940, 260, { flat: true })); }
   // his wing: snow melts into the fluid (flat ripples)
   if (s === "M1" || s === "M2") for (let i = 0; i < 7; i++) { const t = ph(f, 14, i / 7); out.push(fx("rp" + i, "rp" + t, K.ripple(t), [Q0 + 0.3 + 0.9 * ((i * 37) % 3) / 2, 4.32, TWZ - 6 - (i * 53 % 7) * 0.9], 0.8, 200, 100, { flat: true })); }
   // rubber duck on her wing in the final spray

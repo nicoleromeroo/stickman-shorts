@@ -35,19 +35,22 @@ export const flashlight = (p, hx, hy, u) => { p.band([[hx - 4 * u, hy + 8 * u], 
   p.ell(hx + 38 * u, hy - 34 * u, 12 * u, 12 * u, "#fff6c0", 3 * u); };
 // ---------- effect cards ----------
 /** steaming fluid fan from a nozzle (600x600, nozzle at top-left 60,40, fan spreads down-right) */
-export const fan = (t, col = "#ff9a2a") => (p) => { const g = p.g; g.globalAlpha = 0.88;
-  for (let w = 0; w < 7; w++) { const a = 0.55 + w * 0.09, L = 560; p.band([[60, 40], [60 + Math.cos(a) * L, 40 + Math.sin(a) * L]], w % 2 ? col : "#ffd27a", 26 - Math.abs(w - 3) * 3, 0, "round"); }
-  for (let i = 0; i < 26; i++) { const k = (t + i / 26) % 1, a = 0.5 + (i % 7) * 0.1, r = 60 + 480 * k; p.ell(60 + Math.cos(a) * r, 40 + Math.sin(a) * r + 30 * k * k, 16 - 8 * k, 16 - 8 * k, i % 2 ? "#fff2c8" : "#ffb04a", 0); }
-  g.globalAlpha = 0.55; for (let i = 0; i < 8; i++) { const k = (t * 0.7 + i / 8) % 1; p.ell(300 + 200 * Math.sin(i * 2.3), 520 - 300 * k, 70 + 60 * k, 50 + 40 * k, "#f6f4ee", 0); }
+export const fan = (t, col = "#ff6a00") => (p) => { const g = p.g; g.globalAlpha = 1;
+  for (let w = 0; w < 9; w++) { const a = 0.5 + w * 0.075, L = 570; p.band([[60, 40], [60 + Math.cos(a) * L, 40 + Math.sin(a) * L]], w % 2 ? col : "#ff9a1a", 34 - Math.abs(w - 4) * 3, 0, "round"); }
+  for (let w = 0; w < 4; w++) { const a = 0.6 + w * 0.12, L = 520; p.band([[60, 40], [60 + Math.cos(a) * L, 40 + Math.sin(a) * L]], "#ffd060", 7, 0, "round"); }
+  for (let i = 0; i < 40; i++) { const k = (t + i / 40) % 1, a = 0.46 + (i % 9) * 0.085, r = 60 + 500 * k; p.ell(60 + Math.cos(a) * r, 40 + Math.sin(a) * r + 40 * k * k, 18 - 8 * k, 18 - 8 * k, i % 3 ? "#ff8a10" : "#fff0b0", 2); }
+  g.globalAlpha = 0.5; for (let i = 0; i < 6; i++) { const k = (t * 0.7 + i / 6) % 1; p.ell(330 + 200 * Math.sin(i * 2.3), 540 - 260 * k, 60 + 50 * k, 44 + 36 * k, "#f6f4ee", 0); }
   g.globalAlpha = 1; };
 /** a cloud of steam rising (400x400) */
 export const steamCloud = (t) => (p) => { const g = p.g; g.globalAlpha = 0.75 * (1 - 0.6 * t);
   for (const [x, y, r] of [[140, 300, 70], [220, 250, 90], [290, 300, 70], [200, 180, 80], [260, 130, 60]]) p.ell(x, y - 120 * t, r * (0.7 + 0.5 * t), r * (0.6 + 0.4 * t), "#f4f4f8", 0);
   g.globalAlpha = 1; };
 /** frost flying off the broom (300x300) */
-export const frostPuff = (t) => (p) => { const g = p.g; g.globalAlpha = 1 - t;
-  for (let i = 0; i < 12; i++) { const a = i * 0.52, r = 20 + 120 * t; p.ell(150 + Math.cos(a) * r, 150 + Math.sin(a) * r * 0.6 - 40 * t, 10, 10, i % 2 ? "#ffffff" : "#d8ecff", 0); }
-  p.ell(150, 150, 60 * (1 - t) + 10, 40 * (1 - t) + 8, "#eef6ff", 0); g.globalAlpha = 1; };
+export const frostPuff = (t) => (p) => { const g = p.g; g.globalAlpha = 1 - 0.8 * t;
+  for (let i = 0; i < 18; i++) { const a = i * 0.35 - 0.4, r = 20 + 130 * t * (0.6 + 0.4 * ((i * 7) % 5) / 4); const x = 150 + Math.cos(a) * r, y = 160 + Math.sin(a) * r * 0.5 - 60 * t;
+    if (i % 3 === 0) { const s = 14 - 6 * t; p.poly([[x, y - s], [x + s * 0.3, y - s * 0.3], [x + s, y], [x + s * 0.3, y + s * 0.3], [x, y + s], [x - s * 0.3, y + s * 0.3], [x - s, y], [x - s * 0.3, y - s * 0.3]], "#ffffff", 2); }
+    else p.ell(x, y, 7, 7, i % 2 ? "#ffffff" : "#bfe4ff", 2); }
+  g.globalAlpha = 1; };
 /** a flake landing in fluid: small ring that spreads and vanishes (200x100) */
 export const ripple = (t) => (p) => { const g = p.g; g.globalAlpha = 1 - t; const rx = 20 + 70 * t, ry = 8 + 26 * t, pts = [];
   for (let i = 0; i <= 32; i++) { const a = i / 32 * Math.PI * 2; pts.push([100 + Math.cos(a) * rx, 50 + Math.sin(a) * ry]); } p.stroke(pts, 6, "#fff2c8");
