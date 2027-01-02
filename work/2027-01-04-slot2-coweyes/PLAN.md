@@ -1,0 +1,8 @@
+# Cow eyes — 4 Jan 2027 slot2, FUNNY F1 (Growth Plan v2.1)
+Title idea: `She Painted Giant Eyes on Her Cow's Butt 🐄 #shorts` (3 Jan starts "He…" ✔)
+Hero: woman farmer ~45, sun hat, green work shirt, deadpan, never reacts. Rival: neighbour ~60, big moustache, wide straw hat (it falls off on line 6), leaning on a wooden fence.
+World: golden savanna grassland, acacia trees, a thorn-branch kraal, two wooden fences, tall yellow grass; noon blue sky → afternoon → orange sunset. Main colours: straw gold + sky blue + her cows' white/brown with big black-and-white painted eyes.
+Seconds 0–8 stay on the painting: frame 0 = huge cow rump fills the frame, brush mid-stroke on the second eye, cow chewing and looking back; eyelashes stroke; pull out: a whole row of painted rumps.
+Running gag (3×): rival's "Can it see where it's been?" → the lion faces 20 staring butts → last line "And who was following."
+Silent gags: cow chewing deadpan, painted eyes with lashes, the rival's hat falling, the lion freezing mid-step, the lion sliding to the next cow, the rival at sunset with a paintbrush.
+Per line: 1 rump close-up, brush · 2 slow stroke · 3 cow's face chewing, looks back · 4 eyelashes · 5 pull back, row of cows, she walks to the next · 6 rival on fence, hat falls · 7 rival MCU joke · 8 noon wide, his plain cows · 9 her herd from behind, all eyes · 10 grass ripples · 11 lion's face in grass · 12 lion creeps low · 13 lion POV: 20 butts stare · 14 lion freezes, sidesteps · 15 next butt stares · 16 kitchen: cookie jar, mum's eyes (insert) · 17 lion's ears drop, backs off · 18 lion looks at the fence next door · 19 plain rumps · 20 his cows run, he runs faster (comic, no attack) · 21 sunset, he holds a paintbrush at her fence · 22–23 she keeps painting, last word.
