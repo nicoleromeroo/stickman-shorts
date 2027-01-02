@@ -1,0 +1,191 @@
+[
+ {
+  "text": "A truck blasts his whole plane with steaming hot fluid,",
+  "t0": 0.0,
+  "t1": 2.876,
+  "f0": 0,
+  "f1": 86
+ },
+ {
+  "text": "on a freezing night.",
+  "t0": 2.876,
+  "t1": 4.074,
+  "f0": 86,
+  "f1": 122
+ },
+ {
+  "text": "The passengers groan.",
+  "t0": 4.453,
+  "t1": 5.545,
+  "f0": 134,
+  "f1": 166
+ },
+ {
+  "text": "The clock keeps ticking.",
+  "t0": 5.755,
+  "t1": 7.064,
+  "f0": 173,
+  "f1": 212
+ },
+ {
+  "text": "At the next gate,",
+  "t0": 7.267,
+  "t1": 8.622,
+  "f0": 218,
+  "f1": 259
+ },
+ {
+  "text": "a pilot sweeps the frost off her wing with a broom,",
+  "t0": 8.622,
+  "t1": 12.685,
+  "f0": 259,
+  "f1": 381
+ },
+ {
+  "text": "and laughs.",
+  "t0": 12.905,
+  "t1": 13.625,
+  "f0": 387,
+  "f1": 409
+ },
+ {
+  "text": "Giving your plane a hot bath?",
+  "t0": 13.837,
+  "t1": 15.491,
+  "f0": 415,
+  "f1": 465
+ },
+ {
+  "text": "She pushes back first.",
+  "t0": 15.694,
+  "t1": 17.187,
+  "f0": 471,
+  "f1": 516
+ },
+ {
+  "text": "First in line for the runway.",
+  "t0": 17.418,
+  "t1": 18.906,
+  "f0": 523,
+  "f1": 567
+ },
+ {
+  "text": "Then the first snowflakes fall.",
+  "t0": 19.105,
+  "t1": 21.076,
+  "f0": 573,
+  "f1": 632
+ },
+ {
+  "text": "Then thick ones.",
+  "t0": 21.288,
+  "t1": 22.555,
+  "f0": 639,
+  "f1": 677
+ },
+ {
+  "text": "Twelve planes wait ahead.",
+  "t0": 22.755,
+  "t1": 24.455,
+  "f0": 683,
+  "f1": 734
+ },
+ {
+  "text": "Snow lands on his wings and melts into the thick fluid.",
+  "t0": 24.656,
+  "t1": 27.988,
+  "f0": 740,
+  "f1": 840
+ },
+ {
+  "text": "On hers,",
+  "t0": 28.201,
+  "t1": 28.95,
+  "f0": 846,
+  "f1": 868
+ },
+ {
+  "text": "it stays.",
+  "t0": 28.95,
+  "t1": 29.7,
+  "f0": 868,
+  "f1": 891
+ },
+ {
+  "text": "Her wings turn white.",
+  "t0": 29.915,
+  "t1": 30.825,
+  "f0": 897,
+  "f1": 925
+ },
+ {
+  "text": "Ever run a finger over sandpaper?",
+  "t0": 30.825,
+  "t1": 33.33,
+  "f0": 925,
+  "f1": 1000
+ },
+ {
+  "text": "To the air,",
+  "t0": 33.743,
+  "t1": 34.546,
+  "f0": 1012,
+  "f1": 1036
+ },
+ {
+  "text": "a snowy wing feels just like that,",
+  "t0": 34.546,
+  "t1": 36.688,
+  "f0": 1036,
+  "f1": 1101
+ },
+ {
+  "text": "and it can steal almost a third of its lift.",
+  "t0": 36.688,
+  "t1": 39.632,
+  "f0": 1101,
+  "f1": 1189
+ },
+ {
+  "text": "Her last check before take-off finds snow stuck on the wing.",
+  "t0": 39.85,
+  "t1": 43.6,
+  "f0": 1196,
+  "f1": 1308
+ },
+ {
+  "text": "No take-off allowed.",
+  "t0": 43.814,
+  "t1": 45.221,
+  "f0": 1314,
+  "f1": 1357
+ },
+ {
+  "text": "She turns out of the line.",
+  "t0": 45.408,
+  "t1": 46.815,
+  "f0": 1362,
+  "f1": 1404
+ },
+ {
+  "text": "His plane rolls past,",
+  "t0": 47.041,
+  "t1": 48.374,
+  "f0": 1411,
+  "f1": 1451
+ },
+ {
+  "text": "and lifts into the snow.",
+  "t0": 48.374,
+  "t1": 50.372,
+  "f0": 1451,
+  "f1": 1511
+ },
+ {
+  "text": "Now she's the one who needs a hot bath.",
+  "t0": 50.589,
+  "t1": 52.793,
+  "f0": 1518,
+  "f1": 1584
+ }
+]
