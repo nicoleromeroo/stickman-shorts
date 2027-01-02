@@ -1,5 +1,5 @@
 {
- "uploaded_count": 143,
+ "uploaded_count": 144,
  "uploads": [
   {
    "tag": "video-20261116-test",
@@ -1145,6 +1145,14 @@
    "mode": "scheduled 2027-01-02T15:00:00Z",
    "publish_at": "2027-01-02T16:00:00+01:00",
    "uploaded_at": "2027-01-01T20:10:05+00:00"
+  },
+  {
+   "tag": "video-20270103-slot2",
+   "video_id": "CV4ORhO3wwo",
+   "title": "He Gave His Plane a Hot Bath in the Snow \u2708\ufe0f #shorts",
+   "mode": "scheduled 2027-01-03T15:00:00Z",
+   "publish_at": "2027-01-03T16:00:00+01:00",
+   "uploaded_at": "2027-01-02T20:10:15+00:00"
   }
  ]
 }
